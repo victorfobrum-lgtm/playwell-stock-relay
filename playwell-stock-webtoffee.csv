@@ -569,7 +569,7 @@ https://www.playwell.co.uk/images/SHOTORED1_02.jpg
 ",taxable,"Standard rate",simple,Flags,Flags,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 "Japanese Flag Patch 48",japanese-flag-patch-48,publish,"<p>2 inches x 3 inches.</p>","<p>2 inches x 3 inches.</p>",P48,visible,48,instock,no,yes,2.75,,0.2,"https://www.playwell.co.uk/images/0312.jpg
 ",taxable,"Standard rate",simple,"Country Flag Patches","Country Flag Patches",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-"Korean Flag Patch 49",korean-flag-patch-49,publish,"<p>2 inches x 3 inches.</p>","<p>2 inches x 3 inches.</p>",P49,visible,150,instock,no,yes,2.75,,0.2,"https://www.playwell.co.uk/images/koreanpatch.jpg
+"Korean Flag Patch 49",korean-flag-patch-49,publish,"<p>2 inches x 3 inches.</p>","<p>2 inches x 3 inches.</p>",P49,visible,146,instock,no,yes,2.75,,0.2,"https://www.playwell.co.uk/images/koreanpatch.jpg
 ",taxable,"Standard rate",simple,"Country Flag Patches","Country Flag Patches",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 "Saint George's Cross Patch 70",saint-george's-cross-patch-70,publish,"<p>White background and outer border in white. 2 inches x 3 inches</p>","<p>White background and outer border in white. 2 inches x 3 inches</p>",P70,visible,73,instock,no,yes,2.75,,0.2,"https://www.playwell.co.uk/images/stcorsspatch.jpg
 ",taxable,"Standard rate",simple,"Country Flag Patches","Country Flag Patches",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
@@ -1365,8 +1365,8 @@ https://www.playwell.co.uk/images/karatestudentwhitecottonuniform1_04.jpg
 ,,publish,,,KLW000W,,59,instock,,yes,25.82,,,,,,,,,KLW,,,,,,000/110cm,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,KLW00W,,91,instock,,yes,25.82,,,,,,,,,KLW,,,,,,00/120cm,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,KLW0W,,43,instock,,yes,26.66,,,,,,,,,KLW,,,,,,0/130cm,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,publish,,,KLW1W,,59,instock,,yes,26.66,,,,,,,,,KLW,,,,,,1/140cm,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,publish,,,KLW2W,,60,instock,,yes,27.03,,,,,,,,,KLW,,,,,,2/150cm,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,publish,,,KLW1W,,58,instock,,yes,26.66,,,,,,,,,KLW,,,,,,1/140cm,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,publish,,,KLW2W,,59,instock,,yes,27.03,,,,,,,,,KLW,,,,,,2/150cm,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,KLW00000W,,50,instock,,yes,24.99,,,,,,,,,KLW,,,,,,00000/90cm,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 "Playwell Premium Kids Judo Suit - White 380g",playwell-premium-kids-judo-suit---white-380g,publish,"<p>Playwell Premium Kids Judo Suit - White 380g</p>
 
@@ -1389,13 +1389,13 @@ https://www.playwell.co.uk/images/JUDOWHITEUNIFORM1_01.jpg
 https://www.playwell.co.uk/images/JUDOWHITEUNIFORM1_02.jpg
 https://www.playwell.co.uk/images/JUDOWHITEUNIFORM1_03.jpg
 ",taxable,"Standard rate",variable,"Judo Uniforms","Judo Uniforms",,,,,0/130cm|0000/100cm|00/120cm|000/110cm|1/140cm|00000/90cm|2/150cm,0|1|1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,publish,,,JB0,,28,instock,,yes,33.49,,,,,,,,,JB,,,,,,0/130cm,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,publish,,,JB0,,27,instock,,yes,33.49,,,,,,,,,JB,,,,,,0/130cm,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,JB0000,,54,instock,,yes,32.99,,,,,,,,,JB,,,,,,0000/100cm,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,JB00,,41,instock,,yes,32.99,,,,,,,,,JB,,,,,,00/120cm,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,JB000,,47,instock,,yes,32.99,,,,,,,,,JB,,,,,,000/110cm,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,publish,,,JB1,,33,instock,,yes,33.99,,,,,,,,,JB,,,,,,1/140cm,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,publish,,,JB1,,30,instock,,yes,33.99,,,,,,,,,JB,,,,,,1/140cm,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,JB00000,,60,instock,,yes,32.99,,,,,,,,,JB,,,,,,00000/90cm,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,publish,,,JB2,,27,instock,,yes,33.99,,,,,,,,,JB,,,,,,2/150cm,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,publish,,,JB2,,26,instock,,yes,33.99,,,,,,,,,JB,,,,,,2/150cm,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 "Playwell Adults Judo Suit - Black 450g",playwell-adults-judo-suit---black-450g,publish,"<p>Black bleached judo suit, top quality fabric which is 100% cotton with extra bleach and fast colour at 60 degrees. Excellent cut and stitching. Black Judo trousers with elastic cord waist, and padded knees Brought in due to great demand. Weight of fabric: 450gm per sq metre. Comes complete with white judo belt.</p>
 
 <p>&nbsp;</p>
@@ -1416,7 +1416,7 @@ https://www.playwell.co.uk/images/newpicjudoblack1_04.jpg
 ",taxable,"Standard rate",variable,"Judo Uniforms","Judo Uniforms",,,,,6/190cm|5/180cm|4/170cm|3/160cm|7/200cm,0|1|1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,"	JBK6",,16,instock,,yes,52.54,,,,,,,,,JBK,,,,,,6/190cm,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,"	JBK5",,19,instock,,yes,49.98,,,,,,,,,JBK,,,,,,5/180cm,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,publish,,,"	JBK4",,21,instock,,yes,49.98,,,,,,,,,JBK,,,,,,4/170cm,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,publish,,,"	JBK4",,20,instock,,yes,49.98,,,,,,,,,JBK,,,,,,4/170cm,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,"	JBK3",,16,instock,,yes,49.98,,,,,,,,,JBK,,,,,,3/160cm,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,JBK7,,0,outofstock,,yes,49.98,,,,,,,,,JBK,,,,,,7/200cm,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 "Playwell Kids Judo Suit - Blue 475g",playwell-kids-judo-suit---blue-475g,publish,"<p>Bleached Blue Judo Suits. A new introduction by Playwell for that distinctive style in judo. 100% cotton: 475 grams. Excellent quality judo uniform. Judo trousers comes with elastic waist for all sizes. Comes complete with white Judo Belt. Genuine 475g weight Colour fast Bleached Blue fabric.</p>","<p>Bleached Blue Judo Suits. A new introduction by Playwell for that distinctive style in judo. 100% cotton: 475 grams. Excellent quality judo uniform. Judo trousers comes with elastic waist for all sizes. Comes complete with white Judo Belt. Genuine 475g weight Colour fast Bleached Blue fabric.</p>",JBU,visible,,,no,,,,0.75,"https://www.playwell.co.uk/images/jujitsubluefront.jpg
@@ -1889,7 +1889,7 @@ https://www.playwell.co.uk/images/karateblackcottonstudentuniform1_02.jpg
 https://www.playwell.co.uk/images/karateblackcottonstudentuniform1_03.jpg
 https://www.playwell.co.uk/images/karateblackcottonstudentuniform1_04.jpg
 ",taxable,"Standard rate",variable,"Karate Uniforms","Karate Uniforms",,,,,3/160cm|4/170cm|5/180cm|6/190cm|7/200cm,0|1|1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,publish,,,KMW3B,,12,instock,,yes,29.99,,,,,,,,,KMWB,,,,,,3/160cm,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,publish,,,KMW3B,,11,instock,,yes,29.99,,,,,,,,,KMWB,,,,,,3/160cm,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,KMW4B,,33,instock,,yes,29.99,,,,,,,,,KMWB,,,,,,4/170cm,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,KMW5B,,0,outofstock,,yes,30.98,,,,,,,,,KMWB,,,,,,5/180cm,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,KMW6B,,14,instock,,yes,31.99,,,,,,,,,KMWB,,,,,,6/190cm,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
@@ -1932,7 +1932,7 @@ https://www.playwell.co.uk/images/karateblackcottonstudentuniform1_04.jpg
 ,,publish,,,KMW00B,,48,instock,,yes,26.99,,,,,,,,,KMWB,,,,,,00/120cm,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,KMW0B,,31,instock,,yes,27.82,,,,,,,,,KMWB,,,,,,0/130cm,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,KMW1B,,66,instock,,yes,28.66,,,,,,,,,KMWB,,,,,,1/140cm,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,publish,,,KMW2B,,57,instock,,yes,28.66,,,,,,,,,KMWB,,,,,,2/150cm,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,publish,,,KMW2B,,56,instock,,yes,28.66,,,,,,,,,KMWB,,,,,,2/150cm,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,KMW00000B,,0,outofstock,,yes,26.99,,,,,,,,,KMWB,,,,,,00000/90cm,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,KMW0000B,,15,instock,,yes,26.99,,,,,,,,,KMWB,,,,,,0000/100cm,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 "Karate Blue V-Neck Pull Over Uniform : Children - 9oz",karate-blue-v-neck-pull-over-uniform-:-children---9oz,publish,"<p>Karate Blue&nbsp;Pull Over V Neck&nbsp;Uniform . Constructed from&nbsp;9oz Polyester/Cotton Middleweight twill. Pullover top features V-neck, side vents for ease of movement. Pants have elastic and a draw string.</p>","<p>Karate Blue&nbsp;Pull Over V Neck&nbsp;Uniform . Constructed from&nbsp;9oz Polyester/Cotton Middleweight twill. Pullover top features V-neck, side vents for ease of movement. Pants have elastic and a draw string.</p>",KBUV,visible,,,no,,,,0.35,"https://www.playwell.co.uk/images/vneckblue.jpg
@@ -1992,7 +1992,7 @@ https://www.playwell.co.uk/images/vinylbokkencase1_03.jpg
 
 <p>&nbsp;</p>
 
-<p>&nbsp;</p>",BOC72,visible,142,instock,no,yes,24.99,,0.35,"https://www.playwell.co.uk/images/bo-padded-vinyl-case-72-ddf.jpg
+<p>&nbsp;</p>",BOC72,visible,141,instock,no,yes,24.99,,0.35,"https://www.playwell.co.uk/images/bo-padded-vinyl-case-72-ddf.jpg
 ",taxable,"Standard rate",simple,"Weapons Cases and Accessories","Weapons Cases and Accessories",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 "Bo Staff Case Vinyl  - 63 inches",bo-staff-case-vinyl----63-inches,publish,"<p>Deluxe Bo Case Holds 2 60 inch staffs. New and improved case. Now made of artificial Leather (PU) with felt lining inside for extra protection to the weapons. Zipped. Comes with a shoulder strap For easy carrying.</p>
 
@@ -2004,7 +2004,7 @@ https://www.playwell.co.uk/images/vinylbokkencase1_03.jpg
 
 <p>&nbsp;</p>",BOC63,visible,90,instock,no,yes,24.99,,0.35,"https://www.playwell.co.uk/images/bo-padded-vinyl-case-72-ddf.jpg
 ",taxable,"Standard rate",simple,"Weapons Cases and Accessories","Weapons Cases and Accessories",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-"Escrima Case",escrima-case,publish,"<p>Deluxe Quality Made from Vinyl With soft Interior Lining, Holds 2 escrima sticks. Has a handle for easy carrying. 30&quot; long x 4&quot; wide.</p>","<p>Deluxe Quality Made from Vinyl With soft Interior Lining, Holds 2 escrima sticks. Has a handle for easy carrying. 30&quot; long x 4&quot; wide.</p>",ESC,visible,35,instock,no,yes,16.98,,0.35,"https://www.playwell.co.uk/images/00600.jpg
+"Escrima Case",escrima-case,publish,"<p>Deluxe Quality Made from Vinyl With soft Interior Lining, Holds 2 escrima sticks. Has a handle for easy carrying. 30&quot; long x 4&quot; wide.</p>","<p>Deluxe Quality Made from Vinyl With soft Interior Lining, Holds 2 escrima sticks. Has a handle for easy carrying. 30&quot; long x 4&quot; wide.</p>",ESC,visible,34,instock,no,yes,16.98,,0.35,"https://www.playwell.co.uk/images/00600.jpg
 ",taxable,"Standard rate",simple,"Weapons Cases and Accessories","Weapons Cases and Accessories",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 "Deluxe Canvas Escrima Case - Holds 4",deluxe-canvas-escrima-case---holds-4,publish,"<p>Deluxe Canvas Escrima Case, Holds Upto 6 Escrima Sticks, Also Features A second Inner Compartment for Tantos.</p>
 
@@ -2506,7 +2506,7 @@ https://www.playwell.co.uk/images/graphiteblackcord1_01.jpg
 <p>&nbsp;</p>
 </p>
 
-<p>&nbsp;</p>",KBKEY,visible,76,instock,no,yes,5.99,,0.3,"https://www.playwell.co.uk/images/kubotanstraight.jpg
+<p>&nbsp;</p>",KBKEY,visible,75,instock,no,yes,5.99,,0.3,"https://www.playwell.co.uk/images/kubotanstraight.jpg
 ",taxable,"Standard rate",simple,"Kobutan Key Chain","Kobutan Key Chain",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 "NR-036: Nunchaku Octangonal with Cord: Red Oak   - PRE ORDER",nr-036:-nunchaku-octangonal-with-cord:-red-oak-----pre-order,publish,"<p>Nunchaku Red Wood. octangonal with nylon cord. 12 inches In Length. Length of cord approx: 5 inches. Diameter of handles approx: 1.2 inches. As a Measure of safety and law why not store your Nunchaku in our deluxe nunchaku cases...................</p>
 
@@ -2696,7 +2696,7 @@ https://www.playwell.co.uk/images/RS11V-BLACK_01.jpg
 
 <p>&nbsp;</p>
 
-<p>&nbsp;</p>",NR-070,visible,23,instock,no,yes,19.98,,0.35,"https://www.playwell.co.uk/images/bambootigernunchuckever.jpg
+<p>&nbsp;</p>",NR-070,visible,21,instock,no,yes,19.98,,0.35,"https://www.playwell.co.uk/images/bambootigernunchuckever.jpg
 ",taxable,"Standard rate",simple,"Wooden & Steel Nunchucks","Wooden & Steel Nunchucks",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 "Wushu Snake Spear",wushu-snake-spear,publish,"<p>Snake traditional spear has a wooden shaft with a chromed rigid steel snake spear head The spear head is approx 55cm in length with a red tassel. It&#39;s overall length is approx 193cm finished off with a chrome metal cap. Please note that the carry case is not part of the sale, as illustrated in the picture on the left hand side.</p>
 
@@ -3508,7 +3508,7 @@ https://www.playwell.co.uk/images/SMALLRUBBERKNIFE1_02.jpg
 
 <p>&nbsp;</p>
 
-<p>&nbsp;</p>",3SECRUBCORD,visible,29,instock,no,yes,22.98,,0.45,"https://www.playwell.co.uk/images/3secrub.jpg
+<p>&nbsp;</p>",3SECRUBCORD,visible,27,instock,no,yes,22.98,,0.45,"https://www.playwell.co.uk/images/3secrub.jpg
 ",taxable,"Standard rate",simple,"Rubber/Foam/Plastic Weapons","Rubber/Foam/Plastic Weapons",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 "Deluxe Rubber Tonfa - Pair",deluxe-rubber-tonfa---pair,publish,"<p>Rubber Tonfas. Total length is approx: 20 inches. Handle length is approx: 5 inches. Sold In pairs</p>
 
@@ -4389,7 +4389,7 @@ https://www.playwell.co.uk/images/d490_09.jpg
 https://www.playwell.co.uk/images/LARGEWEAPONSBAG1_01.jpg
 ",taxable,"Standard rate",variable,"Weapons Cases and Accessories","Weapons Cases and Accessories",,,,,,,,,,,"65 inches|72 Inches|45 Inches|55 Inches",0|1|1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,MWC60,,28,instock,,yes,34.98,,,,,,,,,MWC,,,,,,"65 inches",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,publish,,,MWC72,,28,instock,,yes,34.98,,,,,,,,,MWC,,,,,,"72 Inches",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,publish,,,MWC72,,27,instock,,yes,34.98,,,,,,,,,MWC,,,,,,"72 Inches",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,MWC45,,19,instock,,yes,34.98,,,,,,,,,MWC,,,,,,"45 Inches",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,MWC55,,26,instock,,yes,34.98,,,,,,,,,MWC,,,,,,"55 Inches",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 "Ninja Tabi Boots: Full Length",ninja-tabi-boots:-full-length,publish,"<p>Made with black canvas. Inner lined with comfortable cotton. Rubber sole. Velcro fastening. Please note it has full length velcro fastening as shown in the picture.</p>","<p>Made with black canvas. Inner lined with comfortable cotton. Rubber sole. Velcro fastening. Please note it has full length velcro fastening as shown in the picture.</p>",TBL,visible,,,no,,,,0.35,"https://www.playwell.co.uk/images/TABILONG1.jpg
@@ -4436,7 +4436,7 @@ https://www.playwell.co.uk/images/TABILONG1_03.jpg
 
 <p>&nbsp;</p>
 
-<p>&nbsp;</p>",NS,visible,66,instock,no,yes,3.99,,0.3,"https://www.playwell.co.uk/images/0000110_ninja-tabi-socks.jpg
+<p>&nbsp;</p>",NS,visible,62,instock,no,yes,3.99,,0.3,"https://www.playwell.co.uk/images/0000110_ninja-tabi-socks.jpg
 ",taxable,"Standard rate",simple,"Ninja Footwear","Ninja Footwear",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 "Playwell Adults Basic Plain Ju Jitsu Suit - Black 450g",playwell-adults-basic-plain-ju-jitsu-suit---black-450g,publish,"<p>All Black Plain Ju Jitsu Gi, top quality fabric which is 100% cotton with extra bleach and fast colour at 60 degrees. Excellent cut and stitching. Black Ju Jitsu trousers with elastic cord waist, and padded knees Brought in due to great demand.</p>
 
@@ -4459,7 +4459,7 @@ https://www.playwell.co.uk/images/newpicjudoblack1_04.jpg
 ,,publish,,,JUPLAINBK6,,4,instock,,yes,52.54,,,,,,,,,JUPLAINBK,,,,,,6/190cm,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,JUPLAINBK4,,6,instock,,yes,49.98,,,,,,,,,JUPLAINBK,,,,,,4/170cm,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,JUPLAINBK3,,10,instock,,yes,49.98,,,,,,,,,JUPLAINBK,,,,,,3/160cm,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,publish,,,JUPLAINBK5,,2,instock,,yes,49.98,,,,,,,,,JUPLAINBK,,,,,,5/180cm,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,publish,,,JUPLAINBK5,,0,outofstock,,yes,49.98,,,,,,,,,JUPLAINBK,,,,,,5/180cm,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 "Ladies Pink Dipped Foam Boots",ladies-pink-dipped-foam-boots,publish,"New For Sparring. Ladies Protective Boots in pink. Large foam sections above the ears are elevated to strengthen the margin of safety. Open face contour design for a good fit and visibility. Ventilation holes around the Boots. Black elastic strap with velcro fastening. Double Layered Padding Through out Boots for extra Protection.","New For Sparring. Ladies Protective Boots in pink. Large foam sections above the ears are elevated to strengthen the margin of safety. Open face contour design for a good fit and visibility. Ventilation holes around the Boots. Black elastic strap with velcro fastening. Double Layered Padding Through out Boots for extra Protection.",DBP,visible,,,no,,,,0.45,"https://www.playwell.co.uk/images/pinkdippedbootssingle.jpg
 ",taxable,"Standard rate",variable,"Sparring Boots","Sparring Boots",,,,,,,,,,,,,,Large,0|1|1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,DBPL,,20,instock,,yes,18.99,,,,,,,,,DBP,,,,,,,,,,,,,,,Large,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
@@ -5015,7 +5015,7 @@ https://www.playwell.co.uk/images/Venum-Roger-Gracie-Signature-Jiu-Jitsu-Gi-Whit
 <p>&nbsp;</p>",DHGFULLM,visible,,,no,,,,0.35,"https://www.playwell.co.uk/images/HEADGUARDB200.jpg
 ",taxable,"Standard rate",variable,Headguards,Headguards,,,,,,,,,,,,,,,,,"Medium|Large|X Large",0|1|1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,DHGFULLMM,,0,outofstock,,yes,51.99,,,,,,,,,DHGFULLM,,,,,,Medium,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,publish,,,DHGFULLML,,1,instock,,yes,51.99,,,,,,,,,DHGFULLM,,,,,,Large,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,publish,,,DHGFULLML,,0,outofstock,,yes,51.99,,,,,,,,,DHGFULLM,,,,,,Large,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,DHGFULLMXL,,0,outofstock,,yes,51.99,,,,,,,,,DHGFULLM,,,,,,"X Large",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 "Jo Staff Standard White Oak - 50""  (4FT) - ( Grade A)",jo-staff-standard-white-oak---50&quot;--(4ft)---(-grade-a),publish,"<p>Deluxe Quality Bo staff Made of the finest Red Oak. Hardwood. Total Length&nbsp;50 inches. Diameter length&nbsp; - 25mm - Approximate weight of staff is 630g</p>
 
@@ -5061,7 +5061,7 @@ https://www.playwell.co.uk/images/jowhitestraight1_02.jpg
 <p>&nbsp;</p>
 </div>
 
-<div>&nbsp;</div>",RKE429,visible,15,instock,no,yes,8.99,,0.35,"https://www.playwell.co.uk/images/tantotpr1.jpg
+<div>&nbsp;</div>",RKE429,visible,14,instock,no,yes,8.99,,0.35,"https://www.playwell.co.uk/images/tantotpr1.jpg
 https://www.playwell.co.uk/images/tantotpr1_01.jpg
 https://www.playwell.co.uk/images/tantotpr1_02.jpg
 ",taxable,"Standard rate",simple,"Rubber/Foam/Plastic Weapons","Rubber/Foam/Plastic Weapons",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
@@ -5507,7 +5507,7 @@ https://www.playwell.co.uk/images/ESCRIMABLACKJACK1_01.jpg
 ,,publish,,,EBABBLACKS,,0,outofstock,,yes,59.99,,,,,,,,,EBABBLACK,,,,,,Small,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,EBABBLACKM,,0,outofstock,,yes,59.99,,,,,,,,,EBABBLACK,,,,,,Medium,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,EBABBLACKXS,,0,outofstock,,yes,59.99,,,,,,,,,EBABBLACK,,,,,,"X - Small",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,publish,,,EBABBLACKL,,6,instock,,yes,59.99,,,,,,,,,EBABBLACK,,,,,,Large,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,publish,,,EBABBLACKL,,0,outofstock,,yes,59.99,,,,,,,,,EBABBLACK,,,,,,Large,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,EBABBLACKXL,,4,instock,,yes,59.99,,,,,,,,,EBABBLACK,,,,,,"X Large",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 "Plain Satin Boxing Gown - Red",plain-satin-boxing-gown---red,publish,"<p>Full Length Boxing Gowns. Made of Satin. With White Edging. Excellent Quality. With Hood.</p>
 
@@ -5838,7 +5838,7 @@ https://www.playwell.co.uk/images/LOTKAMSU1_02.jpg
 
 <p>&nbsp;</p>
 
-<p>&nbsp;</p>",WK1,visible,170,instock,no,yes,9.98,,0.35,"https://www.playwell.co.uk/images/Wooden-Knife-1.jpg
+<p>&nbsp;</p>",WK1,visible,169,instock,no,yes,9.98,,0.35,"https://www.playwell.co.uk/images/Wooden-Knife-1.jpg
 ",taxable,"Standard rate",simple,"Wooden Training Knives And Guns","Wooden Training Knives And Guns",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 "Venum Elite Premium Wrestling Shoes - Black/Black",venum-elite-premium-wrestling-shoes---black/black,publish,"<p>Venum Elite Premium Wrestling Shoes&nbsp;Black/Black</p>
 
@@ -5985,7 +5985,7 @@ https://www.playwell.co.uk/images/KARATESILVERBRAND1_01.jpg
 https://www.playwell.co.uk/images/KARATESILVERBRAND1_02.jpg
 https://www.playwell.co.uk/images/KARATESILVERBRAND1_03.jpg
 ",taxable,"Standard rate",variable,"Karate Uniforms","Karate Uniforms",,,,,,,,,,,,,,,,,,,,00/120cm|0/130cm|1/140cm|2/150cm|000/110cm,0|1|1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,publish,,,KSB00,,14,instock,,yes,32.99,,,,,,,,,KSB,,,,,,00/120cm,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,publish,,,KSB00,,12,instock,,yes,32.99,,,,,,,,,KSB,,,,,,00/120cm,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,KSB0,,13,instock,,yes,32.99,,,,,,,,,KSB,,,,,,0/130cm,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,KSB1,,7,instock,,yes,32.99,,,,,,,,,KSB,,,,,,1/140cm,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,KSB2,,9,instock,,yes,32.99,,,,,,,,,KSB,,,,,,2/150cm,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
@@ -6064,7 +6064,7 @@ https://www.playwell.co.uk/images/kidsvinylfocus1_03.jpg
 
 <p>&nbsp;</p>
 
-<p>&nbsp;</p>",SAMKATBLUNT,visible,19,instock,no,yes,79.98,,1,"https://www.playwell.co.uk/images/D101A-ALU.jpg
+<p>&nbsp;</p>",SAMKATBLUNT,visible,18,instock,no,yes,79.98,,1,"https://www.playwell.co.uk/images/D101A-ALU.jpg
 ",taxable,"Standard rate",simple,"Samurai Swords, Tantos","Samurai Swords, Tantos",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 "Childrens Air Shield - Playwell",childrens-air-shield---playwell,publish,"<p>Jumbo size. Lightweight, air filled inner tube which is completely enclosed. Heavy duty vinyl for stability and greater shock absorbency. Comfortable strapping system and reinforced handle for better grip. Size 16x30.</p>
 
@@ -6215,7 +6215,7 @@ https://www.playwell.co.uk/images/BLACKHANDWRAPS4M_01.jpg
 
 <p>&nbsp;</p>
 
-<p>&nbsp;</p>",BSW,visible,40,instock,no,yes,29.99,,1,"https://www.playwell.co.uk/images/W010.jpg
+<p>&nbsp;</p>",BSW,visible,39,instock,no,yes,29.99,,1,"https://www.playwell.co.uk/images/W010.jpg
 ",taxable,"Standard rate",simple,"Wooden Broadswords And Tai Chi Swords","Wooden Broadswords And Tai Chi Swords",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 "Wooden Broadsword Childrens - 72cm",wooden-broadsword-childrens---72cm,publish,"<p>Beautifully hand crafted this smooth, hardwood sword is designed to have the look and feel of a real sword but without the hazards or expense of a real sword. Total length is 72cm long. Made of red oak for a durable feel.</p>
 
@@ -6345,9 +6345,9 @@ https://www.playwell.co.uk/images/BOGRAPHITE2PCTOOTHBLACKYELLOW1_03.jpg
 ,,publish,,,IOPBR,,849,instock,,yes,0.99,,,,,,,,,IOP,,,,,,,,,,,,,,,,,,,,,,,,Brown,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,IOPBK,,207,instock,,yes,0.99,,,,,,,,,IOP,,,,,,,,,,,,,,,,,,,,,,,,Black,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,IOPG,,624,instock,,yes,0.99,,,,,,,,,IOP,,,,,,,,,,,,,,,,,,,,,,,,Green,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,publish,,,IOPR,,92,instock,,yes,0.99,,,,,,,,,IOP,,,,,,,,,,,,,,,,,,,,,,,,Red,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,publish,,,IOPR,,87,instock,,yes,0.99,,,,,,,,,IOP,,,,,,,,,,,,,,,,,,,,,,,,Red,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,IOPP,,873,instock,,yes,0.99,,,,,,,,,IOP,,,,,,,,,,,,,,,,,,,,,,,,Purple,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,publish,,,IOPY,,305,instock,,yes,0.99,,,,,,,,,IOP,,,,,,,,,,,,,,,,,,,,,,,,Yellow,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,publish,,,IOPY,,290,instock,,yes,0.99,,,,,,,,,IOP,,,,,,,,,,,,,,,,,,,,,,,,Yellow,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,IOPO,,540,instock,,yes,0.99,,,,,,,,,IOP,,,,,,,,,,,,,,,,,,,,,,,,Orange,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,IOPSI,,890,instock,,yes,0.99,,,,,,,,,IOP,,,,,,,,,,,,,,,,,,,,,,,,Silver,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 "Solid Coloured Belts",solid-coloured-belts,publish,"<p>Coloured Belts Made from 100% cotton dyed. Belts are Colour Fast. Width of belt 1.75 Inches. Available in Junior and senior sizes. Top Quality. Deluxe coloured belts.</p>","<p>Coloured Belts Made from 100% cotton dyed. Belts are Colour Fast. Width of belt 1.75 Inches. Available in Junior and senior sizes. Top Quality. Deluxe coloured belts.</p>",B,visible,,,no,,,,0.25,"https://www.playwell.co.uk/images/SOLIDCOLORBELTNEW.jpg
@@ -6380,32 +6380,32 @@ https://www.playwell.co.uk/images/BOGRAPHITE2PCTOOTHBLACKYELLOW1_03.jpg
 ,,publish,,,B36BU,,714,instock,,yes,7.98,,,,,,,,,B,,,Blue,,,,,,,,,,,,,,,"360 cm",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,B36BR,,17,instock,,yes,7.98,,,,,,,,,B,,,Brown,,,,,,,,,,,,,,,"360 cm",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,B2W,,58,instock,,yes,4.98,,,,,,,,,B,,,White,,,,,,,,,,,,,,,"220 cm",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,publish,,,B2R,,110,instock,,yes,4.98,,,,,,,,,B,,,Red,,,,,,,,,,,,,,,"220 cm",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,publish,,,B2Y,,338,instock,,yes,4.98,,,,,,,,,B,,,Yellow,,,,,,,,,,,,,,,"220 cm",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,publish,,,B2G,,19,instock,,yes,4.98,,,,,,,,,B,,,Green,,,,,,,,,,,,,,,"220 cm",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,publish,,,B2O,,75004,instock,,yes,4.98,,,,,,,,,B,,,Orange,,,,,,,,,,,,,,,"220 cm",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,publish,,,B2R,,103,instock,,yes,4.98,,,,,,,,,B,,,Red,,,,,,,,,,,,,,,"220 cm",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,publish,,,B2Y,,331,instock,,yes,4.98,,,,,,,,,B,,,Yellow,,,,,,,,,,,,,,,"220 cm",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,publish,,,B2G,,14,instock,,yes,4.98,,,,,,,,,B,,,Green,,,,,,,,,,,,,,,"220 cm",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,publish,,,B2O,,74999,instock,,yes,4.98,,,,,,,,,B,,,Orange,,,,,,,,,,,,,,,"220 cm",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,B2P,,75932,instock,,yes,4.98,,,,,,,,,B,,,Purple,,,,,,,,,,,,,,,"220 cm",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,B2BK,,76172,instock,,yes,4.98,,,,,,,,,B,,,Black,,,,,,,,,,,,,,,"220 cm",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,publish,,,B2BU,,75729,instock,,yes,4.98,,,,,,,,,B,,,Blue,,,,,,,,,,,,,,,"220 cm",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,publish,,,B2BR,,76034,instock,,yes,4.98,,,,,,,,,B,,,Brown,,,,,,,,,,,,,,,"220 cm",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,publish,,,B2BU,,75725,instock,,yes,4.98,,,,,,,,,B,,,Blue,,,,,,,,,,,,,,,"220 cm",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,publish,,,B2BR,,76033,instock,,yes,4.98,,,,,,,,,B,,,Brown,,,,,,,,,,,,,,,"220 cm",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,B4W,,79,instock,,yes,4.98,,,,,,,,,B,,,White,,,,,,,,,,,,,,,"250 cm",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,publish,,,B4R,,191,instock,,yes,4.98,,,,,,,,,B,,,Red,,,,,,,,,,,,,,,"250 cm",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,publish,,,B4Y,,9093,instock,,yes,4.98,,,,,,,,,B,,,Yellow,,,,,,,,,,,,,,,"250 cm",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,publish,,,B4G,,10760,instock,,yes,4.98,,,,,,,,,B,,,Green,,,,,,,,,,,,,,,"250 cm",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,publish,,,B4O,,147,instock,,yes,4.98,,,,,,,,,B,,,Orange,,,,,,,,,,,,,,,"250 cm",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,publish,,,B4P,,74703,instock,,yes,4.98,,,,,,,,,B,,,Purple,,,,,,,,,,,,,,,"250 cm",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,publish,,,B4R,,177,instock,,yes,4.98,,,,,,,,,B,,,Red,,,,,,,,,,,,,,,"250 cm",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,publish,,,B4Y,,9082,instock,,yes,4.98,,,,,,,,,B,,,Yellow,,,,,,,,,,,,,,,"250 cm",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,publish,,,B4G,,10753,instock,,yes,4.98,,,,,,,,,B,,,Green,,,,,,,,,,,,,,,"250 cm",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,publish,,,B4O,,141,instock,,yes,4.98,,,,,,,,,B,,,Orange,,,,,,,,,,,,,,,"250 cm",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,publish,,,B4P,,74699,instock,,yes,4.98,,,,,,,,,B,,,Purple,,,,,,,,,,,,,,,"250 cm",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,B4BK,,76033,instock,,yes,4.98,,,,,,,,,B,,,Black,,,,,,,,,,,,,,,"250 cm",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,publish,,,B4BU,,74211,instock,,yes,4.98,,,,,,,,,B,,,Blue,,,,,,,,,,,,,,,"250 cm",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,publish,,,B4BR,,75097,instock,,yes,4.98,,,,,,,,,B,,,Brown,,,,,,,,,,,,,,,"250 cm",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,publish,,,B4BU,,74206,instock,,yes,4.98,,,,,,,,,B,,,Blue,,,,,,,,,,,,,,,"250 cm",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,publish,,,B4BR,,75095,instock,,yes,4.98,,,,,,,,,B,,,Brown,,,,,,,,,,,,,,,"250 cm",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,B5W,,133,instock,,yes,4.98,,,,,,,,,B,,,White,,,,,,,,,,,,,,,"280 cm",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,publish,,,B5R,,318,instock,,yes,4.98,,,,,,,,,B,,,Red,,,,,,,,,,,,,,,"280 cm",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,publish,,,B5Y,,34,instock,,yes,4.98,,,,,,,,,B,,,Yellow,,,,,,,,,,,,,,,"280 cm",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,publish,,,B5G,,799,instock,,yes,4.98,,,,,,,,,B,,,Green,,,,,,,,,,,,,,,"280 cm",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,publish,,,B5O,,104,instock,,yes,4.98,,,,,,,,,B,,,Orange,,,,,,,,,,,,,,,"280 cm",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,publish,,,B5P,,75455,instock,,yes,4.98,,,,,,,,,B,,,Purple,,,,,,,,,,,,,,,"280 cm",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,publish,,,B5R,,312,instock,,yes,4.98,,,,,,,,,B,,,Red,,,,,,,,,,,,,,,"280 cm",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,publish,,,B5Y,,28,instock,,yes,4.98,,,,,,,,,B,,,Yellow,,,,,,,,,,,,,,,"280 cm",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,publish,,,B5G,,792,instock,,yes,4.98,,,,,,,,,B,,,Green,,,,,,,,,,,,,,,"280 cm",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,publish,,,B5O,,99,instock,,yes,4.98,,,,,,,,,B,,,Orange,,,,,,,,,,,,,,,"280 cm",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,publish,,,B5P,,75451,instock,,yes,4.98,,,,,,,,,B,,,Purple,,,,,,,,,,,,,,,"280 cm",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,B5BK,,75988,instock,,yes,4.98,,,,,,,,,B,,,Black,,,,,,,,,,,,,,,"280 cm",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,publish,,,B5BU,,75023,instock,,yes,4.98,,,,,,,,,B,,,Blue,,,,,,,,,,,,,,,"280 cm",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,publish,,,B5BR,,75418,instock,,yes,4.98,,,,,,,,,B,,,Brown,,,,,,,,,,,,,,,"280 cm",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,publish,,,B5BU,,75016,instock,,yes,4.98,,,,,,,,,B,,,Blue,,,,,,,,,,,,,,,"280 cm",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,publish,,,B5BR,,75417,instock,,yes,4.98,,,,,,,,,B,,,Brown,,,,,,,,,,,,,,,"280 cm",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,B6W,,76081,instock,,yes,5.85,,,,,,,,,B,,,White,,,,,,,,,,,,,,,"300 cm",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,B6R,,76028,instock,,yes,5.85,,,,,,,,,B,,,Red,,,,,,,,,,,,,,,"300 cm",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,B6Y,,75910,instock,,yes,5.85,,,,,,,,,B,,,Yellow,,,,,,,,,,,,,,,"300 cm",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
@@ -6452,7 +6452,7 @@ https://www.playwell.co.uk/images/BOGRAPHITE2PCTOOTHBLACKYELLOW1_03.jpg
 ,,publish,,,B5YBU,,896,instock,,yes,4.98,,,,,,,,,B,,,,,,,,,,,,,,,,,,"280 cm",,,,,,"Yellow Belt - Blue Stripes",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,B5PBU,,1091,instock,,yes,4.98,,,,,,,,,B,,,,,,,,,,,,,,,,,,"280 cm",,,,,,"Purple Belt - Blue Stripes",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,B5BRBU,,1091,instock,,yes,4.98,,,,,,,,,B,,,,,,,,,,,,,,,,,,"280 cm",,,,,,"Brown Belt - Blue Stripes",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,publish,,,B5RBR,,1017,instock,,yes,4.98,,,,,,,,,B,,,,,,,,,,,,,,,,,,"280 cm",,,,,,"Red Belt - Brown Stripes",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,publish,,,B5RBR,,1016,instock,,yes,4.98,,,,,,,,,B,,,,,,,,,,,,,,,,,,"280 cm",,,,,,"Red Belt - Brown Stripes",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,B5YG,,876,instock,,yes,4.98,,,,,,,,,B,,,,,,,,,,,,,,,,,,"280 cm",,,,,,"Yellow Belt - Green Stripes",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,B5OG,,1066,instock,,yes,4.98,,,,,,,,,B,,,,,,,,,,,,,,,,,,"280 cm",,,,,,"Orange Belt - Green Stripes",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,B5BUG,,1087,instock,,yes,4.98,,,,,,,,,B,,,,,,,,,,,,,,,,,,"280 cm",,,,,,"Blue Belt - Green Stripes",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
@@ -6531,7 +6531,7 @@ https://www.playwell.co.uk/images/BOGRAPHITE2PCTOOTHBLACKYELLOW1_03.jpg
 ,,publish,,,B7BUR,,1052,instock,,yes,5.19,,,,,,,,,B,,,,,,,,,,,,,,,,,,"320 cm",,,,,,"Blue Belt - Red Stripes",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,,,0,outofstock,,yes,5.19,,,,,,,,,B,,,,,,,,,,,,,,,,,,"320 cm",,,,,,"Green Belt - Red Stripes",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,B7YR,,1091,instock,,yes,5.19,,,,,,,,,B,,,,,,,,,,,,,,,,,,"320 cm",,,,,,"Yellow Belt - Red Stripes",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,publish,,,DUPLICATE48,,1086,instock,,yes,5.19,,,,,,,,,B,,,,,,,,,,,,,,,,,,"320 cm",,,,,,"Brown Belt - Red Stripes",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,publish,,,DUPLICATE48,,1083,instock,,yes,5.19,,,,,,,,,B,,,,,,,,,,,,,,,,,,"320 cm",,,,,,"Brown Belt - Red Stripes",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,B7RY,,1082,instock,,yes,5.19,,,,,,,,,B,,,,,,,,,,,,,,,,,,"320 cm",,,,,,"Red Belt - Yellow Stripes",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,B7OY,,1091,instock,,yes,5.19,,,,,,,,,B,,,,,,,,,,,,,,,,,,"320 cm",,,,,,"Orange Belt - Yellow Stripes",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,B7GY,,1091,instock,,yes,5.19,,,,,,,,,B,,,,,,,,,,,,,,,,,,"320 cm",,,,,,"Green Belt - Yellow Stripes",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
@@ -6559,10 +6559,10 @@ https://www.playwell.co.uk/images/BOGRAPHITE2PCTOOTHBLACKYELLOW1_03.jpg
 ,,publish,,,DUPLICATE26,,1058,instock,,yes,4.98,,,,,,,,,B,,,,,,,,,,,,,,,,,,"250 cm",,,,,,"Orange Belt - Red Stripes",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,B4GDR,,1091,instock,,yes,4.98,,,,,,,,,B,,,,,,,,,,,,,,,,,,"250 cm",,,,,,"Gold Belt - Red Stripes",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,DUPLICATE66,,1065,instock,,yes,4.98,,,,,,,,,B,,,,,,,,,,,,,,,,,,"250 cm",,,,,,"Purple Belt - Red Stripes",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,publish,,,B4BUR,,545,instock,,yes,4.98,,,,,,,,,B,,,,,,,,,,,,,,,,,,"250 cm",,,,,,"Blue Belt - Red Stripes",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,publish,,,B4BUR,,542,instock,,yes,4.98,,,,,,,,,B,,,,,,,,,,,,,,,,,,"250 cm",,,,,,"Blue Belt - Red Stripes",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,DUPLICATE67,,14,instock,,yes,4.98,,,,,,,,,B,,,,,,,,,,,,,,,,,,"250 cm",,,,,,"Green Belt - Red Stripes",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,B4YR,,1079,instock,,yes,4.98,,,,,,,,,B,,,,,,,,,,,,,,,,,,"250 cm",,,,,,"Yellow Belt - Red Stripes",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,publish,,,DUPLICATE45,,30,instock,,yes,4.98,,,,,,,,,B,,,,,,,,,,,,,,,,,,"250 cm",,,,,,"Brown Belt - Red Stripes",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,publish,,,DUPLICATE45,,28,instock,,yes,4.98,,,,,,,,,B,,,,,,,,,,,,,,,,,,"250 cm",,,,,,"Brown Belt - Red Stripes",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,B4RY,,3,instock,,yes,4.98,,,,,,,,,B,,,,,,,,,,,,,,,,,,"250 cm",,,,,,"Red Belt - Yellow Stripes",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,B4OY,,988,instock,,yes,4.98,,,,,,,,,B,,,,,,,,,,,,,,,,,,"250 cm",,,,,,"Orange Belt - Yellow Stripes",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,B4GY,,1088,instock,,yes,4.98,,,,,,,,,B,,,,,,,,,,,,,,,,,,"250 cm",,,,,,"Green Belt - Yellow Stripes",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
@@ -6582,25 +6582,25 @@ https://www.playwell.co.uk/images/BOGRAPHITE2PCTOOTHBLACKYELLOW1_03.jpg
 
 <p>&nbsp;</p>",B,visible,,,no,,,,0.25,"https://www.playwell.co.uk/images/COLOURBLACKSTRIPEBELTSNEW.jpg
 ",taxable,"Standard rate",variable,"Coloured Belts","Coloured Belts",,,,,,,,,,,,,,,,,,,,,,,Orange|Red|Yellow|Green|Purple|Blue|white|Brown,0|1|1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,publish,,,B4OBK,,97958,instock,,yes,5.99,,,,,,,,,B,,,,,,,,,,,,,,,,,,"250 cm",,,,,,Orange,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,publish,,,B4RBK,,97796,instock,,yes,5.99,,,,,,,,,B,,,,,,,,,,,,,,,,,,"250 cm",,,,,,Red,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,publish,,,B4YBK,,97706,instock,,yes,5.99,,,,,,,,,B,,,,,,,,,,,,,,,,,,"250 cm",,,,,,Yellow,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,publish,,,B4GBK,,98057,instock,,yes,5.99,,,,,,,,,B,,,,,,,,,,,,,,,,,,"250 cm",,,,,,Green,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,publish,,,B4OBK,,97955,instock,,yes,5.99,,,,,,,,,B,,,,,,,,,,,,,,,,,,"250 cm",,,,,,Orange,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,publish,,,B4RBK,,97791,instock,,yes,5.99,,,,,,,,,B,,,,,,,,,,,,,,,,,,"250 cm",,,,,,Red,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,publish,,,B4YBK,,97703,instock,,yes,5.99,,,,,,,,,B,,,,,,,,,,,,,,,,,,"250 cm",,,,,,Yellow,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,publish,,,B4GBK,,98055,instock,,yes,5.99,,,,,,,,,B,,,,,,,,,,,,,,,,,,"250 cm",,,,,,Green,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,B4PBK,,98162,instock,,yes,5.99,,,,,,,,,B,,,,,,,,,,,,,,,,,,"250 cm",,,,,,Purple,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,B4BUBK,,98103,instock,,yes,5.99,,,,,,,,,B,,,,,,,,,,,,,,,,,,"250 cm",,,,,,Blue,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,B4WBK,,98110,instock,,yes,5.99,,,,,,,,,B,,,,,,,,,,,,,,,,,,"250 cm",,,,,,white,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,publish,,,B4BRBK,,97776,instock,,yes,5.99,,,,,,,,,B,,,,,,,,,,,,,,,,,,"250 cm",,,,,,Brown,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,publish,,,B4BRBK,,97770,instock,,yes,5.99,,,,,,,,,B,,,,,,,,,,,,,,,,,,"250 cm",,,,,,Brown,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,B5OBK,,98196,instock,,yes,5.99,,,,,,,,,B,,,,,,,,,,,,,,,,,,"280 cm",,,,,,Orange,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,B5RBK,,98083,instock,,yes,5.99,,,,,,,,,B,,,,,,,,,,,,,,,,,,"280 cm",,,,,,Red,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,B5YBK,,98045,instock,,yes,5.99,,,,,,,,,B,,,,,,,,,,,,,,,,,,"280 cm",,,,,,Yellow,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,publish,,,B5GBK,,98213,instock,,yes,5.99,,,,,,,,,B,,,,,,,,,,,,,,,,,,"280 cm",,,,,,Green,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,publish,,,B5GBK,,98211,instock,,yes,5.99,,,,,,,,,B,,,,,,,,,,,,,,,,,,"280 cm",,,,,,Green,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,B5PBK,,98236,instock,,yes,5.99,,,,,,,,,B,,,,,,,,,,,,,,,,,,"280 cm",,,,,,Purple,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,B5BUBK,,98204,instock,,yes,5.99,,,,,,,,,B,,,,,,,,,,,,,,,,,,"280 cm",,,,,,Blue,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,B5WBK,,98219,instock,,yes,5.99,,,,,,,,,B,,,,,,,,,,,,,,,,,,"280 cm",,,,,,white,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,publish,,,B5BRBK,,98015,instock,,yes,5.99,,,,,,,,,B,,,,,,,,,,,,,,,,,,"280 cm",,,,,,Brown,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,publish,,,B5BRBK,,98014,instock,,yes,5.99,,,,,,,,,B,,,,,,,,,,,,,,,,,,"280 cm",,,,,,Brown,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,B6OBK,,98272,instock,,yes,6.19,,,,,,,,,B,,,,,,,,,,,,,,,,,,"300 cm",,,,,,Orange,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,B6RBK,,98285,instock,,yes,6.19,,,,,,,,,B,,,,,,,,,,,,,,,,,,"300 cm",,,,,,Red,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,publish,,,B6UBK,,98267,instock,,yes,6.19,,,,,,,,,B,,,,,,,,,,,,,,,,,,"300 cm",,,,,,Yellow,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,publish,,,B6UBK,,98266,instock,,yes,6.19,,,,,,,,,B,,,,,,,,,,,,,,,,,,"300 cm",,,,,,Yellow,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,B6GBK,,98285,instock,,yes,6.19,,,,,,,,,B,,,,,,,,,,,,,,,,,,"300 cm",,,,,,Green,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,B6PBK,,98292,instock,,yes,6.19,,,,,,,,,B,,,,,,,,,,,,,,,,,,"300 cm",,,,,,Purple,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,B6BUBK,,98284,instock,,yes,6.19,,,,,,,,,B,,,,,,,,,,,,,,,,,,"300 cm",,,,,,Blue,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
@@ -6615,12 +6615,12 @@ https://www.playwell.co.uk/images/BOGRAPHITE2PCTOOTHBLACKYELLOW1_03.jpg
 ,,publish,,,B7WBK,,98282,instock,,yes,6.33,,,,,,,,,B,,,,,,,,,,,,,,,,,,"320 cm",,,,,,white,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,B7BRBK,,98226,instock,,yes,6.33,,,,,,,,,B,,,,,,,,,,,,,,,,,,"320 cm",,,,,,Brown,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,B2OBK,,98089,instock,,yes,5.99,,,,,,,,,B,,,,,,,,,,,,,,,,,,"220 cm",,,,,,Orange,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,publish,,,DUPLICATE12,,98085,instock,,yes,5.99,,,,,,,,,B,,,,,,,,,,,,,,,,,,"220 cm",,,,,,Red,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,publish,,,DUPLICATE12,,98084,instock,,yes,5.99,,,,,,,,,B,,,,,,,,,,,,,,,,,,"220 cm",,,,,,Red,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,DUPLICATE13,,97833,instock,,yes,5.99,,,,,,,,,B,,,,,,,,,,,,,,,,,,"220 cm",,,,,,Yellow,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,B2GBK,,98254,instock,,yes,5.99,,,,,,,,,B,,,,,,,,,,,,,,,,,,"220 cm",,,,,,Green,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,B2PBK,,98246,instock,,yes,5.99,,,,,,,,,B,,,,,,,,,,,,,,,,,,"220 cm",,,,,,Purple,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,B2BUBK,,98243,instock,,yes,5.99,,,,,,,,,B,,,,,,,,,,,,,,,,,,"220 cm",,,,,,Blue,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,publish,,,B2WBK,,97924,instock,,yes,5.99,,,,,,,,,B,,,,,,,,,,,,,,,,,,"220 cm",,,,,,white,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,publish,,,B2WBK,,97923,instock,,yes,5.99,,,,,,,,,B,,,,,,,,,,,,,,,,,,"220 cm",,,,,,white,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,B2BRBK,,98216,instock,,yes,5.99,,,,,,,,,B,,,,,,,,,,,,,,,,,,"220 cm",,,,,,Brown,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 "Belts: Black Belt with Coloured Striped",belts:-black-belt-with-coloured-striped,publish,"<p>100% cotton. Colour Fast. Width of belt 1.75 inches. If you do not see a belt which you are in need for your club grading please call on 0208 810 9449 as we have 100&#39;s of different kinds of grading belts in stock or e-mail us sales@playwell.co.uk</p>","<p>100% cotton. Colour Fast. Width of belt 1.75 inches. If you do not see a belt which you are in need for your club grading please call on 0208 810 9449 as we have 100&#39;s of different kinds of grading belts in stock or e-mail us sales@playwell.co.uk</p>",B,visible,,,no,,,,0.3,"https://www.playwell.co.uk/images/MULTISTRPEDBELTSPIC.jpg
 ",taxable,"Standard rate",variable,"Coloured Belts","Coloured Belts",,,,,,,,,,,,,,,,,,,,,,,"220 cm|250 cm|280 cm|300 cm|320 cm",0|1|1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
@@ -6671,28 +6671,28 @@ https://www.playwell.co.uk/images/BOGRAPHITE2PCTOOTHBLACKYELLOW1_03.jpg
 ,,publish,,,B6BUW,,3382,instock,,yes,6.19,,,,,,,,,B,,,,,,,,,,,,,,,,,,"300 cm",,,,,,Blue,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,B6BKW,,3372,instock,,yes,6.19,,,,,,,,,B,,,,,,,,,,,,,,,,,,"300 cm",,,,,,Black,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,DUPLICATE35,,3353,instock,,yes,6.19,,,,,,,,,B,,,,,,,,,,,,,,,,,,"300 cm",,,,,,Brown,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,publish,,,B5OW,,3248,instock,,yes,5.99,,,,,,,,,B,,,,,,,,,,,,,,,,,,"280 cm",,,,,,Orange,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,publish,,,B5RW,,3125,instock,,yes,5.99,,,,,,,,,B,,,,,,,,,,,,,,,,,,"280 cm",,,,,,Red,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,publish,,,B5OW,,3246,instock,,yes,5.99,,,,,,,,,B,,,,,,,,,,,,,,,,,,"280 cm",,,,,,Orange,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,publish,,,B5RW,,3124,instock,,yes,5.99,,,,,,,,,B,,,,,,,,,,,,,,,,,,"280 cm",,,,,,Red,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,B5YW,,264,instock,,yes,5.99,,,,,,,,,B,,,,,,,,,,,,,,,,,,"280 cm",,,,,,Yellow,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,B5GW,,3228,instock,,yes,5.99,,,,,,,,,B,,,,,,,,,,,,,,,,,,"280 cm",,,,,,Green,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,publish,,,DUPLICATE38,,3182,instock,,yes,5.99,,,,,,,,,B,,,,,,,,,,,,,,,,,,"280 cm",,,,,,Purple,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,publish,,,B5BUW,,3263,instock,,yes,5.99,,,,,,,,,B,,,,,,,,,,,,,,,,,,"280 cm",,,,,,Blue,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,publish,,,DUPLICATE38,,3178,instock,,yes,5.99,,,,,,,,,B,,,,,,,,,,,,,,,,,,"280 cm",,,,,,Purple,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,publish,,,B5BUW,,3259,instock,,yes,5.99,,,,,,,,,B,,,,,,,,,,,,,,,,,,"280 cm",,,,,,Blue,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,B5BKW,,3296,instock,,yes,5.99,,,,,,,,,B,,,,,,,,,,,,,,,,,,"280 cm",,,,,,Black,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,DUPLICATE34,,3090,instock,,yes,5.99,,,,,,,,,B,,,,,,,,,,,,,,,,,,"280 cm",,,,,,Brown,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,publish,,,B4OW,,2078,instock,,yes,5.99,,,,,,,,,B,,,,,,,,,,,,,,,,,,"250 cm",,,,,,Orange,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,publish,,,B4OW,,2065,instock,,yes,5.99,,,,,,,,,B,,,,,,,,,,,,,,,,,,"250 cm",,,,,,Orange,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,B4RW,,2318,instock,,yes,5.99,,,,,,,,,B,,,,,,,,,,,,,,,,,,"250 cm",,,,,,Red,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,publish,,,B4YW,,300,instock,,yes,5.99,,,,,,,,,B,,,,,,,,,,,,,,,,,,"250 cm",,,,,,Yellow,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,publish,,,B4GW,,2694,instock,,yes,5.99,,,,,,,,,B,,,,,,,,,,,,,,,,,,"250 cm",,,,,,Green,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,publish,,,DUPLICATE37,,2777,instock,,yes,5.99,,,,,,,,,B,,,,,,,,,,,,,,,,,,"250 cm",,,,,,Purple,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,publish,,,B4BUW,,2778,instock,,yes,5.99,,,,,,,,,B,,,,,,,,,,,,,,,,,,"250 cm",,,,,,Blue,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,publish,,,B4YW,,295,instock,,yes,5.99,,,,,,,,,B,,,,,,,,,,,,,,,,,,"250 cm",,,,,,Yellow,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,publish,,,B4GW,,2689,instock,,yes,5.99,,,,,,,,,B,,,,,,,,,,,,,,,,,,"250 cm",,,,,,Green,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,publish,,,DUPLICATE37,,2772,instock,,yes,5.99,,,,,,,,,B,,,,,,,,,,,,,,,,,,"250 cm",,,,,,Purple,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,publish,,,B4BUW,,2772,instock,,yes,5.99,,,,,,,,,B,,,,,,,,,,,,,,,,,,"250 cm",,,,,,Blue,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,B4BKW,,3254,instock,,yes,5.99,,,,,,,,,B,,,,,,,,,,,,,,,,,,"250 cm",,,,,,Black,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,publish,,,DUPLICATE33,,2894,instock,,yes,5.99,,,,,,,,,B,,,,,,,,,,,,,,,,,,"250 cm",,,,,,Brown,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,publish,,,DUPLICATE33,,2892,instock,,yes,5.99,,,,,,,,,B,,,,,,,,,,,,,,,,,,"250 cm",,,,,,Brown,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,B2OW,,2639,instock,,yes,5.99,,,,,,,,,B,,,,,,,,,,,,,,,,,,"220 cm",,,,,,Orange,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,publish,,,B2RW,,3073,instock,,yes,5.99,,,,,,,,,B,,,,,,,,,,,,,,,,,,"220 cm",,,,,,Red,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,publish,,,B2YW,,2925,instock,,yes,5.99,,,,,,,,,B,,,,,,,,,,,,,,,,,,"220 cm",,,,,,Yellow,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,publish,,,B2GW,,3189,instock,,yes,5.99,,,,,,,,,B,,,,,,,,,,,,,,,,,,"220 cm",,,,,,Green,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,publish,,,B2RW,,3068,instock,,yes,5.99,,,,,,,,,B,,,,,,,,,,,,,,,,,,"220 cm",,,,,,Red,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,publish,,,B2YW,,2920,instock,,yes,5.99,,,,,,,,,B,,,,,,,,,,,,,,,,,,"220 cm",,,,,,Yellow,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,publish,,,B2GW,,3184,instock,,yes,5.99,,,,,,,,,B,,,,,,,,,,,,,,,,,,"220 cm",,,,,,Green,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,B2PW,,3292,instock,,yes,5.99,,,,,,,,,B,,,,,,,,,,,,,,,,,,"220 cm",,,,,,Purple,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,publish,,,B2BUW,,3212,instock,,yes,5.99,,,,,,,,,B,,,,,,,,,,,,,,,,,,"220 cm",,,,,,Blue,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,publish,,,B2BUW,,3208,instock,,yes,5.99,,,,,,,,,B,,,,,,,,,,,,,,,,,,"220 cm",,,,,,Blue,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,B2BKW,,3369,instock,,yes,5.99,,,,,,,,,B,,,,,,,,,,,,,,,,,,"220 cm",,,,,,Black,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,DUPLICATE15,,3315,instock,,yes,5.99,,,,,,,,,B,,,,,,,,,,,,,,,,,,"220 cm",,,,,,Brown,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,B7OW,,3382,instock,,yes,6.19,,,,,,,,,B,,,,,,,,,,,,,,,,,,"320 cm",,,,,,Orange,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
@@ -6717,24 +6717,24 @@ https://www.playwell.co.uk/images/BOGRAPHITE2PCTOOTHBLACKYELLOW1_03.jpg
 ,,publish,,,B4WO,,3273,instock,,yes,5.99,,,,,,,,,B,,,,,,,,,,,,,,,,,,"250 cm",,,,,,Orange,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,B5WO,,3864,instock,,yes,5.99,,,,,,,,,B,,,,,,,,,,,,,,,,,,"280 cm",,,,,,Orange,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,B6WO,,3910,instock,,yes,6.19,,,,,,,,,B,,,,,,,,,,,,,,,,,,"300 cm",,,,,,Orange,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,publish,,,B7WO,,3886,instock,,yes,6.33,,,,,,,,,B,,,,,,,,,,,,,,,,,,"320 cm",,,,,,Orange,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,publish,,,B2WR,,2232,instock,,yes,5.99,,,,,,,,,B,,,,,,,,,,,,,,,,,,"220 cm",,,,,,Red,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,publish,,,B7WO,,3885,instock,,yes,6.33,,,,,,,,,B,,,,,,,,,,,,,,,,,,"320 cm",,,,,,Orange,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,publish,,,B2WR,,2227,instock,,yes,5.99,,,,,,,,,B,,,,,,,,,,,,,,,,,,"220 cm",,,,,,Red,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,B4WR,,2223,instock,,yes,5.99,,,,,,,,,B,,,,,,,,,,,,,,,,,,"250 cm",,,,,,Red,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,B5WR,,3670,instock,,yes,5.99,,,,,,,,,B,,,,,,,,,,,,,,,,,,"280 cm",,,,,,Red,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,B6WR,,3850,instock,,yes,6.19,,,,,,,,,B,,,,,,,,,,,,,,,,,,"300 cm",,,,,,Red,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,B7WR,,3884,instock,,yes,6.33,,,,,,,,,B,,,,,,,,,,,,,,,,,,"320 cm",,,,,,Red,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,publish,,,B2WY,,330,instock,,yes,5.99,,,,,,,,,B,,,,,,,,,,,,,,,,,,"220 cm",,,,,,Yellow,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,publish,,,B4WY,,48,instock,,yes,5.99,,,,,,,,,B,,,,,,,,,,,,,,,,,,"250 cm",,,,,,Yellow,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,publish,,,B2WY,,329,instock,,yes,5.99,,,,,,,,,B,,,,,,,,,,,,,,,,,,"220 cm",,,,,,Yellow,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,publish,,,B4WY,,45,instock,,yes,5.99,,,,,,,,,B,,,,,,,,,,,,,,,,,,"250 cm",,,,,,Yellow,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,B5WY,,3207,instock,,yes,5.99,,,,,,,,,B,,,,,,,,,,,,,,,,,,"280 cm",,,,,,Yellow,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,publish,,,B6WY,,3852,instock,,yes,6.19,,,,,,,,,B,,,,,,,,,,,,,,,,,,"300 cm",,,,,,Yellow,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,publish,,,B6WY,,3850,instock,,yes,6.19,,,,,,,,,B,,,,,,,,,,,,,,,,,,"300 cm",,,,,,Yellow,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,B7WY,,3824,instock,,yes,6.33,,,,,,,,,B,,,,,,,,,,,,,,,,,,"320 cm",,,,,,Yellow,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,B2WG,,3157,instock,,yes,5.99,,,,,,,,,B,,,,,,,,,,,,,,,,,,"220 cm",,,,,,Green,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,B4WG,,3432,instock,,yes,5.99,,,,,,,,,B,,,,,,,,,,,,,,,,,,"250 cm",,,,,,Green,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,B5WG,,3890,instock,,yes,5.99,,,,,,,,,B,,,,,,,,,,,,,,,,,,"280 cm",,,,,,Green,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,B6WG,,3912,instock,,yes,6.19,,,,,,,,,B,,,,,,,,,,,,,,,,,,"300 cm",,,,,,Green,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,publish,,,B7WG,,3909,instock,,yes,6.33,,,,,,,,,B,,,,,,,,,,,,,,,,,,"320 cm",,,,,,Green,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,publish,,,B7WG,,3906,instock,,yes,6.33,,,,,,,,,B,,,,,,,,,,,,,,,,,,"320 cm",,,,,,Green,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,B2WP,,3503,instock,,yes,5.99,,,,,,,,,B,,,,,,,,,,,,,,,,,,"220 cm",,,,,,Purple,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,publish,,,B4WP,,3651,instock,,yes,5.99,,,,,,,,,B,,,,,,,,,,,,,,,,,,"250 cm",,,,,,Purple,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,publish,,,B4WP,,3650,instock,,yes,5.99,,,,,,,,,B,,,,,,,,,,,,,,,,,,"250 cm",,,,,,Purple,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,B5WP,,3901,instock,,yes,5.99,,,,,,,,,B,,,,,,,,,,,,,,,,,,"280 cm",,,,,,Purple,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,B6WP,,3907,instock,,yes,6.19,,,,,,,,,B,,,,,,,,,,,,,,,,,,"300 cm",,,,,,Purple,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,B7WP,,3910,instock,,yes,6.33,,,,,,,,,B,,,,,,,,,,,,,,,,,,"320 cm",,,,,,Purple,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
@@ -6742,14 +6742,14 @@ https://www.playwell.co.uk/images/BOGRAPHITE2PCTOOTHBLACKYELLOW1_03.jpg
 ,,publish,,,B4WBU,,3498,instock,,yes,5.99,,,,,,,,,B,,,,,,,,,,,,,,,,,,"250 cm",,,,,,Blue,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,B5WBU,,3884,instock,,yes,5.99,,,,,,,,,B,,,,,,,,,,,,,,,,,,"280 cm",,,,,,Blue,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,B6WBU,,3908,instock,,yes,6.19,,,,,,,,,B,,,,,,,,,,,,,,,,,,"300 cm",,,,,,Blue,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,publish,,,B7WBU,,3907,instock,,yes,6.33,,,,,,,,,B,,,,,,,,,,,,,,,,,,"320 cm",,,,,,Blue,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,publish,,,B7WBU,,3905,instock,,yes,6.33,,,,,,,,,B,,,,,,,,,,,,,,,,,,"320 cm",,,,,,Blue,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,DUPLICATE16,,3450,instock,,yes,5.99,,,,,,,,,B,,,,,,,,,,,,,,,,,,"220 cm",,,,,,Black,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,DUPLICATE17,,3526,instock,,yes,5.99,,,,,,,,,B,,,,,,,,,,,,,,,,,,"250 cm",,,,,,Black,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,DUPLICATE18,,3836,instock,,yes,5.99,,,,,,,,,B,,,,,,,,,,,,,,,,,,"280 cm",,,,,,Black,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,DUPLICATE19,,3903,instock,,yes,6.19,,,,,,,,,B,,,,,,,,,,,,,,,,,,"300 cm",,,,,,Black,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,DUPLICATE20,,3898,instock,,yes,6.33,,,,,,,,,B,,,,,,,,,,,,,,,,,,"320 cm",,,,,,Black,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,B2WBR,,3669,instock,,yes,5.99,,,,,,,,,B,,,,,,,,,,,,,,,,,,"220 cm",,,,,,Brown,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,publish,,,DUPLICATE21,,3778,instock,,yes,5.99,,,,,,,,,B,,,,,,,,,,,,,,,,,,"250 cm",,,,,,Brown,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,publish,,,DUPLICATE21,,3777,instock,,yes,5.99,,,,,,,,,B,,,,,,,,,,,,,,,,,,"250 cm",,,,,,Brown,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,DUPLICATE22,,3895,instock,,yes,5.99,,,,,,,,,B,,,,,,,,,,,,,,,,,,"280 cm",,,,,,Brown,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,DUPLICATE23,,3912,instock,,yes,6.19,,,,,,,,,B,,,,,,,,,,,,,,,,,,"300 cm",,,,,,Brown,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,B7WBR,,3910,instock,,yes,6.33,,,,,,,,,B,,,,,,,,,,,,,,,,,,"320 cm",,,,,,Brown,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
@@ -7139,7 +7139,7 @@ https://www.playwell.co.uk/images/satinkungtrousers1_01.jpg
 
 <p>&nbsp;</p>",WTFDELUXUNI,visible,,,no,,,,0.35,"https://www.playwell.co.uk/images/WACOKUWTFWHITEV.jpg
 ",taxable,"Standard rate",variable,"Taekwondo Uniforms and Trousers","Taekwondo Uniforms and Trousers",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,000/110cm,0|1|1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,publish,,,WTFDELUXUNI000,,1,instock,,yes,17.99,,,,,,,,,WTFDELUXUNI,,,,,,000/110cm,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,publish,,,WTFDELUXUNI000,,0,outofstock,,yes,17.99,,,,,,,,,WTFDELUXUNI,,,,,,000/110cm,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 "Bo Staff Bamboo: Skin -  6ft or  (72"" )",bo-staff-bamboo:-skin----6ft-or--(72&quot;-),publish,"<p>Tough BO Staff made from Bamboo With Skin: &nbsp;Total height is 72 inches long with a diameter length varies from stick to stick, 1&quot; - 1.15. Sold as singles.&nbsp;</p>
 
 <p>&nbsp;</p>
@@ -7164,7 +7164,7 @@ https://www.playwell.co.uk/images/satinkungtrousers1_01.jpg
 
 <div>&nbsp;</div>
 
-<p>&nbsp;</p>",BOBS,visible,121,instock,no,yes,29.99,,18,"https://www.playwell.co.uk/images/bamboobostaff.jpg
+<p>&nbsp;</p>",BOBS,visible,120,instock,no,yes,29.99,,18,"https://www.playwell.co.uk/images/bamboobostaff.jpg
 ",taxable,"Standard rate",simple,"Bamboo And Rattan Bo Staffs","Bamboo And Rattan Bo Staffs",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 "Bo Staff Plain Rattan 72"" - PRE ORDER",bo-staff-plain-rattan-72&quot;---pre-order,publish,"<p>Bo staff made of plain Rattan. Total Length 72 inches (6ft), diameter length approx: 1.2 inches (varies on batch). Slightly Flexible.</p>
 
@@ -7481,7 +7481,7 @@ https://www.playwell.co.uk/images/boredstraight1_02.jpg
 
 <p>&nbsp;</p>
 
-<p>&nbsp;</p>",KWRD,visible,56,instock,no,yes,28.98,,0.35,"https://www.playwell.co.uk/images/kamaredoak.jpg
+<p>&nbsp;</p>",KWRD,visible,55,instock,no,yes,28.98,,0.35,"https://www.playwell.co.uk/images/kamaredoak.jpg
 ",taxable,"Standard rate",simple,Kamas,Kamas,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 "Wooden Kama Black",wooden-kama-black,publish,"<p>wooden Kama. Made of Oak Wood. Total Length 18 inches. Length of Blade 8 inches . Diameter Length approx: 1.1 inches. Sold as pairs.</p>
 
@@ -7626,7 +7626,7 @@ https://www.playwell.co.uk/images/W204_01.jpg
 ",taxable,"Standard rate",variable,"Wooden Swords, Tantos, Shotos","Wooden Swords, Tantos, Shotos",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"Cherry Oak|Red Oak|Black Oak",0|1|1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,BKSROPEDCH,,21,instock,,yes,39.99,,,,,,,,,BKSROPED,,,"Cherry Oak",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,BKSROPEDR,,23,instock,,yes,39.99,,,,,,,,,BKSROPED,,,"Red Oak",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,publish,,,BKSROPEDB,,31,instock,,yes,39.99,,,,,,,,,BKSROPED,,,"Black Oak",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,publish,,,BKSROPEDB,,30,instock,,yes,39.99,,,,,,,,,BKSROPED,,,"Black Oak",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 "Kendo Shinai: Beginners",kendo-shinai:-beginners,publish,"<p>Kendo Shinai. A split bamboo stick mostly used in kendo. Suede handle and end with tension ties. Comes with Tsube. Sizes Given In Inches. NO34 - 41&quot; Total Length NO36 - 43.5&quot; Total Length NO38 - 46&quot; Total Length</p>
 
 <p>&nbsp;</p>","<p>Kendo Shinai. A split bamboo stick mostly used in kendo. Suede handle and end with tension ties. Comes with Tsube. Sizes Given In Inches. NO34 - 41&quot; Total Length NO36 - 43.5&quot; Total Length NO38 - 46&quot; Total Length</p>
@@ -7649,7 +7649,7 @@ https://www.playwell.co.uk/images/W204_01.jpg
 
 <p>&nbsp;</p>
 
-<p>&nbsp;</p>",NBOK,visible,79,instock,no,yes,17.99,,9,"https://www.playwell.co.uk/images/W0839.jpg
+<p>&nbsp;</p>",NBOK,visible,77,instock,no,yes,17.99,,9,"https://www.playwell.co.uk/images/W0839.jpg
 ",taxable,"Standard rate",simple,"Wooden Swords, Tantos, Shotos","Wooden Swords, Tantos, Shotos",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 "Suburito Bokken 46 inches - PRE ORDER",suburito-bokken-46-inches---pre-order,publish,"<p>&nbsp;Made of&nbsp; High Grade ( A) Quality Wood ( Which is similar to Japanese Wooden weapons at less third of the price )</p>
 
@@ -7724,7 +7724,7 @@ https://www.playwell.co.uk/images/W204_01.jpg
 
 Perfect gift for Teenagers and Adults","This stylish 5"" wide x 3.5"" tall wallet is perfect for martial arts students and instructors. It features a velcro closure to help keep your money from falling out. Makes a great Christmas gift!
 
-Perfect gift for Teenagers and Adults",YINYANGWALLET,visible,21,instock,no,yes,7.98,,0.35,"https://www.playwell.co.uk/images/YINYANGWALLET.jpg
+Perfect gift for Teenagers and Adults",YINYANGWALLET,visible,20,instock,no,yes,7.98,,0.35,"https://www.playwell.co.uk/images/YINYANGWALLET.jpg
 ",taxable,"Standard rate",simple,"Martial Arts Gifts","Martial Arts Gifts",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 "Antique Tai Chi Sword - (D490-B5) - PRE ORDER",antique-tai-chi-sword---(d490-b5)---pre-order,publish,"<p>Tai sword Made of Stainless Steel. Tip of the Blade Does have a bit of flex in it, . Comes With Scabbard as shown in picture.&nbsp; Total Length approx&nbsp;40 inches</p>
 
@@ -8252,7 +8252,7 @@ https://www.playwell.co.uk/images/Ringside-Pinnacle-Series-Boxing-Leather-Bar-He
 
 <p>Made of&nbsp; High Grade ( A) Quality Wood ( Which is similar to Japanese Wooden weapons at less third of the price )</p>
 
-<p>&nbsp;</p>",SHOTOROPE,visible,162,instock,no,yes,22.98,,0.35,"https://www.playwell.co.uk/images/Wooden-Shoto-Red-Roped-Handle.jpg
+<p>&nbsp;</p>",SHOTOROPE,visible,161,instock,no,yes,22.98,,0.35,"https://www.playwell.co.uk/images/Wooden-Shoto-Red-Roped-Handle.jpg
 ",taxable,"Standard rate",simple,"Wooden Swords, Tantos, Shotos","Wooden Swords, Tantos, Shotos",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 "Wooden Oak Tanto",wooden-oak-tanto,publish,"<p>Wooden Tanto now available in red oak, black oak or traditional Wood oak. Approx length 29cm 11.5 inches. Used as a replica knife</p>
 
@@ -8264,8 +8264,8 @@ https://www.playwell.co.uk/images/Ringside-Pinnacle-Series-Boxing-Leather-Bar-He
 
 <p>Made of&nbsp; High Grade ( A) Quality Wood ( Which is similar to Japanese Wooden weapons at less third of the price )</p>",TNTO,visible,,,no,,,,0.35,"https://www.playwell.co.uk/images/00811.jpg
 ",taxable,"Standard rate",variable,"Wooden Swords, Tantos, Shotos","Wooden Swords, Tantos, Shotos",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"White Oak|Red Oak",0|1|1,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,publish,,,TNTOWH,,52,instock,,yes,8.99,,,,,,,,,TNTO,,,"White Oak",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,publish,,,TNTORD,,380,instock,,yes,8.99,,,,,,,,,TNTO,,,"Red Oak",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,publish,,,TNTOWH,,51,instock,,yes,8.99,,,,,,,,,TNTO,,,"White Oak",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,publish,,,TNTORD,,379,instock,,yes,8.99,,,,,,,,,TNTO,,,"Red Oak",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 "Wing Chun Rattan Training Rings",wing-chun-rattan-training-rings,publish,"<p>Wing Chun Rattan Training Rings Made from premium quality Rattan, These Wing Chun Chi Sau Rattan Rings help you work on your arm conditioning as well as your hand positioning within you Wing Chun Kung Fu Drills and Forms</p>
 
 <p>&nbsp;</p>
@@ -8333,7 +8333,7 @@ https://www.playwell.co.uk/images/Ringside-Pinnacle-Series-Boxing-Leather-Bar-He
 
 <p>&nbsp;</p>
 
-<p>&nbsp;</p>",TN,visible,76,instock,no,yes,27.99,,0.35,"https://www.playwell.co.uk/images/kidstonfa.jpg
+<p>&nbsp;</p>",TN,visible,74,instock,no,yes,27.99,,0.35,"https://www.playwell.co.uk/images/kidstonfa.jpg
 ",taxable,"Standard rate",simple,Tonfas,Tonfas,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 "Tonfa Natural Oak Childrens 14 Inches",tonfa-natural-oak-childrens-14-inches,publish,"<p>Wooden Tonfa made for children. Made of Hardwood. Total Length 14 Inches. Sold In pairs</p>
 
@@ -8351,7 +8351,7 @@ https://www.playwell.co.uk/images/Ringside-Pinnacle-Series-Boxing-Leather-Bar-He
 
 <p>&nbsp;</p>
 
-<p style=""margin: 0px;"">&nbsp;</p>",TRDCHILD14,visible,60,instock,no,yes,19.98,,0.35,"https://www.playwell.co.uk/images/kidstonfa.jpg
+<p style=""margin: 0px;"">&nbsp;</p>",TRDCHILD14,visible,59,instock,no,yes,19.98,,0.35,"https://www.playwell.co.uk/images/kidstonfa.jpg
 ",taxable,"Standard rate",simple,Tonfas,Tonfas,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 "Tonfa Black Oak Childrens 14""",tonfa-black-oak-childrens-14&quot;,publish,"<p>Wooden Tonfa made for children. Made of Hardwood. Total Length 14 Inches. Handle Length is 4 Inches, ( Slimmer Handles Sold In pairs</p>
 
@@ -8667,7 +8667,7 @@ https://www.playwell.co.uk/images/cerem1_05.jpg
 ",taxable,"Standard rate",variable,"Kama's and Sais","Kama's and Sais",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"18 Inches|21.5 Inches|19.5 Inches|15 Inches",0|1|1,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,S18,,16,instock,,yes,79.98,,,,,,,,,S,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"18 Inches",,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,S21.5,,17,instock,,yes,79.98,,,,,,,,,S,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"21.5 Inches",,,,,,,,,,,,,,,,,,,,,,,,
-,,publish,,,S195,,8,instock,,yes,79.98,,,,,,,,,S,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"19.5 Inches",,,,,,,,,,,,,,,,,,,,,,,,
+,,publish,,,S195,,7,instock,,yes,79.98,,,,,,,,,S,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"19.5 Inches",,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,S15,,12,instock,,yes,79.98,,,,,,,,,S,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"15 Inches",,,,,,,,,,,,,,,,,,,,,,,,
 "Sai Chrome Daggers - Round",sai-chrome-daggers---round,publish,"<p>sai enables the practitioner to train with deadly speed and accuracy. The monouchi (shaft) of the sai is octagonal with an imitation leather handle. Sold in pairs.</p>
 
@@ -8692,7 +8692,7 @@ https://www.playwell.co.uk/images/cerem1_05.jpg
 <p>&nbsp;</p>",SR,visible,,,no,,,,1,"https://www.playwell.co.uk/images/Sai-Chrome-Round.jpg
 ",taxable,"Standard rate",variable,"Kama's and Sais","Kama's and Sais",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"21.5 Inches|18 Inches|19.5 Inches|15 Inches",0|1|1,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,SR21.5,,3,instock,,yes,79.98,,,,,,,,,SR,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"21.5 Inches",,,,,,,,,,,,,,,,,,,,,,,,
-,,publish,,,SR18,,13,instock,,yes,79.98,,,,,,,,,SR,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"18 Inches",,,,,,,,,,,,,,,,,,,,,,,,
+,,publish,,,SR18,,12,instock,,yes,79.98,,,,,,,,,SR,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"18 Inches",,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,SR19.5,,11,instock,,yes,79.98,,,,,,,,,SR,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"19.5 Inches",,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,SR15,,2,instock,,yes,79.98,,,,,,,,,SR,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"15 Inches",,,,,,,,,,,,,,,,,,,,,,,,
 "Jutte - PRE ORDER",jutte---pre-order,publish,"<p>Made Of Chrome Steel, Comes with tassle. Total Length of Jutte approx 15 inches. Sold In Pairs</p>
@@ -9204,7 +9204,7 @@ Water resistant and non-tear nylon lining<br />
 Nylon web straps<br />
 <br />
 Height Diameter Weight<br />
-180 cm 36 cm 36 - 42 kg</p>",hb6,visible,17,instock,no,yes,289.98,,50,"https://www.playwell.co.uk/images/hb6.jpg
+180 cm 36 cm 36 - 42 kg</p>",hb6,visible,0,outofstock,no,yes,289.98,,50,"https://www.playwell.co.uk/images/hb6.jpg
 ",taxable,"Standard rate",simple,"Punching Bags","Punching Bags",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 "Rubber Three Sectional Staff with Metal BB",rubber-three-sectional-staff-with-metal-bb,publish,"<p>Totale length of each section of the staff is approx: 24 inches. Length of metal chain approx: 5.5 inches (7 links in chain). Diameter length is approx 1.2 inches</p>
 
@@ -9453,7 +9453,7 @@ https://www.playwell.co.uk/images/headgear_standup_elite_neo_matte_black_hd_01_0
 https://www.playwell.co.uk/images/tangbluetrim_01.jpg
 ",taxable,"Standard rate",variable,"Tang Soo Do Uniforms And Equipment","Tang Soo Do Uniforms And Equipment",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"White with Blue Trim|White with Black Trim",0|1|1,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,TSDBU3,,537,instock,,yes,69.99,,,,,,,,,TSD,,,"White with Blue Trim",,,3/160cm,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,publish,,,TSDUBK3,,7,instock,,yes,69.99,,,,,,,,,TSD,,,"White with Black Trim",,,3/160cm,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,publish,,,TSDUBK3,,6,instock,,yes,69.99,,,,,,,,,TSD,,,"White with Black Trim",,,3/160cm,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,TSDUBU4,,0,outofstock,,yes,70.68,,,,,,,,,TSD,,,"White with Blue Trim",,,4/170cm,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,TSDUBK4,,515,instock,,yes,70.68,,,,,,,,,TSD,,,"White with Black Trim",,,4/170cm,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,TSDUBU5,,523,instock,,yes,71.69,,,,,,,,,TSD,,,"White with Blue Trim",,,5/180cm,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
@@ -9630,7 +9630,7 @@ https://www.playwell.co.uk/images/VENUMELITEBBGLOVES1_02.jpg
 
 <p>&nbsp;</p>",WTFBAG,visible,0,outofstock,no,yes,28.99,,0.45,"https://www.playwell.co.uk/images/191_2.jpg
 ",taxable,"Standard rate",simple,"Sport Gym Bags & BackPacks","Sport Gym Bags & BackPacks",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-"WKF Approved Sport Bag",wkf-approved-sport-bag,publish,"<p>WKF Approved 24&quot; Carry Bag.</p>","<p>WKF Approved 24&quot; Carry Bag.</p>",WKFBAG,visible,16,instock,no,yes,24.99,,0.45,"https://www.playwell.co.uk/images/wkfholdall.jpg
+"WKF Approved Sport Bag",wkf-approved-sport-bag,publish,"<p>WKF Approved 24&quot; Carry Bag.</p>","<p>WKF Approved 24&quot; Carry Bag.</p>",WKFBAG,visible,15,instock,no,yes,24.99,,0.45,"https://www.playwell.co.uk/images/wkfholdall.jpg
 ",taxable,"Standard rate",simple,"Sport Gym Bags & BackPacks","Sport Gym Bags & BackPacks",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 "Maxi Flex Leg Stretcher",maxi-flex-leg-stretcher,publish,"<p>It&#39;s light, it&#39;s portable, it&#39;s easy to use and it&#39;s great value. A great device for improving your splits. Complete with its own carry case. The pully works by a simple spring mechanism. Made from sturdy metal with a plastic seat</p>","<p>It&#39;s light, it&#39;s portable, it&#39;s easy to use and it&#39;s great value. A great device for improving your splits. Complete with its own carry case. The pully works by a simple spring mechanism. Made from sturdy metal with a plastic seat</p>",LSMAXI,visible,2,instock,no,yes,119.99,,5,"https://www.playwell.co.uk/images/maxiflex.jpg
 ",taxable,"Standard rate",simple,"Leg Stretching Machines","Leg Stretching Machines",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
@@ -10387,7 +10387,7 @@ https://www.playwell.co.uk/images/choifocuspads1_03.jpg
 ",taxable,"Standard rate",simple,"Choi Kwang Do Suits And equipment","Choi Kwang Do Suits And equipment",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 "Martial Arts  Solid Satin Plain Gold Belt",martial-arts--solid-satin-plain-gold-belt,publish,"<p>Satin Coloured Belt in Gold Colour. 1.75 inch Widh</p>","<p>Satin Coloured Belt in Gold Colour. 1.75 inch Widh</p>",B,visible,,,no,,,,0.35,"https://www.playwell.co.uk/images/choigoldbelt.jpg
 ",taxable,"Standard rate",variable,"Coloured Belts","Coloured Belts",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"220 cm|250 cm|280 cm|300 cm|320 cm",0|1|1,,,,,,,,,,,,,,,,,,,,,,,,,
-,,publish,,,B2GD,,29,instock,,yes,6.99,,,,,,,,,B,,,,,,,,,,,,,,,,,,"220 cm",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,publish,,,B2GD,,28,instock,,yes,6.99,,,,,,,,,B,,,,,,,,,,,,,,,,,,"220 cm",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,B4GD,,7,instock,,yes,6.99,,,,,,,,,B,,,,,,,,,,,,,,,,,,"250 cm",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,B5GD,,441,instock,,yes,6.99,,,,,,,,,B,,,,,,,,,,,,,,,,,,"280 cm",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,B6GD,,628,instock,,yes,6.99,,,,,,,,,B,,,,,,,,,,,,,,,,,,"300 cm",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
@@ -11821,7 +11821,7 @@ https://www.playwell.co.uk/images/DOUBLEBLACK1_01.jpg
 https://www.playwell.co.uk/images/DOUBLEBLACK1_02.jpg
 ",taxable,"Standard rate",variable,Headguards,Headguards,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"X Large|Large|Medium|Small",0|1|1,,,,,,,,,,,,,,,,,,,
 ,,publish,,,DHGBKDOUBLEXL,,0,outofstock,,yes,29.99,,,,,,,,,DHGBKDOUBLE,,,,,,"X Large",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,publish,,,DHGBKDOUBLEL,,15,instock,,yes,29.99,,,,,,,,,DHGBKDOUBLE,,,,,,Large,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,publish,,,DHGBKDOUBLEL,,14,instock,,yes,29.99,,,,,,,,,DHGBKDOUBLE,,,,,,Large,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,DHGBKDOUBLEM,,35,instock,,yes,29.99,,,,,,,,,DHGBKDOUBLE,,,,,,Medium,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,DHGBKDOUBLES,,37,instock,,yes,29.99,,,,,,,,,DHGBKDOUBLE,,,,,,Small,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 "Childrens 220cm Striped Belts",childrens-220cm-striped-belts,publish,"<p>100% cotton. Colour Fast. Width of belt 1.75 inches. If you do not see a belt which you are in need for your club grading please call on 0208 810 9449 as we have 100&#39;s of different kinds of grading belts in stock or e-mail us sales@playwell.co.uk</p>","<p>100% cotton. Colour Fast. Width of belt 1.75 inches. If you do not see a belt which you are in need for your club grading please call on 0208 810 9449 as we have 100&#39;s of different kinds of grading belts in stock or e-mail us sales@playwell.co.uk</p>",B,visible,,,no,,,,0.36,"https://www.playwell.co.uk/images/MULTISTRPEDBELTSPIC.jpg
@@ -12103,7 +12103,7 @@ https://www.playwell.co.uk/images/compkama_01.jpg
 ",taxable,"Standard rate",variable,"Coloured Belts","Coloured Belts",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"Brown w/ 2 White Stripes|Brown w/ 2 Red Stripes|Purple W/ 2 White Stripes|Brown W/ 2 Black Stripes",0|1|1,,,,,,,,,,,,,,,,,,,
 ,,publish,,,B4BR2W,,793,instock,,yes,6.99,,,,,,,,,B,,,"Brown w/ 2 White Stripes",,,,,,,,,,,,,,,"250 cm",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,B4BR2R,,875,instock,,yes,6.99,,,,,,,,,B,,,"Brown w/ 2 Red Stripes",,,,,,,,,,,,,,,"250 cm",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,publish,,,B4P2W,,866,instock,,yes,6.99,,,,,,,,,B,,,"Purple W/ 2 White Stripes",,,,,,,,,,,,,,,"250 cm",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,publish,,,B4P2W,,865,instock,,yes,6.99,,,,,,,,,B,,,"Purple W/ 2 White Stripes",,,,,,,,,,,,,,,"250 cm",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,,,0,outofstock,,yes,6.99,,,,,,,,,B,,,"Brown W/ 2 Black Stripes",,,,,,,,,,,,,,,"250 cm",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,B5BR2W,,755,instock,,yes,6.99,,,,,,,,,B,,,"Brown w/ 2 White Stripes",,,,,,,,,,,,,,,"280 cm",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,B5BR2R,,884,instock,,yes,6.99,,,,,,,,,B,,,"Brown w/ 2 Red Stripes",,,,,,,,,,,,,,,"280 cm",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
@@ -12963,7 +12963,7 @@ https://www.playwell.co.uk/images/universalcasepic1_04.jpg
 
 <p>&nbsp;</p>
 
-<p>&nbsp;</p>",PPBT,visible,438,instock,no,yes,16.98,,0.35,"https://www.playwell.co.uk/images/ppbaton1.jpg
+<p>&nbsp;</p>",PPBT,visible,437,instock,no,yes,16.98,,0.35,"https://www.playwell.co.uk/images/ppbaton1.jpg
 https://www.playwell.co.uk/images/ppbaton1_01.jpg
 https://www.playwell.co.uk/images/ppbaton1_02.jpg
 ",taxable,"Standard rate",simple,"Rubber/Foam/Plastic Weapons","Rubber/Foam/Plastic Weapons",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
@@ -14268,7 +14268,7 @@ https://www.playwell.co.uk/images/idfvest1_03.jpg
 
 <p>they have the advantages of being virtually unbreakable and remarkably stiff and cut resistant.</p>
 
-<p>&nbsp;</p>",PPNB,visible,11,instock,no,yes,17.99,,1,"https://www.playwell.co.uk/images/NEWPICPPNINJABOKKEN1.jpg
+<p>&nbsp;</p>",PPNB,visible,7,instock,no,yes,17.99,,1,"https://www.playwell.co.uk/images/NEWPICPPNINJABOKKEN1.jpg
 https://www.playwell.co.uk/images/NEWPICPPNINJABOKKEN1_01.jpg
 https://www.playwell.co.uk/images/NEWPICPPNINJABOKKEN1_02.jpg
 ",taxable,"Standard rate",simple,"Rubber/Foam/Plastic Weapons","Rubber/Foam/Plastic Weapons",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
@@ -14314,7 +14314,7 @@ https://www.playwell.co.uk/images/NEWPICPPNINJABOKKEN1_02.jpg
 <p style=""margin: 0px;"">&nbsp;</p>
 
 <div>&nbsp;</div>
-</div>",PPKARAMCOMBAT,visible,53,instock,no,yes,9.98,,0.55,"https://www.playwell.co.uk/images/combatkarambit1.jpg
+</div>",PPKARAMCOMBAT,visible,51,instock,no,yes,9.98,,0.55,"https://www.playwell.co.uk/images/combatkarambit1.jpg
 https://www.playwell.co.uk/images/combatkarambit1_01.jpg
 https://www.playwell.co.uk/images/combatkarambit1_02.jpg
 https://www.playwell.co.uk/images/combatkarambit1_03.jpg
@@ -16746,7 +16746,7 @@ https://www.playwell.co.uk/images/NEWPICDAITO1_02.jpg
 
 <p>&nbsp;</p>
 
-<p>&nbsp;</p>",JOBS,visible,97,instock,no,yes,27.99,,1,"https://www.playwell.co.uk/images/W003.gif
+<p>&nbsp;</p>",JOBS,visible,96,instock,no,yes,27.99,,1,"https://www.playwell.co.uk/images/W003.gif
 ",taxable,"Standard rate",simple,"Jo Staffs","Jo Staffs",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 "Playwell Premium Fleece Dragon Hoody  - Black - PROMOTIONAL ITEM",playwell-premium-fleece-dragon-hoody----black---promotional-item,publish,"<p>Premium Quality Dragon Playwell Hoody Sweatshirt Made from 100% Cotton Features : Full Embrodeiry Front and Back&nbsp;</p>
 
@@ -16800,7 +16800,7 @@ https://www.playwell.co.uk/images/NEWPICDAITO1_02.jpg
 
 <p>They are crafted from 100% leather and top-quality, heavy foam padding/. Sold As Pairs.&nbsp;</p>
 
-<p>Size In Inches: 12.75&quot; x 8&quot; 2.75</p>",FMJUMHYBR,visible,15,instock,no,yes,69.98,,0.95,"https://www.playwell.co.uk/images/thaifocus1.jpg
+<p>Size In Inches: 12.75&quot; x 8&quot; 2.75</p>",FMJUMHYBR,visible,14,instock,no,yes,69.98,,0.95,"https://www.playwell.co.uk/images/thaifocus1.jpg
 https://www.playwell.co.uk/images/thaifocus1_01.jpg
 https://www.playwell.co.uk/images/thaifocus1_02.jpg
 https://www.playwell.co.uk/images/thaifocus1_03.jpg
@@ -16928,7 +16928,7 @@ https://www.playwell.co.uk/images/TASERNEWPIC1_01.jpg
 https://www.playwell.co.uk/images/TASERNEWPIC1_02.jpg
 https://www.playwell.co.uk/images/TASERNEWPIC1_03.jpg
 ",taxable,"Standard rate",simple,"Rubber/Foam/Plastic Weapons","Rubber/Foam/Plastic Weapons",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-"Realistic TP Rubber HK USP Compact Training Hand Gun - M005",realistic-tp-rubber-hk-usp-compact-training-hand-gun---m005,publish,"<p>Black rubber hand gun replica with mock trigger. Realistic design by Playwell for use and training in method of non-deadly force. Measures: 7.5 inches in length and 5 inches width. Weighs 1 pound. Colour of the gun is subject to Black</p>","<p>Black rubber hand gun replica with mock trigger. Realistic design by Playwell for use and training in method of non-deadly force. Measures: 7.5 inches in length and 5 inches width. Weighs 1 pound. Colour of the gun is subject to Black</p>",RGUSPM005,visible,75,instock,no,yes,19.98,,0.35,"https://www.playwell.co.uk/images/uspguna.jpg
+"Realistic TP Rubber HK USP Compact Training Hand Gun - M005",realistic-tp-rubber-hk-usp-compact-training-hand-gun---m005,publish,"<p>Black rubber hand gun replica with mock trigger. Realistic design by Playwell for use and training in method of non-deadly force. Measures: 7.5 inches in length and 5 inches width. Weighs 1 pound. Colour of the gun is subject to Black</p>","<p>Black rubber hand gun replica with mock trigger. Realistic design by Playwell for use and training in method of non-deadly force. Measures: 7.5 inches in length and 5 inches width. Weighs 1 pound. Colour of the gun is subject to Black</p>",RGUSPM005,visible,74,instock,no,yes,19.98,,0.35,"https://www.playwell.co.uk/images/uspguna.jpg
 https://www.playwell.co.uk/images/uspguna_01.jpg
 https://www.playwell.co.uk/images/uspguna_02.jpg
 https://www.playwell.co.uk/images/uspguna_03.jpg
@@ -17869,7 +17869,7 @@ https://www.playwell.co.uk/images/badprogloves1_03.jpg
 
 <p>&nbsp;</p>
 
-<p>&nbsp;</p>",BKCRD,visible,83,instock,no,yes,22.98,,5,"https://www.playwell.co.uk/images/bokkenchildred1.jpg
+<p>&nbsp;</p>",BKCRD,visible,82,instock,no,yes,22.98,,5,"https://www.playwell.co.uk/images/bokkenchildred1.jpg
 https://www.playwell.co.uk/images/bokkenchildred1_01.jpg
 https://www.playwell.co.uk/images/bokkenchildred1_02.jpg
 ",taxable,"Standard rate",simple,"Wooden Swords, Tantos, Shotos","Wooden Swords, Tantos, Shotos",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
@@ -18661,7 +18661,7 @@ https://www.playwell.co.uk/images/wacokudoublefloppy1_02.jpg
 
 <p>&nbsp;</p>
 
-<p>&nbsp;</p>",PPAXEDOUBLE,visible,18,instock,no,yes,32.99,,1,"https://www.playwell.co.uk/images/doubleaxe1.jpg
+<p>&nbsp;</p>",PPAXEDOUBLE,visible,0,outofstock,no,yes,32.99,,1,"https://www.playwell.co.uk/images/doubleaxe1.jpg
 https://www.playwell.co.uk/images/doubleaxe1_01.jpg
 https://www.playwell.co.uk/images/doubleaxe1_02.jpg
 ",taxable,"Standard rate",simple,"Rubber/Foam/Plastic Weapons","Rubber/Foam/Plastic Weapons",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
@@ -18917,7 +18917,7 @@ https://www.playwell.co.uk/images/black2redcottonnew1_03.jpg
 ,,publish,,,B4OR,,999062,instock,,yes,1.99,,,,,,,,,B4,,,,,,,,,,,,,,,,,,,,,,,,"Orange Belt - Red Stripes",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,B4BKO,,999077,instock,,yes,1.99,,,,,,,,,B4,,,,,,,,,,,,,,,,,,,,,,,,"Black Belt - Orange Stripes",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,B4OP,,30,instock,,yes,1.99,,,,,,,,,B4,,,,,,,,,,,,,,,,,,,,,,,,"Orange Belt - Purple Stripes",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,publish,,,B4BUBR,,999066,instock,,yes,1.99,,,,,,,,,B4,,,,,,,,,,,,,,,,,,,,,,,,"Blue Belt - Brown Stripes",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,publish,,,B4BUBR,,999062,instock,,yes,1.99,,,,,,,,,B4,,,,,,,,,,,,,,,,,,,,,,,,"Blue Belt - Brown Stripes",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,B4BUG,,999092,instock,,yes,1.99,,,,,,,,,B4,,,,,,,,,,,,,,,,,,,,,,,,"Blue Belt - Green Stripes",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,B4BUP,,999013,instock,,yes,1.99,,,,,,,,,B4,,,,,,,,,,,,,,,,,,,,,,,,"Blue Belt - Purple Stripes",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,B4GR,,999080,instock,,yes,1.99,,,,,,,,,B4,,,,,,,,,,,,,,,,,,,,,,,,"Green Belt - Red Stripes",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
@@ -19496,7 +19496,7 @@ https://www.playwell.co.uk/images/championfocus1_03.jpg
 
 <p>Measurements - Length - 41cm, Handle Width 2.5cm, Blade Length 22cm, Second Blade - 10.5cm</p>","<p>Competiton Kamas Made of Lotus wood. Kamas Are lightweight. Blades are made of Aluminium With Holes for increased aerodynamic efficiency and speed control. Kamas are Double Bladed, comes with Holographic prism Design on Handles of Kamas to make you stand out from the Crowd During Demo&#39;s or Competitons. Limited Stocks</p>
 
-<p>Measurements - Length - 41cm, Handle Width 2.5cm, Blade Length 22cm, Second Blade - 10.5cm</p>",KEAGDOUBLEBLADEBK,visible,23,instock,no,yes,49.99,,0.35,"https://www.playwell.co.uk/images/doublesilverblack1.jpg
+<p>Measurements - Length - 41cm, Handle Width 2.5cm, Blade Length 22cm, Second Blade - 10.5cm</p>",KEAGDOUBLEBLADEBK,visible,21,instock,no,yes,49.99,,0.35,"https://www.playwell.co.uk/images/doublesilverblack1.jpg
 https://www.playwell.co.uk/images/doublesilverblack1_01.jpg
 https://www.playwell.co.uk/images/doublesilverblack1_02.jpg
 https://www.playwell.co.uk/images/doublesilverblack1_03.jpg
@@ -19700,7 +19700,7 @@ https://www.playwell.co.uk/images/WKFBLUESHIN_01.jpg
 ",taxable,"Standard rate",variable,"WKF Approved Karate Protective Equipment","WKF Approved Karate Protective Equipment",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Blue|Red,0|1|1,,,,,,,,,,
 ,,publish,,,WKFSIBUM,,5,instock,,yes,41.99,,,,,,,,,WKFSI,,,Blue,,,Medium,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,WKFSIREDM,,6,instock,,yes,41.99,,,,,,,,,WKFSI,,,Red,,,Medium,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,publish,,,WKFSIBUXS,,6,instock,,yes,39.99,,,,,,,,,WKFSI,,,Blue,,,"X - Small",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,publish,,,WKFSIBUXS,,5,instock,,yes,39.99,,,,,,,,,WKFSI,,,Blue,,,"X - Small",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,WKFSIREDXS,,5,instock,,yes,39.99,,,,,,,,,WKFSI,,,Red,,,"X - Small",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,WKFSIBUL,,8,instock,,yes,41.99,,,,,,,,,WKFSI,,,Blue,,,Large,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,WKFSIREDL,,13,instock,,yes,41.99,,,,,,,,,WKFSI,,,Red,,,Large,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
@@ -20215,7 +20215,7 @@ https://www.playwell.co.uk/images/impactblack1_05.jpg
 ",taxable,"Standard rate",variable,"Boxing Gloves","Boxing Gloves",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"10 oz|12 oz|14 oz|16 oz",0|1|1,,,,,,,,,,
 ,,publish,,,venumimpactblackclassic10,,2,instock,,yes,99.99,,,,,,,,,venumimpactblackclassic,,,,,,,,,"10 oz",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,venumimpactblackclassic12,,3,instock,,yes,99.99,,,,,,,,,venumimpactblackclassic,,,,,,,,,"12 oz",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,publish,,,venumimpactblackclassic14,,2,instock,,yes,99.99,,,,,,,,,venumimpactblackclassic,,,,,,,,,"14 oz",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,publish,,,venumimpactblackclassic14,,1,instock,,yes,99.99,,,,,,,,,venumimpactblackclassic,,,,,,,,,"14 oz",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,venumimpactblackclassic16,,3,instock,,yes,99.99,,,,,,,,,venumimpactblackclassic,,,,,,,,,"16 oz",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 "Competition Steel Kama Purple Heart  - 8""",competition-steel-kama-purple-heart----8&quot;,publish,"<p>Competition Grade Kamas, made from Purple heart Wood, Total Length is 8&quot; Great Size for children,</p>
 
@@ -20558,11 +20558,11 @@ https://www.playwell.co.uk/images/padround1_02.jpg
 
 <p>&nbsp;</p>
 
-<p>&nbsp;</p>",BOASHSTRA60,visible,,,no,,,,18,"https://www.playwell.co.uk/images/boashstraight.jpg
+<p>&nbsp;</p>",BOASHSTRA60,visible,,,no,,,,20,"https://www.playwell.co.uk/images/boashstraight.jpg
 https://www.playwell.co.uk/images/boashstraight_01.jpg
 https://www.playwell.co.uk/images/boashstraight_02.jpg
 ",taxable,"Standard rate",variable,"Bo Staffs - 60 Inches ( 5ft )","Bo Staffs - 60 Inches ( 5ft )",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"1""|1.25""",0|1|1,,,,,,,,,,
-,,publish,,,BOASHSTRA601,,26,instock,,yes,26.99,,,,,,,,,BOASHSTRA60,,,,,,"1""",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,publish,,,BOASHSTRA601,,24,instock,,yes,26.99,,,,,,,,,BOASHSTRA60,,,,,,"1""",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,BOASHSTRA60125,,39,instock,,yes,26.99,,,,,,,,,BOASHSTRA60,,,,,,"1.25""",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 "Bo Staff Ash Wood Toothpick  - 72"" - ( 6ft )",bo-staff-ash-wood-toothpick----72&quot;---(-6ft-),publish,"<p>Bo staff Made of the finest Ash wood . Hardwood. Total Length 72 inches. Tapered At Both Ends, Diameter Centre length : 1 Inch - ends: 0.50&quot;</p>
 
@@ -21729,7 +21729,7 @@ https://www.playwell.co.uk/images/venumreflexball1_04.jpg
 
 <p>&nbsp;</p>","<p>Black rubber hand gun replica with mock trigger. Realistic design by Playwell for use and training in method of non-deadly force. Now with a Removeable Magazine, Measures: 7.5 inches in length and 5 inches width. Weighs 1 pound. Colour of the gun is Black,</p>
 
-<p>&nbsp;</p>",RGSIGREMOVMAG,visible,13,instock,no,yes,26.99,,0.35,"https://www.playwell.co.uk/images/NEWPICSIGGUN1.jpg
+<p>&nbsp;</p>",RGSIGREMOVMAG,visible,12,instock,no,yes,26.99,,0.35,"https://www.playwell.co.uk/images/NEWPICSIGGUN1.jpg
 https://www.playwell.co.uk/images/NEWPICSIGGUN1_01.jpg
 https://www.playwell.co.uk/images/NEWPICSIGGUN1_02.jpg
 https://www.playwell.co.uk/images/NEWPICSIGGUN1_03.jpg
@@ -23126,7 +23126,7 @@ Cold Steel&#39;s solution to these dilemmas was to design a synthetic substitute
 			<td colspan=""2"">Taiwan&nbsp;<img src=""http://www.coldsteel-uk.com/store/tw.png"" /></td>
 		</tr>
 	</tbody>
-</table>",COLDSPOLYTD,visible,8,instock,no,yes,28.98,,0.35,"https://www.playwell.co.uk/images/training-dagger-92bkd.jpg
+</table>",COLDSPOLYTD,visible,-2,outofstock,no,yes,28.98,,0.35,"https://www.playwell.co.uk/images/training-dagger-92bkd.jpg
 ",taxable,"Standard rate",simple,"Rubber/Foam/Plastic Weapons","Rubber/Foam/Plastic Weapons",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 "Krav Maga Deluxe Strike Pad Jumbo : Loose Filled",krav-maga-deluxe-strike-pad-jumbo-:-loose-filled,publish,"<p>New strike pad brought to the market as per Clubs&#39; requests. Large Size strike pad, with special loose filling of cotton felt, which itself is tough and, when completely filled, will absorb the toughest strike and kick. The top of the bag is secured with a zip, which itself is concealed under PU. At the back, the pad has four handles, covered with Plastic for comfort on the hands (these can easily be cut off if not required). Double stitching on the handles. Also has the added benefit of two top loops for wall hanging. This Playwell pad has everything you need in a striking pad. Measures 30 x 17 x 7. Total Length: 30 inches. Total width: 17 inches. Total depth: 5 inches. Weighs: approx. 5 kgs.</p>
 
@@ -23142,7 +23142,7 @@ Cold Steel&#39;s solution to these dilemmas was to design a synthetic substitute
 
 <div>&nbsp;</div>",KARUNIPF,visible,42,instock,no,yes,12.99,,0.35,"https://www.playwell.co.uk/images/KARATEUNIFRAME.jpg
 ",taxable,"Standard rate",simple,"Martial Arts Gifts","Martial Arts Gifts",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-"UK Flag Patch 47",uk-flag-patch-47,publish,"<p>2 inches x 3 inches.</p>","<p>2 inches x 3 inches.</p>",P47,visible,116,instock,no,yes,2.75,,0.2,"https://www.playwell.co.uk/images/ukflagpatch.jpg
+"UK Flag Patch 47",uk-flag-patch-47,publish,"<p>2 inches x 3 inches.</p>","<p>2 inches x 3 inches.</p>",P47,visible,114,instock,no,yes,2.75,,0.2,"https://www.playwell.co.uk/images/ukflagpatch.jpg
 ",taxable,"Standard rate",simple,"Country Flag Patches","Country Flag Patches",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 "Official Adults  Choi Kwang Do All White Students Uniform",official-adults--choi-kwang-do-all-white-students-uniform,publish,"<p>Students White Choi Kwang Do Uniform. Made from Polycotton. 65% Poly, 35% Cotton.</p>
 
@@ -23534,7 +23534,7 @@ https://www.playwell.co.uk/images/NEWPICMACHETE1_02.jpg
 
 <p>&nbsp;</p>
 
-<p>&nbsp;</p>",BOCCAN60,visible,60,instock,no,yes,16.98,,0.35,"https://www.playwell.co.uk/images/canvasstaffcase1.jpg
+<p>&nbsp;</p>",BOCCAN60,visible,58,instock,no,yes,16.98,,0.35,"https://www.playwell.co.uk/images/canvasstaffcase1.jpg
 https://www.playwell.co.uk/images/canvasstaffcase1_01.jpg
 https://www.playwell.co.uk/images/canvasstaffcase1_02.jpg
 https://www.playwell.co.uk/images/canvasstaffcase1_03.jpg
@@ -23572,7 +23572,7 @@ https://www.playwell.co.uk/images/escrimaholds4_02.jpg
 
 <p>&nbsp;</p>
 
-<p>&nbsp;</p>",PPWINGCHUN,visible,76,instock,no,yes,29.99,,0.75,"https://www.playwell.co.uk/images/ppwingknives.jpg
+<p>&nbsp;</p>",PPWINGCHUN,visible,75,instock,no,yes,29.99,,0.75,"https://www.playwell.co.uk/images/ppwingknives.jpg
 ",taxable,"Standard rate",simple,"Rubber/Foam/Plastic Weapons","Rubber/Foam/Plastic Weapons",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 "Wacoku Stonewash 2"" Deluxe Black Belt",wacoku-stonewash-2&quot;-deluxe-black-belt,publish,"<p>New from Wacoku. Proffesional Deluxe 2 Inch Wide Black Belt That is stone washed, Will fade and wear down eventualy after wearing over time For those who like that faded black belt look,</p>","<p>New from Wacoku. Proffesional Deluxe 2 Inch Wide Black Belt That is stone washed, Will fade and wear down eventualy after wearing over time For those who like that faded black belt look,</p>",WACKBELTSTONE,visible,,,no,,,,0.35,"https://www.playwell.co.uk/images/stonewashbelt1.jpg
 https://www.playwell.co.uk/images/stonewashbelt1_01.jpg
@@ -23674,7 +23674,7 @@ https://www.playwell.co.uk/images/floormakiwara1_04.jpg
 <p>&nbsp;</p>",WKFBODYA,visible,,,no,,,,0.35,"https://www.playwell.co.uk/images/WKFCHEST.jpg
 ",taxable,"Standard rate",variable,"WKF Approved Karate Protective Equipment","WKF Approved Karate Protective Equipment",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Junior,0|1|1,,,,,,,,,,
 ,,publish,,,WKFBODYAJR,,44,instock,,yes,44.99,,,,,,,,,WKFBODYA,,,,,,Junior,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-"Nunchaku Black Oak With Grooves- C116",nunchaku-black-oak-with-grooves--c116,publish,"<p>Black oak Nunchaku With Grooves On Handle For better Grip W/ metal ball bearing chain. Toatal length of handles on each side of nunchaku 12 inches. Length of chain approx: 5.5 inches (7 links in chain). Diameter of handles 1.2 inches. As a Measure of safety and&nbsp;law why not store your Nunchaku in our deluxe nunchaku cases...................</p>","<p>Black oak Nunchaku With Grooves On Handle For better Grip W/ metal ball bearing chain. Toatal length of handles on each side of nunchaku 12 inches. Length of chain approx: 5.5 inches (7 links in chain). Diameter of handles 1.2 inches. As a Measure of safety and&nbsp;law why not store your Nunchaku in our deluxe nunchaku cases...................</p>",NR-C116,visible,25,instock,no,yes,18.98,,0.35,"https://www.playwell.co.uk/images/sf54nunchucks.jpg
+"Nunchaku Black Oak With Grooves- C116",nunchaku-black-oak-with-grooves--c116,publish,"<p>Black oak Nunchaku With Grooves On Handle For better Grip W/ metal ball bearing chain. Toatal length of handles on each side of nunchaku 12 inches. Length of chain approx: 5.5 inches (7 links in chain). Diameter of handles 1.2 inches. As a Measure of safety and&nbsp;law why not store your Nunchaku in our deluxe nunchaku cases...................</p>","<p>Black oak Nunchaku With Grooves On Handle For better Grip W/ metal ball bearing chain. Toatal length of handles on each side of nunchaku 12 inches. Length of chain approx: 5.5 inches (7 links in chain). Diameter of handles 1.2 inches. As a Measure of safety and&nbsp;law why not store your Nunchaku in our deluxe nunchaku cases...................</p>",NR-C116,visible,24,instock,no,yes,18.98,,0.35,"https://www.playwell.co.uk/images/sf54nunchucks.jpg
 ",taxable,"Standard rate",simple,"Wooden & Steel Nunchucks","Wooden & Steel Nunchucks",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 "Photo Frame Wall Mounted Belt Display",photo-frame-wall-mounted-belt-display,publish,"<p><span class=""ProdDescription"" id=""ctl08_ctr371_ItemDetail_lblProductDescription"">Put a face with those belts! </span></p>
 
@@ -24077,7 +24077,7 @@ https://www.playwell.co.uk/images/KT-Tape-Pro-X-Muscle-Pain-Relief-Patches_01.pn
 	<li>&nbsp;</li>
 </ul>
 
-<p>&nbsp;</p>",FMPMAMINI,visible,48,instock,no,yes,27.99,,0.35,"https://www.playwell.co.uk/images/MINIFOCUSNEWIMAGE.jpg
+<p>&nbsp;</p>",FMPMAMINI,visible,46,instock,no,yes,27.99,,0.35,"https://www.playwell.co.uk/images/MINIFOCUSNEWIMAGE.jpg
 ",taxable,"Standard rate",simple,"Focus Mitts","Focus Mitts",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 "Playwell Premium ""Champion"" Leather Boxing Sparring Gloves",playwell-premium-&quot;champion&quot;-leather-boxing-sparring-gloves,publish,"<p>Playwell&#39;s New Premium Range Of Luxury Quality Boxing gloves are specially designed with luxury in mind with an additional layer of padding and a premium lining for unparalleled comfort and protection. The uncompromising craftsmanship is evident throughout, from the top grade Genuine Cowhide leather and double stitching to the advanced wrist support that ensures an exceptionally comfortable fit.</p>","<p>Playwell&#39;s New Premium Range Of Luxury Quality Boxing gloves are specially designed with luxury in mind with an additional layer of padding and a premium lining for unparalleled comfort and protection. The uncompromising craftsmanship is evident throughout, from the top grade Genuine Cowhide leather and double stitching to the advanced wrist support that ensures an exceptionally comfortable fit.</p>",championgloves,visible,,,no,,,,0.45,"https://www.playwell.co.uk/images/champgloves1.jpg
 https://www.playwell.co.uk/images/champgloves1_01.jpg
@@ -24343,7 +24343,7 @@ https://www.playwell.co.uk/images/Playwell-Loose-Filled-Strike-Pad_04.jpg
 
 <p>&nbsp;</p>
 
-<p>&nbsp;&nbsp;</p>",PPGLADIUSV3,visible,40,instock,no,yes,22.98,,0.85,"https://www.playwell.co.uk/images/v3gladius1.jpg
+<p>&nbsp;&nbsp;</p>",PPGLADIUSV3,visible,35,instock,no,yes,22.98,,0.85,"https://www.playwell.co.uk/images/v3gladius1.jpg
 https://www.playwell.co.uk/images/v3gladius1_01.jpg
 https://www.playwell.co.uk/images/v3gladius1_02.jpg
 ",taxable,"Standard rate",simple,"Rubber/Foam/Plastic Weapons","Rubber/Foam/Plastic Weapons",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
@@ -24797,7 +24797,7 @@ https://www.playwell.co.uk/images/rhgc2blue1_03.jpg
 
 <div>26 inches in length, &nbsp;Sold as singles</div>","<p>Kali Sticks. Round short staffs made of high quality White oak With Smooth Wax Finish. Ideal for demonstrations.&nbsp;</p>
 
-<div>26 inches in length, &nbsp;Sold as singles</div>",ESWAXBTP,visible,54,instock,no,yes,14.99,,1,"https://www.playwell.co.uk/images/whitewaxburntescrima.jpg
+<div>26 inches in length, &nbsp;Sold as singles</div>",ESWAXBTP,visible,50,instock,no,yes,14.99,,1,"https://www.playwell.co.uk/images/whitewaxburntescrima.jpg
 ",taxable,"Standard rate",simple,"Escrima Sticks / Kali Sticks","Escrima Sticks / Kali Sticks",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 "Deluxe Vinyl Kama Case",deluxe-vinyl-kama-case,publish,"<p>Deluxe Quality Made from Vinyl With soft Interior Lining, Holds 2 kamas sticks. Has a handle for easy carrying. Measurements 19&quot; x 9.5&quot; x 1.75</p>
 
@@ -26224,7 +26224,7 @@ https://www.playwell.co.uk/images/WALLPRO1_03.jpg
 
 <p>&nbsp;</p>
 
-<p>&nbsp;</p>",NR-020,visible,184,instock,no,yes,12.99,,0.55,"https://www.playwell.co.uk/images/yellowbrucebb1.jpg
+<p>&nbsp;</p>",NR-020,visible,183,instock,no,yes,12.99,,0.55,"https://www.playwell.co.uk/images/yellowbrucebb1.jpg
 https://www.playwell.co.uk/images/yellowbrucebb1_01.jpg
 https://www.playwell.co.uk/images/yellowbrucebb1_02.jpg
 ",taxable,"Standard rate",simple,"Foam Nunchucks","Foam Nunchucks",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
@@ -26326,7 +26326,7 @@ https://www.playwell.co.uk/images/shootoleather1_02.jpg
 
 <p>The length of arrows end to end is approx 68.5cm</p>
 
-<p>&nbsp;</p>",PPARROW,visible,61,instock,no,yes,4.99,,0.35,"https://www.playwell.co.uk/images/arrowspare.jpg
+<p>&nbsp;</p>",PPARROW,visible,57,instock,no,yes,4.99,,0.35,"https://www.playwell.co.uk/images/arrowspare.jpg
 ",taxable,"Standard rate",simple,"Rubber/Foam/Plastic Weapons","Rubber/Foam/Plastic Weapons",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 "Boxing Competition Satin Training Shorts - Black/Yellow",boxing-competition-satin-training-shorts---black/yellow,publish,"<p>Plain Black Training Shorts Made of Excellent Quality Satin. Shorts Fearture Long Style Boxing Cut on the Legs .&nbsp; Competition Quality</p>
 
@@ -27921,7 +27921,7 @@ https://www.playwell.co.uk/images/spiraljingle1_03.jpg
 	<li>Water resistant and non-tear nylon lining</li>
 	<li>Nylon web straps</li>
 	<li>35-39kg</li>
-</ul>",fairbowling,visible,2,instock,no,yes,299.99,,140,"https://www.playwell.co.uk/images/fairbowling1.jpg
+</ul>",fairbowling,visible,0,outofstock,no,yes,299.99,,140,"https://www.playwell.co.uk/images/fairbowling1.jpg
 https://www.playwell.co.uk/images/fairbowling1_01.jpg
 https://www.playwell.co.uk/images/fairbowling1_02.jpg
 https://www.playwell.co.uk/images/fairbowling1_03.jpg
@@ -27942,7 +27942,7 @@ https://www.playwell.co.uk/images/fairbowling1_03.jpg
 
 <p>&nbsp;</p>
 
-<p>&nbsp;</p>",NUNSTEELJING,visible,85,instock,no,yes,18.98,,0.35,"https://www.playwell.co.uk/images/jingle1.jpg
+<p>&nbsp;</p>",NUNSTEELJING,visible,84,instock,no,yes,18.98,,0.35,"https://www.playwell.co.uk/images/jingle1.jpg
 https://www.playwell.co.uk/images/jingle1_01.jpg
 https://www.playwell.co.uk/images/jingle1_02.jpg
 https://www.playwell.co.uk/images/jingle1_03.jpg
@@ -28307,7 +28307,7 @@ https://www.playwell.co.uk/images/e425knife1_03.jpg
 ,,publish,,,KS43,,48,instock,,yes,19.98,,,,,,,,,KS,,,,,,43,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,KS42,,49,instock,,yes,19.98,,,,,,,,,KS,,,,,,42,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,KS40,,46,instock,,yes,19.98,,,,,,,,,KS,,,,,,40,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,publish,,,KSKS45,,44,instock,,yes,19.98,,,,,,,,,KS,,,,,,45,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,publish,,,KSKS45,,43,instock,,yes,19.98,,,,,,,,,KS,,,,,,45,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 "Karate Figure  - H911",karate-figure----h911,publish,"<p>In standing postion. Height 15CM</p>
 
 <p>&nbsp;</p>
@@ -29269,7 +29269,7 @@ https://www.playwell.co.uk/images/v1gladius1_05.jpg
 
 <p>&nbsp;</p>
 
-<p>&nbsp;</p>",BUTKNIFFOLD,visible,46,instock,no,yes,14.99,,0.35,"https://www.playwell.co.uk/images/balisong1.jpg
+<p>&nbsp;</p>",BUTKNIFFOLD,visible,45,instock,no,yes,14.99,,0.35,"https://www.playwell.co.uk/images/balisong1.jpg
 https://www.playwell.co.uk/images/balisong1_01.jpg
 https://www.playwell.co.uk/images/balisong1_02.jpg
 ",taxable,"Standard rate",simple,"Swords and Knives","Swords and Knives",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
@@ -30133,11 +30133,11 @@ https://www.playwell.co.uk/images/KARATEMITTSVINLY1_01.jpg
 ,,publish,,,KMRXS,,3797,instock,,yes,14.99,,,,,,,,,KM,,,Red,,,"X - Small",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,KMBUXL,,3782,instock,,yes,14.99,,,,,,,,,KM,,,Blue,,,"X - Small",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,KMRL,,28,instock,,yes,14.99,,,,,,,,,KM,,,Red,,,Large,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,publish,,,KMBUL,,17,instock,,yes,14.99,,,,,,,,,KM,,,Blue,,,Large,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,publish,,,KMBUL,,16,instock,,yes,14.99,,,,,,,,,KM,,,Blue,,,Large,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,KMRS,,36,instock,,yes,14.99,,,,,,,,,KM,,,Red,,,Small,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,KMBUS,,39,instock,,yes,14.99,,,,,,,,,KM,,,Blue,,,Small,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,KMRM,,34,instock,,yes,14.99,,,,,,,,,KM,,,Red,,,Medium,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,publish,,,KMBUM,,22,instock,,yes,14.99,,,,,,,,,KM,,,Blue,,,Medium,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,publish,,,KMBUM,,21,instock,,yes,14.99,,,,,,,,,KM,,,Blue,,,Medium,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 "Bo Staff Standard White Oak - 60""  (5FT) - ( Grade A )",bo-staff-standard-white-oak---60&quot;--(5ft)---(-grade-a-),publish,"<p>Deluxe Quality Bo staff Made of the finest White&nbsp;Oak. Hardwood. Total Length 60&nbsp;inches. Diameter length&nbsp; - 28mm</p>
 
 <p>Made of&nbsp; High Grade ( A) Quality Wood ( Which is similar to Japanese Wooden weapons at less third of the price )</p>
@@ -31027,7 +31027,7 @@ https://www.playwell.co.uk/images/Opro-Bronze-Level-UFC-Mouthguard-White_03.jpg
 <p>&nbsp;</p>",SCBCHOI,visible,,,no,,,,0.35,"https://www.playwell.co.uk/images/choinewboot1.jpg
 https://www.playwell.co.uk/images/choinewboot1_01.jpg
 ",taxable,"Standard rate",variable,"Sparring Boots","Sparring Boots",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"Small|Medium|Large|X Large|X - Small",0|1|1,,,,,,,,,,
-,,publish,,,SCBCHOIS,,63,instock,,yes,29.99,,,,,,,,,SCBCHOI,,,,,,Small,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,publish,,,SCBCHOIS,,62,instock,,yes,29.99,,,,,,,,,SCBCHOI,,,,,,Small,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,SCBCHOIM,,17,instock,,yes,29.99,,,,,,,,,SCBCHOI,,,,,,Medium,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,SCBCHOIL,,6,instock,,yes,29.99,,,,,,,,,SCBCHOI,,,,,,Large,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,SCBCHOIXL,,0,outofstock,,yes,29.99,,,,,,,,,SCBCHOI,,,,,,"X Large",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
@@ -32375,7 +32375,7 @@ https://www.playwell.co.uk/images/bolotussilverblue1_03.jpg
 
 <p>Top of the Range Bokken - GRADE (A) High Quality Wood&nbsp;</p>
 
-<p>Made of&nbsp; High Grade ( A) Quality Wood ( Which is similar to Japanese Wooden weapons at less third of the price )</p>",BKBKROP,visible,43,instock,no,yes,32.99,,0.9,"https://www.playwell.co.uk/images/bokkenropedblackoak1.jpg
+<p>Made of&nbsp; High Grade ( A) Quality Wood ( Which is similar to Japanese Wooden weapons at less third of the price )</p>",BKBKROP,visible,42,instock,no,yes,32.99,,0.9,"https://www.playwell.co.uk/images/bokkenropedblackoak1.jpg
 https://www.playwell.co.uk/images/bokkenropedblackoak1_01.jpg
 https://www.playwell.co.uk/images/bokkenropedblackoak1_02.jpg
 ",taxable,"Standard rate",simple,"Wooden Swords, Tantos, Shotos","Wooden Swords, Tantos, Shotos",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
@@ -33115,7 +33115,7 @@ https://www.playwell.co.uk/images/pinkcatshortsnew1_04.jpg
 
 <p>Made of&nbsp; High Grade ( A) Quality Wood ( Which is similar to Japanese Wooden weapons at less third of the price )</p>
 
-<p>&nbsp;</p>",BOKKENREDSTANDARD,visible,381,instock,no,yes,24.99,,0.9,"https://www.playwell.co.uk/images/bokkeneverestred1.jpg
+<p>&nbsp;</p>",BOKKENREDSTANDARD,visible,378,instock,no,yes,24.99,,0.9,"https://www.playwell.co.uk/images/bokkeneverestred1.jpg
 https://www.playwell.co.uk/images/bokkeneverestred1_01.jpg
 https://www.playwell.co.uk/images/bokkeneverestred1_02.jpg
 ",taxable,"Standard rate",simple,"Wooden Swords, Tantos, Shotos","Wooden Swords, Tantos, Shotos",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
@@ -33626,7 +33626,7 @@ https://www.playwell.co.uk/images/snap_fit_braces_mouthguard_with_strap_black-ri
 
 <p>Size: 71cm long / 33cm wide / 35cm high.</p>
 
-<p>Bag contents shown in images is for display purposes only and is sold separately.</p>",SANDBAGLARGE,visible,6,instock,no,yes,59.99,,0.35,"https://www.playwell.co.uk/images/sandeegymbag1.jpg
+<p>Bag contents shown in images is for display purposes only and is sold separately.</p>",SANDBAGLARGE,visible,5,instock,no,yes,59.99,,0.35,"https://www.playwell.co.uk/images/sandeegymbag1.jpg
 https://www.playwell.co.uk/images/sandeegymbag1_01.jpg
 https://www.playwell.co.uk/images/sandeegymbag1_02.jpg
 ",taxable,"Standard rate",simple,"Sport Gym Bags & BackPacks","Sport Gym Bags & BackPacks",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
@@ -33839,7 +33839,7 @@ https://www.playwell.co.uk/images/sandachest1_04.jpg
 ,,publish,,,SANDACGXS,,92,instock,,yes,39.99,,,,,,,,,SANDACG,,,,,,"X - Small",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,SANDACGS,,12,instock,,yes,39.99,,,,,,,,,SANDACG,,,,,,Small,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,SANDACGXL,,0,outofstock,,yes,39.99,,,,,,,,,SANDACG,,,,,,"X Large",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,publish,,,SANDACGL,,83,instock,,yes,39.99,,,,,,,,,SANDACG,,,,,,Large,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,publish,,,SANDACGL,,0,outofstock,,yes,39.99,,,,,,,,,SANDACG,,,,,,Large,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 "Opro Adults Instant Custom Fit Mouth Guard - Green Eyes",opro-adults-instant-custom-fit-mouth-guard---green-eyes,publish,"<p>Opro Adults Instant Custom Fit Mouth Guard Green Eyes</p>
 
 <p>&nbsp;</p>
@@ -34273,7 +34273,7 @@ Colour: Black</p>
 ,,publish,,,FSDAFUW37,,35,instock,,yes,22.98,,,,,,,,,FSDAFUW,,,,,,37,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,FSDAFUW40,,12,instock,,yes,22.98,,,,,,,,,FSDAFUW,,,,,,40,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,FSDAFUW32,,35,instock,,yes,22.98,,,,,,,,,FSDAFUW,,,,,,32,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,publish,,,FSDAFUW45,,5,instock,,yes,22.98,,,,,,,,,FSDAFUW,,,,,,45,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,publish,,,FSDAFUW45,,4,instock,,yes,22.98,,,,,,,,,FSDAFUW,,,,,,45,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,FSDAFUW46,,14,instock,,yes,22.98,,,,,,,,,FSDAFUW,,,,,,46,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,FSDAFUW47,,0,outofstock,,yes,22.98,,,,,,,,,FSDAFUW,,,,,,47,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,FSDAFUW39,,19,instock,,yes,22.98,,,,,,,,,FSDAFUW,,,,,,39,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
@@ -34322,7 +34322,7 @@ https://www.playwell.co.uk/images/LARGEWEAPONSBAG1_01.jpg
 
 <p>&nbsp;</p>",FSDAFUB,visible,,,no,,,,0.35,"https://www.playwell.co.uk/images/U080.jpg
 ",taxable,"Standard rate",variable,"Traditional Footwear","Traditional Footwear",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,46|43|39|47|38|44|41|34|40|36|37|45|42,0|1|1,,,,,,,
-,,publish,,,FSDAFUB46,,18,instock,,yes,22.98,,,,,,,,,FSDAFUB,,,,,,46,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,publish,,,FSDAFUB46,,17,instock,,yes,22.98,,,,,,,,,FSDAFUB,,,,,,46,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,FSDAUFB43,,51,instock,,yes,22.98,,,,,,,,,FSDAFUB,,,,,,43,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,FSDAFUB39,,35,instock,,yes,22.98,,,,,,,,,FSDAFUB,,,,,,39,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,FSDAFUB47,,9,instock,,yes,22.98,,,,,,,,,FSDAFUB,,,,,,47,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
@@ -35324,7 +35324,7 @@ https://www.playwell.co.uk/images/canvastabi1_01.jpg
 https://www.playwell.co.uk/images/canvastabi1_02.jpg
 https://www.playwell.co.uk/images/canvastabi1_03.jpg
 ",taxable,"Standard rate",variable,"Ninja Footwear","Ninja Footwear",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"Large|X Large|Small|Medium",0|1|1,,,,,,,
-,,publish,,,TBINCANVL,,36,instock,,yes,17.99,,,,,,,,,TBINCANV,,,,,,Large,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,publish,,,TBINCANVL,,35,instock,,yes,17.99,,,,,,,,,TBINCANV,,,,,,Large,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,TBINCANVLXL,,29,instock,,yes,17.99,,,,,,,,,TBINCANV,,,,,,"X Large",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,TBINCANVS,,13,instock,,yes,17.99,,,,,,,,,TBINCANV,,,,,,Small,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,TBINCANVM,,16,instock,,yes,17.99,,,,,,,,,TBINCANV,,,,,,Medium,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
@@ -35364,7 +35364,7 @@ Built with premium 1/8&rdquo; thick Hight Carbon Steel&nbsp; and cast-brass hand
 https://www.playwell.co.uk/images/jowhitestraight1_01.jpg
 https://www.playwell.co.uk/images/jowhitestraight1_02.jpg
 ",taxable,"Standard rate",variable,"Wooden Oak Bo Staffs","Wooden Oak Bo Staffs",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"Thick - 1.25 Inches|Thin - 1.00 Inches",0|1|1,,,,,,,
-,,publish,,,BOW72OAK125,,63,instock,,yes,26.99,,,,,,,,,BOW72OAK,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"Thick - 1.25 Inches",,,,,,,,,,,,,,,,,,
+,,publish,,,BOW72OAK125,,62,instock,,yes,26.99,,,,,,,,,BOW72OAK,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"Thick - 1.25 Inches",,,,,,,,,,,,,,,,,,
 ,,publish,,,BOW72OAK1,,41,instock,,yes,26.99,,,,,,,,,BOW72OAK,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"Thin - 1.00 Inches",,,,,,,,,,,,,,,,,,
 "Black Polypropylene Full Contact Training Lion Axe",black-polypropylene-full-contact-training-lion-axe,publish,"<p>Lion Training Axe&nbsp;made from Polypropylene Material &nbsp;Much stronger &amp; Durable &nbsp;then Wooden &amp; Metal, Lightweight Yet Sturdy. &nbsp;</p>
 
@@ -35436,7 +35436,7 @@ https://www.playwell.co.uk/images/jowhitestraight1_02.jpg
 
 <p>Blade Length - 84cm</p>
 
-<p>Weight - 855g</p>",PPEXCALI45.7,visible,251,instock,no,yes,44.99,,3,"https://www.playwell.co.uk/images/EXCALIBUR1.jpg
+<p>Weight - 855g</p>",PPEXCALI45.7,visible,250,instock,no,yes,44.99,,3,"https://www.playwell.co.uk/images/EXCALIBUR1.jpg
 https://www.playwell.co.uk/images/EXCALIBUR1_01.jpg
 https://www.playwell.co.uk/images/EXCALIBUR1_02.jpg
 ",taxable,"Standard rate",simple,"Rubber/Foam/Plastic Weapons","Rubber/Foam/Plastic Weapons",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
@@ -37863,7 +37863,7 @@ https://www.playwell.co.uk/images/Grappz-Finger-Tape_02.jpeg
 	</tbody>
 </table>
 
-<div>&nbsp;</div>",COLDSTKLEATHERSF,visible,21,instock,no,yes,16.98,,0.35,"https://www.playwell.co.uk/images/leatherneck-sf-trainer-92r39lsf.jpg
+<div>&nbsp;</div>",COLDSTKLEATHERSF,visible,20,instock,no,yes,16.98,,0.35,"https://www.playwell.co.uk/images/leatherneck-sf-trainer-92r39lsf.jpg
 ",taxable,"Standard rate",simple,"Rubber/Foam/Plastic Weapons","Rubber/Foam/Plastic Weapons",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 "Cold Steel Rubber ""Laredo Bowie"" Training Knife",cold-steel-rubber-&quot;laredo-bowie&quot;-training-knife,publish,"<div>Now you can practice with some of our most popular knife designs, in relative safety, with our new rubber training knives. We have rubber training versions of our Peace Keeper&trade; I, Each has been carefully fashioned to look as realistic as possible so they can be effectively used in solo practice, training drills, disarm drills, and demonstrations and any other activity where you want a reasonably close approximation of realism but not the extreme danger and risk associated with an actual knife.</div>
 
@@ -38592,7 +38592,7 @@ https://www.playwell.co.uk/images/stingbluehead1_04.jpg
 
 <p>&nbsp;</p>
 
-<p>&nbsp;</p>",SAIFSWORD,visible,75,instock,no,yes,28.98,,0.9,"https://www.playwell.co.uk/images/newsaif1.jpg
+<p>&nbsp;</p>",SAIFSWORD,visible,74,instock,no,yes,28.98,,0.9,"https://www.playwell.co.uk/images/newsaif1.jpg
 https://www.playwell.co.uk/images/newsaif1_01.jpg
 https://www.playwell.co.uk/images/newsaif1_02.jpg
 ",taxable,"Standard rate",simple,"Rubber/Foam/Plastic Weapons","Rubber/Foam/Plastic Weapons",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
@@ -38835,7 +38835,7 @@ DESCRIPTION:</p>
 
 <p>&nbsp;</p>","<p>Premium quality.&nbsp;Tonfa Made from Nylon Fibre, With Rubberised Grip. Total Length 24&quot;. Sold As singles.</p>
 
-<p>&nbsp;</p>",TNF,visible,18,instock,no,yes,29.99,,1,"https://www.playwell.co.uk/images/TONFANYLON1.jpg
+<p>&nbsp;</p>",TNF,visible,17,instock,no,yes,29.99,,1,"https://www.playwell.co.uk/images/TONFANYLON1.jpg
 https://www.playwell.co.uk/images/TONFANYLON1_01.jpg
 https://www.playwell.co.uk/images/TONFANYLON1_02.jpg
 ",taxable,"Standard rate",simple,Tonfas,Tonfas,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
@@ -42217,7 +42217,7 @@ New Training Gear Range From Bad Boy. Stretchy Boxing Hands Wraps Available in 4
 
 <p>&nbsp;</p>
 
-<p>&nbsp;</p>",KCH427,visible,42,instock,no,yes,25.99,,0.35,"https://www.playwell.co.uk/images/vinyl-kama-caseh427.jpg
+<p>&nbsp;</p>",KCH427,visible,41,instock,no,yes,25.99,,0.35,"https://www.playwell.co.uk/images/vinyl-kama-caseh427.jpg
 ",taxable,"Standard rate",simple,"Weapons Cases and Accessories","Weapons Cases and Accessories",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 "Heavy Aluminium Nunchaku With Chain: Blue",heavy-aluminium-nunchaku-with-chain:-blue,publish,"<p>Nunchaku made from Heavy Solid Aluminium,&nbsp; 12 Inches In length, with metal Ball Bearing Chains, Octagonal Design</p>
 
@@ -42309,7 +42309,7 @@ https://www.playwell.co.uk/images/BLUEBLACKSTRIPESCORD1_03.jpg
 
 <div>
 <p>&nbsp;</p>
-</div>",NR-018,visible,47,instock,no,yes,11.99,,0.35,"https://www.playwell.co.uk/images/BB8INCHBLACKNEW1.jpg
+</div>",NR-018,visible,46,instock,no,yes,11.99,,0.35,"https://www.playwell.co.uk/images/BB8INCHBLACKNEW1.jpg
 https://www.playwell.co.uk/images/BB8INCHBLACKNEW1_01.jpg
 https://www.playwell.co.uk/images/BB8INCHBLACKNEW1_02.jpg
 ",taxable,"Standard rate",simple,"Foam Nunchucks","Foam Nunchucks",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
@@ -42934,7 +42934,7 @@ https://www.playwell.co.uk/images/KIDSESCRIMARED1_01.jpg
 
 <p>&nbsp;</p>
 
-<p>&nbsp;</p>",BOCDRD,visible,35,instock,no,yes,41.99,,20,"https://www.playwell.co.uk/images/CARVEDDRAGONRED1.jpg
+<p>&nbsp;</p>",BOCDRD,visible,34,instock,no,yes,41.99,,20,"https://www.playwell.co.uk/images/CARVEDDRAGONRED1.jpg
 https://www.playwell.co.uk/images/CARVEDDRAGONRED1_01.jpg
 https://www.playwell.co.uk/images/CARVEDDRAGONRED1_02.jpg
 https://www.playwell.co.uk/images/CARVEDDRAGONRED1_03.jpg
@@ -43905,7 +43905,7 @@ https://www.playwell.co.uk/images/plainblueblack1_03.jpg
 
 <p>&nbsp;</p>
 
-<p>&nbsp;</p>",ESBS28SING,visible,49,instock,no,yes,14.99,,1,"https://www.playwell.co.uk/images/10042-Escrima-Stick-Bamboo-Skin.jpg
+<p>&nbsp;</p>",ESBS28SING,visible,47,instock,no,yes,14.99,,1,"https://www.playwell.co.uk/images/10042-Escrima-Stick-Bamboo-Skin.jpg
 ",taxable,"Standard rate",simple,"Escrima Sticks / Kali Sticks","Escrima Sticks / Kali Sticks",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 "Body Conditioning Battle Ropes - 9M",body-conditioning-battle-ropes---9m,publish,"Versatile training tool, ideal for any ability from beginners to elite athletes. Helps to use multiple muscle groups simultaneously to increase overall strength, core strength, hand strength and endurance, whilst building power. 9 metre rope . Suitable for indoor and outdoor use. Wrapped finished ends for additional grip. Polyester rope covered with a hardwearing, water resistant nylon jacket; that's easy to wipe clean before and after use.
 
@@ -44270,7 +44270,7 @@ https://www.playwell.co.uk/images/rival-boxing-backpack_07.jpg
 <p>&nbsp;</p>
 
 <p><strong>Length, Width, Height:</strong><br />
-28&quot; x 12&quot; x 13&quot; (71.12cm x 30.48cm x 33cm)</p>",RIVALRGB10,visible,3,instock,no,yes,59.99,,0.75,"https://www.playwell.co.uk/images/RGB10-05.jpg
+28&quot; x 12&quot; x 13&quot; (71.12cm x 30.48cm x 33cm)</p>",RIVALRGB10,visible,2,instock,no,yes,59.99,,0.75,"https://www.playwell.co.uk/images/RGB10-05.jpg
 https://www.playwell.co.uk/images/RGB10-05_01.jpg
 https://www.playwell.co.uk/images/RGB10-05_02.jpg
 https://www.playwell.co.uk/images/RGB10-05_03.jpg
@@ -44541,7 +44541,7 @@ https://www.playwell.co.uk/images/NEWPICRED2BLACKNUN1_02.jpg
 
 <p>&nbsp;</p>
 
-<p>&nbsp;</p>",TNTOOCT,visible,23,instock,no,yes,29.99,,0.35,"https://www.playwell.co.uk/images/OCTTONFANEW.jpg
+<p>&nbsp;</p>",TNTOOCT,visible,22,instock,no,yes,29.99,,0.35,"https://www.playwell.co.uk/images/OCTTONFANEW.jpg
 ",taxable,"Standard rate",simple,Tonfas,Tonfas,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 "Rival Boxing RHG2 Hybrid Headgear - Black",rival-boxing-rhg2-hybrid-headgear---black,publish,"<p>The Rival RHG2 Hybrid Headgear is the thinnest, lightest headgear in our collection.</p>
 
@@ -48360,7 +48360,7 @@ https://www.playwell.co.uk/images/choimixed1_01.jpg
 ",taxable,"Standard rate",variable,"Choi Kwang Do Suits And equipment","Choi Kwang Do Suits And equipment",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,3/160cm|4/170cm|5/180cm|6/190cm|7/200cm,0|1|1,,,,,,,
 ,,publish,,,UKCMIXED3,,42,instock,,yes,41.13,,,,,,,,,UKCMIXED,,,,,,3/160cm,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,UKCMIXED4,,2,instock,,yes,41.13,,,,,,,,,UKCMIXED,,,,,,4/170cm,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,publish,,,UKCMIXED5,,13,instock,,yes,41.37,,,,,,,,,UKCMIXED,,,,,,5/180cm,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,publish,,,UKCMIXED5,,12,instock,,yes,41.37,,,,,,,,,UKCMIXED,,,,,,5/180cm,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,UKCMIXED6,,16,instock,,yes,41.37,,,,,,,,,UKCMIXED,,,,,,6/190cm,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,UKCMIXED7,,1,instock,,yes,38.99,,,,,,,,,UKCMIXED,,,,,,7/200cm,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 "Kids Choi Kwang Do White Jacket/ Black Trouser Students Uniform",kids-choi-kwang-do-white-jacket/-black-trouser-students-uniform,publish,"<p>Students White Choi Kwang Do Uniform. Made from Polycotton. 65% Poly, 35% Cotton.</p>
@@ -48951,7 +48951,7 @@ https://www.playwell.co.uk/images/SEMIHEADBLUE1_02.jpg
 https://www.playwell.co.uk/images/SEMIHEADBLUE1_03.jpg
 ",taxable,"Standard rate",variable,Headguards,Headguards,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Small|Medium|Large,0|1|1,,,,,,,
 ,,publish,,,"	HGULTCOMBLUES",,5,instock,,yes,32.99,,,,,,,,,HGULTCOMBLUE,,,,,,Small,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,publish,,,"	HGULTCOMBLUEM",,5,instock,,yes,32.99,,,,,,,,,HGULTCOMBLUE,,,,,,Medium,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,publish,,,"	HGULTCOMBLUEM",,4,instock,,yes,32.99,,,,,,,,,HGULTCOMBLUE,,,,,,Medium,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,"	HGULTCOMBLUEL",,6,instock,,yes,32.99,,,,,,,,,HGULTCOMBLUE,,,,,,Large,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 "Twins Muay Thai Grass Fight Shorts",twins-muay-thai-grass-fight-shorts,publish,"<p>Twins Muay Thai Grass Fight Shorts</p>
 
@@ -49626,7 +49626,7 @@ https://www.playwell.co.uk/images/Venum-Contender-Short-Sleeve-Rashguard-Black_0
 
 <p>&nbsp;</p>
 
-<p>&nbsp;</p>",BDSWMNEWKOA,visible,56,instock,no,yes,19.98,,0.75,"https://www.playwell.co.uk/images/Martial-Arts-Belt-Display-Wall-Mounted-Koa-Wood.jpeg
+<p>&nbsp;</p>",BDSWMNEWKOA,visible,55,instock,no,yes,19.98,,0.75,"https://www.playwell.co.uk/images/Martial-Arts-Belt-Display-Wall-Mounted-Koa-Wood.jpeg
 https://www.playwell.co.uk/images/Martial-Arts-Belt-Display-Wall-Mounted-Koa-Wood_01.jpeg
 ",taxable,"Standard rate",simple,"Martial Arts Gifts","Martial Arts Gifts",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 "Bo Staff Carved Dragon Tapered",bo-staff-carved-dragon-tapered,publish,"<p>Bo staff Made of quality hardwood. Tapered at both ends. 72 inches in Length. 0.85 inches on both ends of stick. Centre Diametere of Bo staff is 1.25&quot;</p>
@@ -49872,10 +49872,10 @@ https://www.playwell.co.uk/images/NEWPICYELLOWGLOCK1_03.jpg
 <p>&nbsp;</p>",ESINBKN,visible,,,no,,,,0.35,"https://www.playwell.co.uk/images/ELASTCIATEDSHININSTEPBLACK.jpg
 ",taxable,"Standard rate",variable,"Lower Body Protection","Lower Body Protection",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"X Large|Medium|Large|X - Small|Small",0|1|1,,,,,,,
 ,,publish,,,ESINBKNXL,,0,outofstock,,yes,13.98,,,,,,,,,ESINBKN,,,,,,"X Large",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,publish,,,ESINBKNM,,23,instock,,yes,13.98,,,,,,,,,ESINBKN,,,,,,Medium,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,publish,,,ESINBKNL,,29,instock,,yes,13.98,,,,,,,,,ESINBKN,,,,,,Large,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,publish,,,ESINBKNM,,22,instock,,yes,13.98,,,,,,,,,ESINBKN,,,,,,Medium,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,publish,,,ESINBKNL,,28,instock,,yes,13.98,,,,,,,,,ESINBKN,,,,,,Large,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,ESINBKNXS,,14,instock,,yes,13.98,,,,,,,,,ESINBKN,,,,,,"X - Small",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,publish,,,ESINBKNS,,34,instock,,yes,13.98,,,,,,,,,ESINBKN,,,,,,Small,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,publish,,,ESINBKNS,,33,instock,,yes,13.98,,,,,,,,,ESINBKN,,,,,,Small,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 "Playwell Muay Thai Elasticated Ankle Support - Red",playwell-muay-thai-elasticated-ankle-support---red,publish,"<p>High Quality Elasticated Ankle supports for Muay Thai, In Red colour, Features Foam Padding in ankle area for better protection</p>
 
 <p>&nbsp;</p>","<p>High Quality Elasticated Ankle supports for Muay Thai, In Red colour, Features Foam Padding in ankle area for better protection</p>
@@ -50036,7 +50036,7 @@ https://www.playwell.co.uk/images/Safejawz-Marvel-Wolverine-Mouthguard_04.webp
 
 <p>&nbsp;</p>
 
-<p>&nbsp;</p>",PPBSWDKIDS,visible,27,instock,no,yes,22.98,,7,"https://www.playwell.co.uk/images/BSWDKIDS.jpg
+<p>&nbsp;</p>",PPBSWDKIDS,visible,26,instock,no,yes,22.98,,7,"https://www.playwell.co.uk/images/BSWDKIDS.jpg
 ",taxable,"Standard rate",simple,"Rubber/Foam/Plastic Weapons","Rubber/Foam/Plastic Weapons",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 "Tonfa Case Vinyl 24.0"" - H428",tonfa-case-vinyl-24.0&quot;---h428,publish,"<p>Black vinyl tonfa case. Holds one pair of Wooden Tonfa, Can fit up&nbsp;to 24 inches handles. Zip closure with nylon carry handle</p>
 
@@ -50313,7 +50313,7 @@ https://www.playwell.co.uk/images/gelproglovesnew1_03.jpg
 
 <p>&nbsp;</p>
 
-<p>&nbsp;</p>",BORWDGRADEB50,visible,38,instock,no,yes,24.99,,8,"https://www.playwell.co.uk/images/jored.jpg
+<p>&nbsp;</p>",BORWDGRADEB50,visible,37,instock,no,yes,24.99,,8,"https://www.playwell.co.uk/images/jored.jpg
 ",taxable,"Standard rate",simple,"Jo Staffs","Jo Staffs",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 "Black Polypropylene Full Contact  Tapered Bo Staff (6FT)",black-polypropylene-full-contact--tapered-bo-staff-(6ft),publish,"<p>New&nbsp; Exclusive Black Polypropylene Full Contact bo Staff now in Tapered Version,</p>
 
@@ -52311,7 +52311,7 @@ https://www.playwell.co.uk/images/bagfingerlessdeluxe1_02.jpg
 https://www.playwell.co.uk/images/bagfingerlessdeluxe1_03.jpg
 ",taxable,"Standard rate",variable,"Competition Semi Contact Gloves & Bag Gloves","Competition Semi Contact Gloves & Bag Gloves",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Small|Medium,0|1|1,,,,,,,
 ,,publish,,,"	dbgfs",,11,instock,,yes,28.98,,,,,,,,,dbgf,,,,,,Small,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,publish,,,"	dbgfm",,5,instock,,yes,28.98,,,,,,,,,dbgf,,,,,,Medium,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,publish,,,"	dbgfm",,0,outofstock,,yes,28.98,,,,,,,,,dbgf,,,,,,Medium,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 "Playwell Round Focus Smartie Pads - Pair",playwell-round-focus-smartie-pads---pair,publish,"<p>Back In Stock Again, Round Smartie Focus pads.,Made from Durable Vinyl, With Shock Absorbing Foam padding,</p>
 
 <p>Sold as Pairs, Great for kids or Adults to use&nbsp;</p>
@@ -58331,7 +58331,7 @@ https://www.playwell.co.uk/images/fgv15black1_02.jpg
 
 <div>
 <p>&nbsp;</p>
-</div>",BORSP50,visible,45,instock,no,yes,26.98,,22,"https://www.playwell.co.uk/images/SPIRALBO.jpg
+</div>",BORSP50,visible,44,instock,no,yes,26.98,,22,"https://www.playwell.co.uk/images/SPIRALBO.jpg
 ",taxable,"Standard rate",simple,"Jo Staffs","Jo Staffs",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 "Bo Staff Standard Red Oak - 72"" ( 6FT) - ( Grade A )  30MM Thick",bo-staff-standard-red-oak---72&quot;-(-6ft)---(-grade-a-)--30mm-thick,publish,"<p>Deluxe Quality Bo staff Made of the finest Red Oak. Hardwood. Total Length 72 inches. Diameter length 30 mm&nbsp; which is 1.18 inches&nbsp;</p>
 
@@ -58715,7 +58715,7 @@ https://www.playwell.co.uk/images/rival-rfx-guerrero-v-sparring-gloves-p4p-editi
 
 <p>&nbsp;</p>
 
-<p>&nbsp;</p>",NUNCARDRAGBKBBRED,visible,41,instock,no,yes,19.98,,0.35,"https://www.playwell.co.uk/images/C117.jpg
+<p>&nbsp;</p>",NUNCARDRAGBKBBRED,visible,40,instock,no,yes,19.98,,0.35,"https://www.playwell.co.uk/images/C117.jpg
 https://www.playwell.co.uk/images/C117_01.jpg
 ",taxable,"Standard rate",simple,"Wooden & Steel Nunchucks","Wooden & Steel Nunchucks",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 "Telescopic Tai Chi Sword - ( D478 )",telescopic-tai-chi-sword---(-d478-),publish,"<p>constructed of Light Spring Steel. With a strong smooth, firm extension and a solid feel that cleverly collapses from 36&quot; to 10 1/4 &quot; when closed. Free complimentary case (not part of sale contract)</p>
@@ -59285,7 +59285,7 @@ https://www.playwell.co.uk/images/tusahforerarm-back-and-front_02.jpg
 https://www.playwell.co.uk/images/tusahforerarm-back-and-front_03.jpg
 ",taxable,"Standard rate",variable,"WT Approved Taekwondo Protective Equipment","WT Approved Taekwondo Protective Equipment",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"X - Small|Small|Medium|Large|XX - Small",0|1|1,,,,,,,
 ,,publish,,,tusahforearmxs,,6,instock,,yes,20.49,,,,,,,,,tusahforearm,,,,,,"X - Small",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,publish,,,tusahforearms,,8,instock,,yes,20.49,,,,,,,,,tusahforearm,,,,,,Small,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,publish,,,tusahforearms,,7,instock,,yes,20.49,,,,,,,,,tusahforearm,,,,,,Small,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,tusahforearmm,,3,instock,,yes,20.49,,,,,,,,,tusahforearm,,,,,,Medium,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,tusahforearml,,6,instock,,yes,20.49,,,,,,,,,tusahforearm,,,,,,Large,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,tusahforearmxxs,,7,instock,,yes,20.49,,,,,,,,,tusahforearm,,,,,,"XX - Small",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
@@ -59350,7 +59350,7 @@ https://www.playwell.co.uk/images/tusahgloves1_03.jpg
 ",taxable,"Standard rate",variable,"WT Approved Taekwondo Protective Equipment","WT Approved Taekwondo Protective Equipment",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"X Large|X - Small|Small|Medium|Large",0|1|1,,,,,,,
 ,,publish,,,tusahglovesxl,,10,instock,,yes,27.99,,,,,,,,,tusahgloves,,,,,,"X Large",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,tusahglovesxs,,10,instock,,yes,27.99,,,,,,,,,tusahgloves,,,,,,"X - Small",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,publish,,,tusahglovess,,10,instock,,yes,27.99,,,,,,,,,tusahgloves,,,,,,Small,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,publish,,,tusahglovess,,9,instock,,yes,27.99,,,,,,,,,tusahgloves,,,,,,Small,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,tusahglovesm,,1,instock,,yes,27.99,,,,,,,,,tusahgloves,,,,,,Medium,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,tusahglovesl,,3,instock,,yes,27.99,,,,,,,,,tusahgloves,,,,,,Large,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 "Tusah WT Taekwondo Competition Approved Body Armour",tusah-wt-taekwondo-competition-approved-body-armour,publish,"<p>Designed with the toughest Taekwondo sparring training in mind, this Tusah brand WT Approved Taekwondo Trunk Protector offers excellent, unhindering protection against strikes to the chest and upper body.<br />
@@ -59373,7 +59373,7 @@ https://www.playwell.co.uk/images/tusahbody1_03.jpg
 ,,publish,,,tusahbody0,,4,instock,,yes,35.49,,,,,,,,,tusahbody,,,,,,"NO: 0",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,tusahbody1,,8,instock,,yes,35.49,,,,,,,,,tusahbody,,,,,,"NO  1",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,tusahbody2,,5,instock,,yes,35.49,,,,,,,,,tusahbody,,,,,,"NO  2",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,publish,,,tusahbody3,,8,instock,,yes,35.49,,,,,,,,,tusahbody,,,,,,"NO  3",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,publish,,,tusahbody3,,7,instock,,yes,35.49,,,,,,,,,tusahbody,,,,,,"NO  3",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,tusahbody4,,6,instock,,yes,35.49,,,,,,,,,tusahbody,,,,,,"NO  4",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,tusahbody5,,3,instock,,yes,35.49,,,,,,,,,tusahbody,,,,,,"NO  5",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 "Tusah WT Taekwondo Competition Approved Female Groin Guard",tusah-wt-taekwondo-competition-approved-female-groin-guard,publish,"<p>Elastic straps maximise comfort and give a more secure feel while training and competing.<br />
@@ -59397,7 +59397,7 @@ https://www.playwell.co.uk/images/tusahladiesgroin1_01.jpg
 ",taxable,"Standard rate",variable,"WT Approved Taekwondo Protective Equipment","WT Approved Taekwondo Protective Equipment",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"X - Small|Small|Medium|Large",0|1|1,,,,,,,
 ,,publish,,,"	tusahfemalegroinxs",,2,instock,,yes,13.98,,,,,,,,,tusahfemalegroin,,,,,,"X - Small",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,"	tusahfemalegroins",,6,instock,,yes,13.98,,,,,,,,,tusahfemalegroin,,,,,,Small,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,publish,,,"	tusahfemalegroinm",,6,instock,,yes,13.98,,,,,,,,,tusahfemalegroin,,,,,,Medium,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,publish,,,"	tusahfemalegroinm",,5,instock,,yes,13.98,,,,,,,,,tusahfemalegroin,,,,,,Medium,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,"	tusahfemalegroinl",,4,instock,,yes,13.98,,,,,,,,,tusahfemalegroin,,,,,,Large,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 "Tusah WT Taekwondo Competition Approved Male Groin Guard",tusah-wt-taekwondo-competition-approved-male-groin-guard,publish,"<p>Elastic straps maximise comfort and give a more secure feel while training and competing.<br />
 <br />
@@ -59442,7 +59442,7 @@ https://www.playwell.co.uk/images/tusahhead1_01.jpg
 ,,publish,,,tusahheadrm,,4,instock,,yes,32.99,,,,,,,,,tusahhead,,,Red,,,Medium,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,tusahheadrl,,3,instock,,yes,32.99,,,,,,,,,tusahhead,,,Red,,,Large,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,tusahheadbus,,3,instock,,yes,32.99,,,,,,,,,tusahhead,,,Blue,,,Small,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,publish,,,tusahheadbum,,2,instock,,yes,32.99,,,,,,,,,tusahhead,,,Blue,,,Medium,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,publish,,,tusahheadbum,,1,instock,,yes,32.99,,,,,,,,,tusahhead,,,Blue,,,Medium,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,tusahheadbul,,3,instock,,yes,32.99,,,,,,,,,tusahhead,,,Blue,,,Large,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 "Bad Boy Stretch Cotton Boxing Hand Wraps 3m - Black",bad-boy-stretch-cotton-boxing-hand-wraps-3m---black,publish,"<p>Bad Boy Cotton Boxing Hand Wraps 3m Black</p>
 
@@ -62804,7 +62804,7 @@ https://www.playwell.co.uk/images/wkfladieschest_01.jpg
 <p>&nbsp;</p>",WKFHEADGUARD,visible,,,no,,,,0.75,"https://www.playwell.co.uk/images/WKF-Karate-Approved-Headguard.jpg
 ",taxable,"Standard rate",variable,"WKF Approved Karate Protective Equipment","WKF Approved Karate Protective Equipment",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"Small|Medium|Large|X - Large|X - Small",0|1|1,,,,,,,
 ,,publish,,,WKFHEADGUARDS,,64,instock,,yes,64.98,,,,,,,,,WKFHEADGUARD,,,,,,Small,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,publish,,,WKFHEADGUARDM,,47,instock,,yes,64.98,,,,,,,,,WKFHEADGUARD,,,,,,Medium,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,publish,,,WKFHEADGUARDM,,46,instock,,yes,64.98,,,,,,,,,WKFHEADGUARD,,,,,,Medium,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,WKFHEADGUARDL,,47,instock,,yes,64.98,,,,,,,,,WKFHEADGUARD,,,,,,Large,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,WKFHEADGUARDXL,,21,instock,,yes,64.98,,,,,,,,,WKFHEADGUARD,,,,,,"X - Large",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,WKFHEADGUARDXS,,20,instock,,yes,64.98,,,,,,,,,WKFHEADGUARD,,,,,,"X - Small",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
@@ -63817,9 +63817,9 @@ https://www.playwell.co.uk/images/PANTHER1_02.jpg
 https://www.playwell.co.uk/images/PANTHER1_03.jpg
 https://www.playwell.co.uk/images/PANTHER1_04.jpg
 ",taxable,"Standard rate",variable,"Boxing Gloves","Boxing Gloves",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"6 oz|8 oz|10 oz|4 oz",0|1|1,,,,,,,
-,,publish,,,8WEAPONSKIDSPANTHERBG6,,0,outofstock,,yes,29.99,,,,,,,,,8WEAPONSKIDSPANTHERBG,,,,,,,,,"6 oz",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,publish,,,8WEAPONSKIDSPANTHERBG8,,3,instock,,yes,29.99,,,,,,,,,8WEAPONSKIDSPANTHERBG,,,,,,,,,"8 oz",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,publish,,,8WEAPONSKIDSPANTHERBG10,,3,instock,,yes,29.99,,,,,,,,,8WEAPONSKIDSPANTHERBG,,,,,,,,,"10 oz",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,publish,,,8WEAPONSKIDSPANTHERBG6,,1,instock,,yes,29.99,,,,,,,,,8WEAPONSKIDSPANTHERBG,,,,,,,,,"6 oz",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,publish,,,8WEAPONSKIDSPANTHERBG8,,0,outofstock,,yes,29.99,,,,,,,,,8WEAPONSKIDSPANTHERBG,,,,,,,,,"8 oz",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,publish,,,8WEAPONSKIDSPANTHERBG10,,0,outofstock,,yes,29.99,,,,,,,,,8WEAPONSKIDSPANTHERBG,,,,,,,,,"10 oz",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,8WEAPONSKIDSPANTHERBG4,,1,instock,,yes,29.99,,,,,,,,,8WEAPONSKIDSPANTHERBG,,,,,,,,,"4 oz",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 "8 Weapons Strike Muay Thai Shorts - Black",8-weapons-strike-muay-thai-shorts---black,publish,"<p>8 Weapons Strike Muay Thai Shorts Black</p>
 
@@ -66203,7 +66203,7 @@ https://www.playwell.co.uk/images/Adidas-Adistar-Pro-Boxing-Headguard-Black-Gold
 ,,publish,,,ADIHGADISTARBKGDM,,1,instock,,yes,89.99,,,,,,,,,ADIHGADISTARBKGD,,,,,,Medium,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,ADIHGADISTARBKGDL,,1,instock,,yes,89.99,,,,,,,,,ADIHGADISTARBKGD,,,,,,Large,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,ADIHGADISTARBKGDXL,,1,instock,,yes,89.99,,,,,,,,,ADIHGADISTARBKGD,,,,,,"X Large",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-"Deluxe Escrima Stick Black Oak With Gold Dragon",deluxe-escrima-stick-black-oak-with-gold-dragon,publish,"<p>Our Best selling Dragon Range Is Now available for our escrima Stick Range, Made from Black Oak Featuring Laser Stamp Dragon in the centre, Total Length 26 inches Sold as singles</p>","<p>Our Best selling Dragon Range Is Now available for our escrima Stick Range, Made from Black Oak Featuring Laser Stamp Dragon in the centre, Total Length 26 inches Sold as singles</p>",blackcarvedstick,visible,91,instock,no,yes,14.99,,0.35,"https://www.playwell.co.uk/images/newescrimagolddragon1.jpg
+"Deluxe Escrima Stick Black Oak With Gold Dragon",deluxe-escrima-stick-black-oak-with-gold-dragon,publish,"<p>Our Best selling Dragon Range Is Now available for our escrima Stick Range, Made from Black Oak Featuring Laser Stamp Dragon in the centre, Total Length 26 inches Sold as singles</p>","<p>Our Best selling Dragon Range Is Now available for our escrima Stick Range, Made from Black Oak Featuring Laser Stamp Dragon in the centre, Total Length 26 inches Sold as singles</p>",blackcarvedstick,visible,88,instock,no,yes,14.99,,0.35,"https://www.playwell.co.uk/images/newescrimagolddragon1.jpg
 https://www.playwell.co.uk/images/newescrimagolddragon1_01.jpg
 https://www.playwell.co.uk/images/newescrimagolddragon1_02.jpg
 ",taxable,"Standard rate",simple,"Escrima Sticks / Kali Sticks","Escrima Sticks / Kali Sticks",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
@@ -66428,7 +66428,7 @@ https://www.playwell.co.uk/images/MUARBG1_04.jpg
 
 <p>Total Length&nbsp; - 12&nbsp;Inches&nbsp;</p>
 
-<p>&nbsp;</p>",rattannunchucksdragonblue,visible,22,instock,no,yes,19.98,,0.35,"https://www.playwell.co.uk/images/rattanblue1.jpg
+<p>&nbsp;</p>",rattannunchucksdragonblue,visible,20,instock,no,yes,19.98,,0.35,"https://www.playwell.co.uk/images/rattanblue1.jpg
 https://www.playwell.co.uk/images/rattanblue1_01.jpg
 https://www.playwell.co.uk/images/rattanblue1_02.jpg
 ",taxable,"Standard rate",simple,"Wooden & Steel Nunchucks","Wooden & Steel Nunchucks",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
@@ -69620,7 +69620,7 @@ Shin and back Velcro closure for optimal fitting",badopenfaceblue,visible,,,no,,
 https://www.playwell.co.uk/images/badopenblue1_01.jpg
 ",taxable,"Standard rate",variable,Headguards,Headguards,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"X - Large|Large",0|1|1,,,,,,,
 ,,publish,,,"	badopenfacebluexl",,6,instock,,yes,34.98,,,,,,,,,badopenfaceblue,,,,,,"X - Large",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,publish,,,"	badopenfacebluel",,4,instock,,yes,34.98,,,,,,,,,badopenfaceblue,,,,,,Large,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,publish,,,"	badopenfacebluel",,3,instock,,yes,34.98,,,,,,,,,badopenfaceblue,,,,,,Large,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 "Playwell Matte White ""Twin Tiger"" Boxing Gloves",playwell-matte-white-&quot;twin-tiger&quot;-boxing-gloves,publish,"<p>New Boxing Gloves Made from Soft Matt Touch, With a new Inner Lining inside the Boxing Gloves, Makes these Extremley Comfortable to wear and Train in, Features a beautiful Twin Tiger Design. Outstanding ergonomic fit High density injection molded foam core Soft touch durable matte synthetic leather Comfortable, Moisture wicking interior with mesh breathable palm Embossed wrist patch Practical, easy Hook &amp; loop closure with superior wrist protection</p>","<p>New Boxing Gloves Made from Soft Matt Touch, With a new Inner Lining inside the Boxing Gloves, Makes these Extremley Comfortable to wear and Train in, Features a beautiful Twin Tiger Design. Outstanding ergonomic fit High density injection molded foam core Soft touch durable matte synthetic leather Comfortable, Moisture wicking interior with mesh breathable palm Embossed wrist patch Practical, easy Hook &amp; loop closure with superior wrist protection</p>",twintigergloveswhite,visible,,,no,,,,0.35,"https://www.playwell.co.uk/images/twintigergloveswhite1.jpg
 https://www.playwell.co.uk/images/twintigergloveswhite1_01.jpg
 https://www.playwell.co.uk/images/twintigergloveswhite1_02.jpg
@@ -70876,7 +70876,7 @@ https://www.playwell.co.uk/images/Venum-Adrenaline-Boxing-Gloves-Black-Red_06.jp
 
 <p>Total Length&nbsp; - 12&nbsp;Inches&nbsp;</p>
 
-<p>&nbsp;</p>",rattannunchucksdragonred,visible,9,instock,no,yes,19.98,,0.35,"https://www.playwell.co.uk/images/redrattann1.jpg
+<p>&nbsp;</p>",rattannunchucksdragonred,visible,7,instock,no,yes,19.98,,0.35,"https://www.playwell.co.uk/images/redrattann1.jpg
 https://www.playwell.co.uk/images/redrattann1_01.jpg
 https://www.playwell.co.uk/images/redrattann1_02.jpg
 ",taxable,"Standard rate",simple,"Wooden & Steel Nunchucks","Wooden & Steel Nunchucks",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
@@ -80524,7 +80524,7 @@ https://www.playwell.co.uk/images/JENNYSHORTS1_03.jpg
 "8 Weapons Kids Bestial Wolf Muay Thai Shorts - Black/Red",8-weapons-kids-bestial-wolf-muay-thai-shorts---black/red,publish,"<p>The 8 WEAPONS Beastial Muay Thai Shorts for kids are inspired by the powerful animal designs Panther, Viper and Wolf. They stand for strength, speed and determination &ndash; perfect for young fighters who want to show confidence during training or sparring. The shorts were specifically designed for Muay Thai and kickboxing and offer maximum freedom of movement for kicks, knees and fast combinations. The lightweight, durable material ensures high wearing comfort and withstands even intense training sessions. Product Features: Specifically developed for kids Eye-catching Beastial design (Panther / Viper / Wolf) Lightweight, durable material Wide elastic waistband for a secure fit Side slits for maximum freedom of movement when kicking Ideal for Muay Thai, kickboxing and training Material &amp; Care Instructions: Material compostion: 100% polyester Machine wash up to 30&deg;C Do not tumble dry Wash inside out to protect the print</p>","<p>The 8 WEAPONS Beastial Muay Thai Shorts for kids are inspired by the powerful animal designs Panther, Viper and Wolf. They stand for strength, speed and determination &ndash; perfect for young fighters who want to show confidence during training or sparring. The shorts were specifically designed for Muay Thai and kickboxing and offer maximum freedom of movement for kicks, knees and fast combinations. The lightweight, durable material ensures high wearing comfort and withstands even intense training sessions. Product Features: Specifically developed for kids Eye-catching Beastial design (Panther / Viper / Wolf) Lightweight, durable material Wide elastic waistband for a secure fit Side slits for maximum freedom of movement when kicking Ideal for Muay Thai, kickboxing and training Material &amp; Care Instructions: Material compostion: 100% polyester Machine wash up to 30&deg;C Do not tumble dry Wash inside out to protect the print</p>",kidswolfshorts,visible,,,no,,,,0.35,"https://www.playwell.co.uk/images/wolfshorts1.jpg
 ",taxable,"Standard rate",variable,"Kickboxing & Muay Thai Shorts","Kickboxing & Muay Thai Shorts",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"4-6 Years|6-8 Years|8-10 Years|10 - 12 Years|12- 14 years",0|1|1,
 ,,publish,,,"	kidswolfshorts4",,2,instock,,yes,34.99,,,,,,,,,kidswolfshorts,,,,,,"4-6 Years",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,publish,,,"	kidswolfshorts6",,4,instock,,yes,34.99,,,,,,,,,kidswolfshorts,,,,,,"6-8 Years",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,publish,,,"	kidswolfshorts6",,3,instock,,yes,34.99,,,,,,,,,kidswolfshorts,,,,,,"6-8 Years",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,"	kidswolfshorts8",,4,instock,,yes,34.99,,,,,,,,,kidswolfshorts,,,,,,"8-10 Years",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,"	kidswolfshorts10",,5,instock,,yes,34.99,,,,,,,,,kidswolfshorts,,,,,,"10 - 12 Years",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,"	kidswolfshorts12",,0,outofstock,,yes,34.99,,,,,,,,,kidswolfshorts,,,,,,"12- 14 years",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
