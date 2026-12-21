@@ -825,7 +825,7 @@ Diameter: 5 inches.",patch37,visible,50,instock,no,yes,4.98,,0.2,"https://www.pl
 ",taxable,"Standard rate",simple,"Weapons Patches","Weapons Patches",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 "Krav Maga Black Sock Type Elasticated Shin Guards",krav-maga-black-sock-type-elasticated-shin-guards,publish,"<p>Elasticated Cotton Shin Guards Made from Foam Paddng. Machine Washable, Thick durable foam padding One On Each Side, Inner lining which secures the foam padding and provides a comfortable fit., Made from Elasticated cotton, Sold As Pairs.</p>","<p>Elasticated Cotton Shin Guards Made from Foam Paddng. Machine Washable, Thick durable foam padding One On Each Side, Inner lining which secures the foam padding and provides a comfortable fit., Made from Elasticated cotton, Sold As Pairs.</p>",KMESGSTD,visible,,,no,,,,0.3,"https://www.playwell.co.uk/images/KRAVSTDSHINNEW1.jpg
 ",taxable,"Standard rate",variable,"Krav Maga Offical Equipment & Clothing","Krav Maga Offical Equipment & Clothing",,,,,"X Large|Large|Small|Medium",0|1|1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,publish,,,KMESGSTDXL,,22,instock,,yes,14.99,,,,,,,,,KMESGSTD,,,,,,"X Large",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,publish,,,KMESGSTDXL,,21,instock,,yes,14.99,,,,,,,,,KMESGSTD,,,,,,"X Large",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,KMESGSTDL,,21,instock,,yes,14.99,,,,,,,,,KMESGSTD,,,,,,Large,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,KMESGSTDS,,21,instock,,yes,14.99,,,,,,,,,KMESGSTD,,,,,,Small,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,KMESGSTDM,,20,instock,,yes,14.99,,,,,,,,,KMESGSTD,,,,,,Medium,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
@@ -1852,7 +1852,7 @@ https://www.playwell.co.uk/images/karatestudentwhitecottonuniform1_03.jpg
 https://www.playwell.co.uk/images/karatestudentwhitecottonuniform1_04.jpg
 ",taxable,"Standard rate",variable,"Karate Uniforms","Karate Uniforms",,,,,3/160cm|4/170cm|5/180cm|6/190cm|7/200cm,0|1|1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,KLW3,,31,instock,,yes,27.99,,,,,,,,,KLW,,,,,,3/160cm,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,publish,,,KLW4,,63,instock,,yes,27.99,,,,,,,,,KLW,,,,,,4/170cm,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,publish,,,KLW4,,62,instock,,yes,27.99,,,,,,,,,KLW,,,,,,4/170cm,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,KLW5,,58,instock,,yes,28.98,,,,,,,,,KLW,,,,,,5/180cm,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,KLW6,,59,instock,,yes,28.98,,,,,,,,,KLW,,,,,,6/190cm,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,KLW7,,1,instock,,yes,29.99,,,,,,,,,KLW,,,,,,7/200cm,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
@@ -2030,7 +2030,7 @@ https://www.playwell.co.uk/images/vinylbokkencase1_03.jpg
 
 <p>&nbsp;</p>
 
-<p>&nbsp;</p>",ESCCAN,visible,26,instock,no,yes,22.98,,0.35,"https://www.playwell.co.uk/images/escdecase.jpg
+<p>&nbsp;</p>",ESCCAN,visible,25,instock,no,yes,22.98,,0.35,"https://www.playwell.co.uk/images/escdecase.jpg
 ",taxable,"Standard rate",simple,"Weapons Cases and Accessories","Weapons Cases and Accessories",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 "Nunchacku Natural Red Oak 8 inches",nunchacku-natural-red-oak-8-inches,publish,"<p>Nunchaku made of Natural Red Oak, With Metal Ball Bearing Chain. Length of each Handle 8 Inches. Length of Chain Approx 7.5 inches (7 links in chain.)</p>","<p>Nunchaku made of Natural Red Oak, With Metal Ball Bearing Chain. Length of each Handle 8 Inches. Length of Chain Approx 7.5 inches (7 links in chain.)</p>",NUNREDOAK8,visible,11,instock,no,yes,16.98,,0.35,"https://www.playwell.co.uk/images/red8inches.jpg
 ",taxable,"Standard rate",simple,"Wooden & Steel Nunchucks","Wooden & Steel Nunchucks",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
@@ -2073,7 +2073,7 @@ https://www.playwell.co.uk/images/greencase1_01.jpg
 
 <p>&nbsp;</p>
 
-<p>&nbsp;</p>",NRC,visible,136,instock,no,yes,11.99,,0.35,"https://www.playwell.co.uk/images/NUNCHUCKVINYLCASE1.jpg
+<p>&nbsp;</p>",NRC,visible,135,instock,no,yes,11.99,,0.35,"https://www.playwell.co.uk/images/NUNCHUCKVINYLCASE1.jpg
 https://www.playwell.co.uk/images/NUNCHUCKVINYLCASE1_01.jpg
 ",taxable,"Standard rate",simple,"Weapons Cases and Accessories","Weapons Cases and Accessories",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 "Deluxe Vinyl Sai Case",deluxe-vinyl-sai-case,publish,"<p>An excellent way to transport and protect your sai. Black vinyl outer casing with red felt liner on inside. Zipper closure and two carrying handles. A must for all sai competitors.</p>
@@ -2096,7 +2096,7 @@ https://www.playwell.co.uk/images/NUNCHUCKVINYLCASE1_01.jpg
 
 <p>&nbsp;</p>
 
-<p>&nbsp;</p>",SC,visible,117,instock,no,yes,27.99,,0.55,"https://www.playwell.co.uk/images/vinyl_sai_case_with_zipper.jpg
+<p>&nbsp;</p>",SC,visible,114,instock,no,yes,27.99,,0.55,"https://www.playwell.co.uk/images/vinyl_sai_case_with_zipper.jpg
 ",taxable,"Standard rate",simple,"Weapons Cases and Accessories","Weapons Cases and Accessories",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 "NR-001b: 8 Inches Black Nunchaku Foam with Cord",nr-001b:-8-inches-black-nunchaku-foam-with-cord,publish,"<p>NEW:::NEW:::NEW::: Foam Nunchucks for children : Black with Dragon Nunchucks made of foam With Cord. Diameter of Handles approx 1.2 inches, Length of Handles 8 inches, Length of Cord approx 4 inches Great For Beginners, Children, Ladies</p>
 
@@ -2138,11 +2138,11 @@ https://www.playwell.co.uk/images/NUNCHUCKVINYLCASE1_01.jpg
 
 <p>&nbsp;</p>
 
-<p>&nbsp;</p>",NR-001B,visible,7,instock,no,yes,9.98,,0.3,"https://www.playwell.co.uk/images/black8incord1.jpg
+<p>&nbsp;</p>",NR-001B,visible,6,instock,no,yes,9.98,,0.3,"https://www.playwell.co.uk/images/black8incord1.jpg
 https://www.playwell.co.uk/images/black8incord1_01.jpg
 https://www.playwell.co.uk/images/black8incord1_02.jpg
 ",taxable,"Standard rate",simple,"Foam Nunchucks","Foam Nunchucks",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-"NR-003: Foam Nunchaku with Cord Black/ Red stripes",nr-003:-foam-nunchaku-with-cord-black/-red-stripes,publish,"<p>Nunchucks Made of Foam With nylon cord. Black foam with Red stripes. Length of handles approx 12 inches, Diameter of handles approx 1.2 inches. Length of cord 4 inches. Great for Beginners As a Measure of safety and law why not store your Nunchaku in our&nbsp; Cases&nbsp;</p>","<p>Nunchucks Made of Foam With nylon cord. Black foam with Red stripes. Length of handles approx 12 inches, Diameter of handles approx 1.2 inches. Length of cord 4 inches. Great for Beginners As a Measure of safety and law why not store your Nunchaku in our&nbsp; Cases&nbsp;</p>",NR-003BKRD,visible,41,instock,no,yes,11.98,,0.35,"https://www.playwell.co.uk/images/STRIPEDREDCORDPIC1.jpg
+"NR-003: Foam Nunchaku with Cord Black/ Red stripes",nr-003:-foam-nunchaku-with-cord-black/-red-stripes,publish,"<p>Nunchucks Made of Foam With nylon cord. Black foam with Red stripes. Length of handles approx 12 inches, Diameter of handles approx 1.2 inches. Length of cord 4 inches. Great for Beginners As a Measure of safety and law why not store your Nunchaku in our&nbsp; Cases&nbsp;</p>","<p>Nunchucks Made of Foam With nylon cord. Black foam with Red stripes. Length of handles approx 12 inches, Diameter of handles approx 1.2 inches. Length of cord 4 inches. Great for Beginners As a Measure of safety and law why not store your Nunchaku in our&nbsp; Cases&nbsp;</p>",NR-003BKRD,visible,40,instock,no,yes,11.98,,0.35,"https://www.playwell.co.uk/images/STRIPEDREDCORDPIC1.jpg
 https://www.playwell.co.uk/images/STRIPEDREDCORDPIC1_01.jpg
 https://www.playwell.co.uk/images/STRIPEDREDCORDPIC1_02.jpg
 ",taxable,"Standard rate",simple,"Foam Nunchucks","Foam Nunchucks",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
@@ -3368,7 +3368,7 @@ https://www.playwell.co.uk/images/KODACHIBLUE1_02.jpg
 
 <p>Handle Length : 10cm&nbsp;</p>
 
-<p>Weight: 120g&nbsp;</p>",RKS,visible,123,instock,no,yes,6.99,,0.3,"https://www.playwell.co.uk/images/SMALLRUBBERKNIFE1.jpg
+<p>Weight: 120g&nbsp;</p>",RKS,visible,121,instock,no,yes,6.99,,0.3,"https://www.playwell.co.uk/images/SMALLRUBBERKNIFE1.jpg
 https://www.playwell.co.uk/images/SMALLRUBBERKNIFE1_01.jpg
 https://www.playwell.co.uk/images/SMALLRUBBERKNIFE1_02.jpg
 ",taxable,"Standard rate",simple,"Rubber/Foam/Plastic Weapons","Rubber/Foam/Plastic Weapons",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
@@ -4252,7 +4252,7 @@ https://www.playwell.co.uk/images/d490_09.jpg
 <div>The side&nbsp; pocket measures&nbsp; 10inches&nbsp; length and&nbsp; 4.5 inches&nbsp; wide&nbsp;</div>",MWC,visible,,,no,,,,0.5,"https://www.playwell.co.uk/images/LARGEWEAPONSBAG1.jpg
 https://www.playwell.co.uk/images/LARGEWEAPONSBAG1_01.jpg
 ",taxable,"Standard rate",variable,"Weapons Cases and Accessories","Weapons Cases and Accessories",,,,,,,,,,,"65 inches|72 Inches|45 Inches|55 Inches",0|1|1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,publish,,,MWC60,,27,instock,,yes,34.98,,,,,,,,,MWC,,,,,,"65 inches",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,publish,,,MWC60,,26,instock,,yes,34.98,,,,,,,,,MWC,,,,,,"65 inches",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,MWC72,,25,instock,,yes,34.98,,,,,,,,,MWC,,,,,,"72 Inches",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,MWC45,,19,instock,,yes,34.98,,,,,,,,,MWC,,,,,,"45 Inches",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,MWC55,,24,instock,,yes,34.98,,,,,,,,,MWC,,,,,,"55 Inches",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
@@ -5883,7 +5883,7 @@ https://www.playwell.co.uk/images/thaipadog1_03.jpg
 	<li>Woven striped design</li>
 	<li>5m long</li>
 	<li>Made in Thailand</li>
-</ul>",TWINSBHWBK,visible,6,instock,no,yes,15.98,,0.35,"https://www.playwell.co.uk/images/twinswraps.jpg
+</ul>",TWINSBHWBK,visible,5,instock,no,yes,15.98,,0.35,"https://www.playwell.co.uk/images/twinswraps.jpg
 ",taxable,"Standard rate",simple,"Boxing Wraps & MouthGuards","Boxing Wraps & MouthGuards",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 "SPARBAR® PRO 7.0 - CLASSIC EDITION - Yellow/black",sparbar&reg;-pro-7.0---classic-edition---yellow/black,publish,"<p>Unleash Your Inner Champion with SparBar&reg; - Elevate Your Boxing Skills to Elite Levels. Are you ready to step into the ring and become an elite boxer? Our most innovative new SparBar&reg; Pro collection is your ultimate training companion, designed to take your boxing prowess to new heights. With its revolutionary design and unparalleled benefits, SparBar&reg; will transform you into a force to be reckoned with in the world of boxing. The official. The original. SPARBAR&reg; PRO 6X - CLASSIC EDITION 2025 has gone toe-to-toe with the world&rsquo;s best and is used by Tyson Fury, Anthony Joshua, Roy Jones Jr, Jon Jones, as well as Usher, KSI, Jake Paul, and Kevin Hart. The Benefits of Using SparBar&reg; Unmatched Precision Training: SparBar&#39;s unique design offers you the opportunity to train with unparalleled precision. Its spring-loaded target arm replicates the movements of a real opponent, allowing you to perfect your timing, accuracy, and defensive skills. You&#39;ll learn to read your opponent&#39;s movements and react with lightning-fast reflexes. Infinite Skill Development: Whether you&#39;re a novice or an experienced boxer, SparBar&reg; adapts to your skill level. Start with the basics and gradually increase the intensity as you progress. From footwork to head movement, SparBar offers an infinite variety of training options to elevate every aspect of your game. Build Lightning-Fast Reaction Time: Boxing is all about split-second decisions. SparBar&#39;s unpredictability and rapid return action will sharpen your reaction time, ensuring you&#39;re always one step ahead of your opponent. Become a strategist in the ring, anticipating every move with precision. Enhanced Endurance and Cardio: SparBar&#39;s high-intensity training sessions will push your endurance and cardio to the limit. Elevate your stamina, allowing you to outlast and outperform your competition during those grueling championship rounds. Minimize Injury Risks: Safety is paramount in boxing, and SparBar&reg; helps reduce the risk of injury. Its controlled movements and adjustable settings allow you to practice without fear of hurting yourself, making it an ideal tool for both beginners and seasoned fighters. Train Anytime, Anywhere: Say goodbye to the limitations of traditional boxing training. SparBar is portable and easy to set up, enabling you to practice your craft wherever you go. Train in the gym, at home, or even in the great outdoors, and never miss an opportunity to improvement Precision-engineered hardened SPARBAR&reg; rotating bar High-impact motion bearings for faster, more fluid rotation Stress tested, more balanced reactive head spring Telescopic height adjustment Custom-padded head target attachment (6X / 7.0 / 7X Models) Vegan Certified Leather Wipe-clean SB1 skins, head, and base Eco-Friendly Recycled Plastic 50L water/sand-filled base 35.5lbs / 16kg weight inc. packaging One-year warranty on moveable parts Two-year warranty on base and standing poles. Design Patent Protected Box Dimensions 62cm W x 54cm H x 52cm L PLEASE NOTE THERE IS A 7 - 10 DAYS SHIPPING TIME ON THIS ITEM</p>","<p>Unleash Your Inner Champion with SparBar&reg; - Elevate Your Boxing Skills to Elite Levels. Are you ready to step into the ring and become an elite boxer? Our most innovative new SparBar&reg; Pro collection is your ultimate training companion, designed to take your boxing prowess to new heights. With its revolutionary design and unparalleled benefits, SparBar&reg; will transform you into a force to be reckoned with in the world of boxing. The official. The original. SPARBAR&reg; PRO 6X - CLASSIC EDITION 2025 has gone toe-to-toe with the world&rsquo;s best and is used by Tyson Fury, Anthony Joshua, Roy Jones Jr, Jon Jones, as well as Usher, KSI, Jake Paul, and Kevin Hart. The Benefits of Using SparBar&reg; Unmatched Precision Training: SparBar&#39;s unique design offers you the opportunity to train with unparalleled precision. Its spring-loaded target arm replicates the movements of a real opponent, allowing you to perfect your timing, accuracy, and defensive skills. You&#39;ll learn to read your opponent&#39;s movements and react with lightning-fast reflexes. Infinite Skill Development: Whether you&#39;re a novice or an experienced boxer, SparBar&reg; adapts to your skill level. Start with the basics and gradually increase the intensity as you progress. From footwork to head movement, SparBar offers an infinite variety of training options to elevate every aspect of your game. Build Lightning-Fast Reaction Time: Boxing is all about split-second decisions. SparBar&#39;s unpredictability and rapid return action will sharpen your reaction time, ensuring you&#39;re always one step ahead of your opponent. Become a strategist in the ring, anticipating every move with precision. Enhanced Endurance and Cardio: SparBar&#39;s high-intensity training sessions will push your endurance and cardio to the limit. Elevate your stamina, allowing you to outlast and outperform your competition during those grueling championship rounds. Minimize Injury Risks: Safety is paramount in boxing, and SparBar&reg; helps reduce the risk of injury. Its controlled movements and adjustable settings allow you to practice without fear of hurting yourself, making it an ideal tool for both beginners and seasoned fighters. Train Anytime, Anywhere: Say goodbye to the limitations of traditional boxing training. SparBar is portable and easy to set up, enabling you to practice your craft wherever you go. Train in the gym, at home, or even in the great outdoors, and never miss an opportunity to improvement Precision-engineered hardened SPARBAR&reg; rotating bar High-impact motion bearings for faster, more fluid rotation Stress tested, more balanced reactive head spring Telescopic height adjustment Custom-padded head target attachment (6X / 7.0 / 7X Models) Vegan Certified Leather Wipe-clean SB1 skins, head, and base Eco-Friendly Recycled Plastic 50L water/sand-filled base 35.5lbs / 16kg weight inc. packaging One-year warranty on moveable parts Two-year warranty on base and standing poles. Design Patent Protected Box Dimensions 62cm W x 54cm H x 52cm L PLEASE NOTE THERE IS A 7 - 10 DAYS SHIPPING TIME ON THIS ITEM</p>",sparbarcoachX6classicyellowblack,visible,50,instock,no,yes,894.99,,0.35,"https://www.playwell.co.uk/images/sparbar7yellowblack1.jpg
 https://www.playwell.co.uk/images/sparbar7yellowblack1_01.jpg
@@ -7160,7 +7160,7 @@ https://www.playwell.co.uk/images/satinkungtrousers1_01.jpg
 
 <p>&nbsp;</p>","<p>Bo staff made of plain Rattan. Total Length 72 inches (6ft), diameter length approx: 1.2 inches (varies on batch). Slightly Flexible</p>
 
-<p>&nbsp;</p>",BOR,visible,26,instock,no,yes,28.98,,18,"https://www.playwell.co.uk/images/borattannewimage.jpg
+<p>&nbsp;</p>",BOR,visible,25,instock,no,yes,28.98,,18,"https://www.playwell.co.uk/images/borattannewimage.jpg
 ",taxable,"Standard rate",simple,"Bamboo And Rattan Bo Staffs","Bamboo And Rattan Bo Staffs",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 "Bo Staff White Oak Carved Dragon",bo-staff-white-oak-carved-dragon,publish,"<p>Bo Staff White wood Now available in colourful Carved Dragon. . Total Length of Bo staff 72 inches. Diameter approx 1.25 inch</p>
 
@@ -7360,7 +7360,7 @@ https://www.playwell.co.uk/images/NEWPICESCRIMABAMBOO1_02.jpg
 
 <p>&nbsp;</p>
 
-<p>&nbsp;</p>",ESB,visible,48,instock,no,yes,14.99,,0.35,"https://www.playwell.co.uk/images/newescrimablack2red1.jpg
+<p>&nbsp;</p>",ESB,visible,47,instock,no,yes,14.99,,0.35,"https://www.playwell.co.uk/images/newescrimablack2red1.jpg
 https://www.playwell.co.uk/images/newescrimablack2red1_01.jpg
 https://www.playwell.co.uk/images/newescrimablack2red1_02.jpg
 ",taxable,"Standard rate",simple,"Escrima Sticks / Kali Sticks","Escrima Sticks / Kali Sticks",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
@@ -7398,7 +7398,7 @@ https://www.playwell.co.uk/images/escrimablackfoamhandle1_02.jpg
 
 <p>Sold as singles</p>","<p>Escrima Kali Sticks Made Rattan Wood With A&nbsp;Burnt Tiger Pattern Design. Total Length 26 inches, Diameter Length Approx 1.1 inches.</p>
 
-<p>Sold as singles</p>",EST,visible,282,instock,no,yes,14.99,,0.35,"https://www.playwell.co.uk/images/Escrima-rattan-Tiger-burnt.jpg
+<p>Sold as singles</p>",EST,visible,280,instock,no,yes,14.99,,0.35,"https://www.playwell.co.uk/images/Escrima-rattan-Tiger-burnt.jpg
 ",taxable,"Standard rate",simple,"Escrima Sticks / Kali Sticks","Escrima Sticks / Kali Sticks",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 "Bo Staff Deluxe Red Oak Straight   - 72""  ( 6FT)",bo-staff-deluxe-red-oak-straight-----72&quot;--(-6ft),publish,"<p>Deluxe Quality Bo staff Made of the finest Red Oak wood . Hardwood. Total Length 72 inches. This Is a Straight Bo Staff</p>
 
@@ -8411,7 +8411,7 @@ https://www.playwell.co.uk/images/Ringside-Pinnacle-Series-Boxing-Leather-Bar-He
 	</tbody>
 </table>
 
-<div>&nbsp;</div>",COLDSTKPEACE,visible,14,instock,no,yes,16.98,,0.35,"https://www.playwell.co.uk/images/coldsteelpeaceknife.jpg
+<div>&nbsp;</div>",COLDSTKPEACE,visible,12,instock,no,yes,16.98,,0.35,"https://www.playwell.co.uk/images/coldsteelpeaceknife.jpg
 ",taxable,"Standard rate",simple,"Rubber/Foam/Plastic Weapons","Rubber/Foam/Plastic Weapons",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 "Aluminium Roped Handle  Broadsword - 33"" D471A",aluminium-roped-handle--broadsword---33&quot;-d471a,publish,"<p>Broadsword made of Aluminium. Stylishly crafted of aluminum. Features an etched blood groove in the blade. An excellent training weapon. Wrapped handle. Sashes included, color may vary. Scabbard not included. Total Length approx: 32 inches, Handle Length approx: 5.5 inches</p>
 
@@ -8587,7 +8587,7 @@ https://www.playwell.co.uk/images/cerem1_05.jpg
 
 <p>&nbsp;</p>",S,visible,,,no,,,,0.95,"https://www.playwell.co.uk/images/SAICHROMEDAGGERS.jpg
 ",taxable,"Standard rate",variable,"Kama's and Sais","Kama's and Sais",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"18 Inches|21.5 Inches|19.5 Inches|15 Inches",0|1|1,,,,,,,,,,,,,,,,,,,,,,,,,
-,,publish,,,S18,,36,instock,,yes,79.98,,,,,,,,,S,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"18 Inches",,,,,,,,,,,,,,,,,,,,,,,,
+,,publish,,,S18,,34,instock,,yes,79.98,,,,,,,,,S,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"18 Inches",,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,S21.5,,13,instock,,yes,79.98,,,,,,,,,S,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"21.5 Inches",,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,S195,,25,instock,,yes,79.98,,,,,,,,,S,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"19.5 Inches",,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,S15,,22,instock,,yes,79.98,,,,,,,,,S,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"15 Inches",,,,,,,,,,,,,,,,,,,,,,,,
@@ -9572,7 +9572,7 @@ https://www.playwell.co.uk/images/boredtaperednew1_02.jpg
 
 <p>&nbsp;</p>
 
-<p>&nbsp;</p>",BORDTAP72,visible,17,instock,no,yes,26.99,,20,"https://www.playwell.co.uk/images/boredtaperednew1.jpg
+<p>&nbsp;</p>",BORDTAP72,visible,16,instock,no,yes,26.99,,20,"https://www.playwell.co.uk/images/boredtaperednew1.jpg
 https://www.playwell.co.uk/images/boredtaperednew1_01.jpg
 https://www.playwell.co.uk/images/boredtaperednew1_02.jpg
 ",taxable,"Standard rate",simple,"Wooden Oak Bo Staffs","Wooden Oak Bo Staffs",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
@@ -11202,7 +11202,7 @@ https://www.playwell.co.uk/images/backpackessent1_03.jpg
 https://www.playwell.co.uk/images/backpackessent1_04.jpg
 https://www.playwell.co.uk/images/backpackessent1_05.jpg
 ",taxable,"Standard rate",simple,"Sport Gym Bags & BackPacks","Sport Gym Bags & BackPacks",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-"Bokken Plastic Saya:Saya Only",bokken-plastic-saya:saya-only,publish,"<p>Plastic Saya For Bokkens to fit Standard Bokkens with a total Length of 40&quot;. Will only fit Standard bokkens not Thick Bokkens</p>","<p>Plastic Saya For Bokkens to fit Standard Bokkens with a total Length of 40&quot;. Will only fit Standard bokkens not Thick Bokkens</p>",SAYA,visible,642,instock,no,yes,7.99,,0.3,"https://www.playwell.co.uk/images/SAYA.jpg
+"Bokken Plastic Saya:Saya Only",bokken-plastic-saya:saya-only,publish,"<p>Plastic Saya For Bokkens to fit Standard Bokkens with a total Length of 40&quot;. Will only fit Standard bokkens not Thick Bokkens</p>","<p>Plastic Saya For Bokkens to fit Standard Bokkens with a total Length of 40&quot;. Will only fit Standard bokkens not Thick Bokkens</p>",SAYA,visible,641,instock,no,yes,7.99,,0.3,"https://www.playwell.co.uk/images/SAYA.jpg
 ",taxable,"Standard rate",simple,"Wooden Swords, Tantos, Shotos","Wooden Swords, Tantos, Shotos",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 "Venum Classic Muay Thai Shorts - Dark Camo",venum-classic-muay-thai-shorts---dark-camo,publish,"<p>Venum Classic Muay Thai Shorts Dark Camo</p>
 
@@ -11373,7 +11373,7 @@ https://www.playwell.co.uk/images/boblackthin1_01.jpg
 https://www.playwell.co.uk/images/boblackthin1_02.jpg
 ",taxable,"Standard rate",variable,"Bo Staffs - 60 Inches ( 5ft )","Bo Staffs - 60 Inches ( 5ft )",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"Thick - 1.25 Inches|Thin - 1.00 Inches",0|1|1,,,,,,,,,,,,,,,,,,,
 ,,publish,,,BOBK60125,,0,outofstock,,yes,24.99,,,,,,,,,BOBK60,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"Thick - 1.25 Inches",,,,,,,,,,,,,,,,,,
-,,publish,,,BOBK601,,44,instock,,yes,24.99,,,,,,,,,BOBK60,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"Thin - 1.00 Inches",,,,,,,,,,,,,,,,,,
+,,publish,,,BOBK601,,43,instock,,yes,24.99,,,,,,,,,BOBK60,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"Thin - 1.00 Inches",,,,,,,,,,,,,,,,,,
 "Adults Freestanding Taekwondo Kicking Station - 60KG",adults-freestanding-taekwondo-kicking-station---60kg,publish,"<p>New for Taekwondo &amp; Other Kicking Arts, 4 Adjustable Kicking Targets, Slightly Larger for Adults. Weight once filled is 60kg</p>
 
 <p>Base to be filled With Either Sand or Water. Full Height 190cm ( Height Can be Adjusted. )</p>
@@ -11396,7 +11396,7 @@ https://www.playwell.co.uk/images/boblackthin1_02.jpg
 
 <p>&nbsp;</p>
 
-<p>&nbsp;</p>",cherryropedbokkenscabbard,visible,29,instock,no,yes,36.98,,1.1,"https://www.playwell.co.uk/images/cherryropedpscabbard1.jpg
+<p>&nbsp;</p>",cherryropedbokkenscabbard,visible,28,instock,no,yes,36.98,,1.1,"https://www.playwell.co.uk/images/cherryropedpscabbard1.jpg
 https://www.playwell.co.uk/images/cherryropedpscabbard1_01.jpg
 https://www.playwell.co.uk/images/cherryropedpscabbard1_02.jpg
 https://www.playwell.co.uk/images/cherryropedpscabbard1_03.jpg
@@ -15100,7 +15100,7 @@ https://www.playwell.co.uk/images/greytigershorts1_03.jpg
 	<li>Can Bed Used For Other Activities Also
 	<p>&nbsp;</p>
 	</li>
-</ul>",NCB,visible,139,instock,no,yes,5.98,,0.3,"https://www.playwell.co.uk/images/playwellbalaclava.jpg
+</ul>",NCB,visible,138,instock,no,yes,5.98,,0.3,"https://www.playwell.co.uk/images/playwellbalaclava.jpg
 ",taxable,"Standard rate",simple,"Ninja Uniforms, Outfits and Clothing","Ninja Uniforms, Outfits and Clothing",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 "Taekwondo Figurine Kick Key Chain - H501",taekwondo-figurine-kick-key-chain---h501,publish,"<p>High Quality Figurine Taekwondo Key Chains</p>
 
@@ -15528,7 +15528,7 @@ https://www.playwell.co.uk/images/Fairtex-SP5-Shin-Guards-Black_05.jpg
 ",taxable,"Standard rate",variable,"Shin Protection","Shin Protection",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"Small|Medium|Large|X Large",0|1|1,,,,,,,,,,
 ,,publish,,,FAIRSGSP5S,,3,instock,,yes,89.98,,,,,,,,,FAIRSGSP5,,,,,,Small,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,FAIRSGSP5M,,18,instock,,yes,89.98,,,,,,,,,FAIRSGSP5,,,,,,Medium,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,publish,,,FAIRSGSP5L,,20,instock,,yes,89.98,,,,,,,,,FAIRSGSP5,,,,,,Large,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,publish,,,FAIRSGSP5L,,19,instock,,yes,89.98,,,,,,,,,FAIRSGSP5,,,,,,Large,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,FAIRSGSP5XL,,5,instock,,yes,89.98,,,,,,,,,FAIRSGSP5,,,,,,"X Large",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 "Twins Special BAG7 Compact Backpack - Black",twins-special-bag7-compact-backpack---black,publish,"Compact backpack from Twins Special that is great for everyday use or travelling light to the gym.
 
@@ -15947,7 +15947,7 @@ https://www.playwell.co.uk/images/stingredaibagloves1_04.jpg
 https://www.playwell.co.uk/images/boashstraight_01.jpg
 https://www.playwell.co.uk/images/boashstraight_02.jpg
 ",taxable,"Standard rate",variable,"Jo Staffs","Jo Staffs",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"1.25""|1""",0|1|1,,,,,,,,,,
-,,publish,,,,,83,instock,,yes,23.99,,,,,,,,,JOASHSTR,,,,,,"1.25""",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,publish,,,,,82,instock,,yes,23.99,,,,,,,,,JOASHSTR,,,,,,"1.25""",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,,,83,instock,,yes,23.99,,,,,,,,,JOASHSTR,,,,,,"1""",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 "Dipped Foam Ultimate Headguard ( Double Layer ) - Red",dipped-foam-ultimate-headguard-(-double-layer-)---red,publish,"<p>New Head Guard Dipped Foam features a double overlay foam construction where you need it most. Double Layer Protection. Sweat Holes throughout Head guard for Ventilation. With Velcro Strap fore secure fit. Offers Excellent Protection and Safety. Easy To Put on And Remove.</p>
 
@@ -16359,7 +16359,7 @@ Samurai Umbrella Spec:</span></span></p>
 </ul>",TWINSBGBGVL3,visible,,,no,,,,0.35,"https://www.playwell.co.uk/images/twinsblacknewgloves.jpg
 https://www.playwell.co.uk/images/twinsblacknewgloves_01.jpg
 ",taxable,"Standard rate",variable,"Boxing Gloves","Boxing Gloves",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"14 oz|10 oz|12 oz|16 oz",0|1|1,,,,,,,,,,
-,,publish,,,TWINSBGVL3BG14,,2,instock,,yes,149.99,,,,,,,,,TWINSBGBGVL3,,,,,,,,,"14 oz",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,publish,,,TWINSBGVL3BG14,,1,instock,,yes,149.99,,,,,,,,,TWINSBGBGVL3,,,,,,,,,"14 oz",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,TWINSBGVL3BG10,,1,instock,,yes,149.99,,,,,,,,,TWINSBGBGVL3,,,,,,,,,"10 oz",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,TWINSBGVL3BG12,,2,instock,,yes,149.99,,,,,,,,,TWINSBGBGVL3,,,,,,,,,"12 oz",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,TWINSBGVL3BG16,,2,instock,,yes,149.99,,,,,,,,,TWINSBGBGVL3,,,,,,,,,"16 oz",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
@@ -21544,7 +21544,7 @@ https://www.playwell.co.uk/images/venumreflexball1_04.jpg
 
 <p>&nbsp;</p>","<p>Black rubber hand gun replica with mock trigger. Realistic design by Playwell for use and training in method of non-deadly force. Now with a Removeable Magazine, Measures: 7.5 inches in length and 5 inches width. Weighs 1 pound. Colour of the gun is Black,</p>
 
-<p>&nbsp;</p>",RGSIGREMOVMAG,visible,9,instock,no,yes,26.99,,0.35,"https://www.playwell.co.uk/images/NEWPICSIGGUN1.jpg
+<p>&nbsp;</p>",RGSIGREMOVMAG,visible,8,instock,no,yes,26.99,,0.35,"https://www.playwell.co.uk/images/NEWPICSIGGUN1.jpg
 https://www.playwell.co.uk/images/NEWPICSIGGUN1_01.jpg
 https://www.playwell.co.uk/images/NEWPICSIGGUN1_02.jpg
 https://www.playwell.co.uk/images/NEWPICSIGGUN1_03.jpg
@@ -21893,7 +21893,7 @@ https://www.playwell.co.uk/images/newpremiummuay1_01.jpg
 
 <p>As a Measure of safety and law why not store your Nunchaku in our deluxe nunchaku cases..................</p>",NR-012,visible,,,no,,,,0.35,"https://www.playwell.co.uk/images/denseyellowfoam.jpg
 ",taxable,"Standard rate",variable,"Foam Nunchucks","Foam Nunchucks",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"10 Inches",0|1|1,,,,,,,,,,
-,,publish,,,NR-01210,,124,instock,,yes,12.99,,,,,,,,,NR-012,,,,,,"10 Inches",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,publish,,,NR-01210,,123,instock,,yes,12.99,,,,,,,,,NR-012,,,,,,"10 Inches",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 "Muay Thai Competition Tribal Fight shorts - Red",muay-thai-competition-tribal-fight-shorts---red,publish,"<p>Muay Thai Competition Tribal Fight shorts Red</p>
 
 <p>New Range of Competition Muay Thai Fight Shorts, Feature Muay Thai Cut on the Legs,&nbsp; Elasticated waist. Playwells New Premium Range of Muay Thai Shorts Designs fresh from Thailand,</p>
@@ -24964,7 +24964,7 @@ https://www.playwell.co.uk/images/KRAVVINYLBALL1_01.jpg
 
 <div>&nbsp;</div>
 
-<p>&nbsp;</p>",TCWSYY36,visible,10,instock,no,yes,34.98,,1,"https://www.playwell.co.uk/images/YINYANGWOODEN1.jpg
+<p>&nbsp;</p>",TCWSYY36,visible,9,instock,no,yes,34.98,,1,"https://www.playwell.co.uk/images/YINYANGWOODEN1.jpg
 https://www.playwell.co.uk/images/YINYANGWOODEN1_01.jpg
 https://www.playwell.co.uk/images/YINYANGWOODEN1_02.jpg
 https://www.playwell.co.uk/images/YINYANGWOODEN1_03.jpg
@@ -27081,7 +27081,7 @@ https://www.playwell.co.uk/images/khopesh1_03.jpg
 
 <p>&nbsp;</p>","<p>Nunchaku made of acryllic with Purple Lines Design in the inner Glass&nbsp;on Nunchaku. Total length of handles on each side of nunchaku 12 inches, length of chain approx: 5.5 inches, diameter length approx: 1.2 inches. Looks Great. For demonstrations or Normal training.</p>
 
-<p>&nbsp;</p>",02561,visible,24,instock,no,yes,17.99,,0.35,"https://www.playwell.co.uk/images/spiralglass.jpg
+<p>&nbsp;</p>",02561,visible,21,instock,no,yes,17.99,,0.35,"https://www.playwell.co.uk/images/spiralglass.jpg
 ",taxable,"Standard rate",simple,"Wooden & Steel Nunchucks","Wooden & Steel Nunchucks",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 "Cold Steel Axe Head Walking Cane Stick",cold-steel-axe-head-walking-cane-stick,publish,"<div>The Cold Steel Walking Axe Cane is a direct response to our beloved fans, friends and customers. For years now we have been asked to bring out our very own crook-top walking stick. Well, we listened &ndash; and we haven&rsquo;t been idle!<br />
 <br />
@@ -29712,7 +29712,7 @@ https://www.playwell.co.uk/images/BLACKHANDWRAPS4M_01.jpg
 
 <p>&nbsp;</p>
 
-<p>&nbsp;</p>",PPSAIKIDS,visible,37,instock,no,yes,15.98,,0.35,"https://www.playwell.co.uk/images/PPSAIKIDS.jpg
+<p>&nbsp;</p>",PPSAIKIDS,visible,36,instock,no,yes,15.98,,0.35,"https://www.playwell.co.uk/images/PPSAIKIDS.jpg
 ",taxable,"Standard rate",simple,"Rubber/Foam/Plastic Weapons","Rubber/Foam/Plastic Weapons",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 "Childrens Escrima Stick Foam Black - 40cm",childrens-escrima-stick-foam-black---40cm,publish,"<p>Foam Escrima. Available in red colour, 35mm In Diameter, Shorter Escrima Sticks for Children,</p>
 
@@ -31344,7 +31344,7 @@ https://www.playwell.co.uk/images/Bad-Boy-Mens-Elasticated-Mesh-Groin-Guard_01.j
 
 <p>&nbsp;</p>
 
-<p>&nbsp;</p>",BORDGRADEA30MM4FT,visible,37,instock,no,yes,25.98,,9,"https://www.playwell.co.uk/images/10216-10215-boredstraight1.jpg
+<p>&nbsp;</p>",BORDGRADEA30MM4FT,visible,36,instock,no,yes,25.98,,9,"https://www.playwell.co.uk/images/10216-10215-boredstraight1.jpg
 https://www.playwell.co.uk/images/10216-10215-boredstraight1_01.jpg
 https://www.playwell.co.uk/images/10216-10215-boredstraight1_02.jpg
 ",taxable,"Standard rate",simple,"Jo Staffs","Jo Staffs",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
@@ -31964,7 +31964,7 @@ Centre Diameter : 1&quot; Ends Diametre: 0.5&quot;</p>
 
 <p>Do not use for contact at all.</p>
 
-<p>&nbsp;</p>",BOCOMPSILVBK72,visible,48,instock,no,yes,54.99,,18,"https://www.playwell.co.uk/images/bolotussilverblack1.jpg
+<p>&nbsp;</p>",BOCOMPSILVBK72,visible,47,instock,no,yes,54.99,,18,"https://www.playwell.co.uk/images/bolotussilverblack1.jpg
 https://www.playwell.co.uk/images/bolotussilverblack1_01.jpg
 https://www.playwell.co.uk/images/bolotussilverblack1_02.jpg
 https://www.playwell.co.uk/images/bolotussilverblack1_03.jpg
@@ -32767,7 +32767,7 @@ https://www.playwell.co.uk/images/pinkcatshortsnew1_04.jpg
 
 <p>Made of&nbsp; High Grade ( A) Quality Wood ( Which is similar to Japanese Wooden weapons at less third of the price )</p>
 
-<p>&nbsp;</p>",BOKKENREDSTANDARD,visible,469,instock,no,yes,24.99,,5,"https://www.playwell.co.uk/images/bokkeneverestred1.jpg
+<p>&nbsp;</p>",BOKKENREDSTANDARD,visible,468,instock,no,yes,24.99,,5,"https://www.playwell.co.uk/images/bokkeneverestred1.jpg
 https://www.playwell.co.uk/images/bokkeneverestred1_01.jpg
 https://www.playwell.co.uk/images/bokkeneverestred1_02.jpg
 ",taxable,"Standard rate",simple,"Wooden Swords, Tantos, Shotos","Wooden Swords, Tantos, Shotos",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
@@ -40692,7 +40692,7 @@ https://www.playwell.co.uk/images/boashstraight_01.jpg
 https://www.playwell.co.uk/images/boashstraight_02.jpg
 ",taxable,"Standard rate",variable,"Wooden Oak Bo Staffs","Wooden Oak Bo Staffs",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"1""|1.25""",0|1|1,,,,,,,
 ,,publish,,,BOA721,,65,instock,,yes,28.98,,,,,,,,,BOA72,,,,,,"1""",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,publish,,,BOA721.25,,101,instock,,yes,28.98,,,,,,,,,BOA72,,,,,,"1.25""",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,publish,,,BOA721.25,,100,instock,,yes,28.98,,,,,,,,,BOA72,,,,,,"1.25""",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 "Rival Boxing RS1 2.0 Ultra Sparring Gloves - Black",rival-boxing-rs1-2.0-ultra-sparring-gloves---black,publish,"<p>Rival Boxing RS1-2.0 Ultra Sparring Gloves Black</p>
 
 <p>&nbsp;</p>
@@ -41143,7 +41143,7 @@ https://www.playwell.co.uk/images/chanbaralarge1_02.jpg
 
 <p>&nbsp;</p>
 
-<p>&nbsp;</p>",NUNCARVDRAGWHITE,visible,44,instock,no,yes,22.98,,0.35,"https://www.playwell.co.uk/images/WHITEOAKCARVEDNUN1.jpg
+<p>&nbsp;</p>",NUNCARVDRAGWHITE,visible,40,instock,no,yes,22.98,,0.35,"https://www.playwell.co.uk/images/WHITEOAKCARVEDNUN1.jpg
 https://www.playwell.co.uk/images/WHITEOAKCARVEDNUN1_01.jpg
 https://www.playwell.co.uk/images/WHITEOAKCARVEDNUN1_02.jpg
 https://www.playwell.co.uk/images/WHITEOAKCARVEDNUN1_03.jpg
@@ -42986,7 +42986,7 @@ Material Polyproplyene</p>",gladiustrainer,visible,5,instock,no,yes,51.99,,1,"ht
 
 <p>Can be used for Light And Semi Contact Sword Sparring</p>
 
-<p>Polypropelene Is virtually A unbreakable Material Which Makes These Training Weapons The Best Available</p>",POLICETRUNCH,visible,17,instock,no,yes,14.99,,0.35,"https://www.playwell.co.uk/images/NEWTRUNCHEON1.jpg
+<p>Polypropelene Is virtually A unbreakable Material Which Makes These Training Weapons The Best Available</p>",POLICETRUNCH,visible,16,instock,no,yes,14.99,,0.35,"https://www.playwell.co.uk/images/NEWTRUNCHEON1.jpg
 https://www.playwell.co.uk/images/NEWTRUNCHEON1_01.jpg
 https://www.playwell.co.uk/images/NEWTRUNCHEON1_02.jpg
 https://www.playwell.co.uk/images/NEWTRUNCHEON1_03.jpg
@@ -45783,7 +45783,7 @@ https://www.playwell.co.uk/images/MEATCLEAVER1_02.jpg
 
 <p>Can be used for&nbsp;Full&nbsp;&amp;&nbsp;Semi Contact Sword Sparring.</p>
 
-<p>made of the Premium grade polypropylene available and closely duplicate a real sword in length, size, weight and feel. they have the advantages of being virtually unbreakable and remarkably stiff and cut resistant.</p>",NARSILSWORD,visible,192,instock,no,yes,36.98,,3,"https://www.playwell.co.uk/images/newnarsilsword1.jpg
+<p>made of the Premium grade polypropylene available and closely duplicate a real sword in length, size, weight and feel. they have the advantages of being virtually unbreakable and remarkably stiff and cut resistant.</p>",NARSILSWORD,visible,191,instock,no,yes,36.98,,3,"https://www.playwell.co.uk/images/newnarsilsword1.jpg
 https://www.playwell.co.uk/images/newnarsilsword1_01.jpg
 https://www.playwell.co.uk/images/newnarsilsword1_02.jpg
 ",taxable,"Standard rate",simple,"Rubber/Foam/Plastic Weapons","Rubber/Foam/Plastic Weapons",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
@@ -46704,7 +46704,7 @@ https://www.playwell.co.uk/images/Tatami_Muay_Thai_Short_samples_red-1_04.jpg
 https://www.playwell.co.uk/images/Tatami_Muay_Thai_Short_samples_blue1_01.jpg
 https://www.playwell.co.uk/images/Tatami_Muay_Thai_Short_samples_blue1_02.jpg
 ",taxable,"Standard rate",variable,"Kickboxing & Muay Thai Shorts","Kickboxing & Muay Thai Shorts",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"X Large",0|1|1,,,,,,,
-,,publish,,,nakmuaybluexl,,2,instock,,yes,37.98,,,,,,,,,nakmuayblue,,,,,,"X Large",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,publish,,,nakmuaybluexl,,1,instock,,yes,37.98,,,,,,,,,nakmuayblue,,,,,,"X Large",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 "Venum Classic Muay Thai Shorts  - White",venum-classic-muay-thai-shorts----white,publish,"<p>Venum Classic Muay Thai Shorts&nbsp;are a must-have for all Thai Boxing practitioners looking for shorts with great value!</p>
 
 <p>Made in Thailand, these&nbsp;Venum Thai Boxing Shorts&nbsp;have been crafted from a lightweight and flexible polyester to leave you free to move.</p>
@@ -48243,7 +48243,7 @@ https://www.playwell.co.uk/images/fairtexbluecamo1_04.jpg
 
 <p>&nbsp;</p>","<p>Nunchaku made of acryllic with Purple Lines Design in the inner Glass&nbsp;on Nunchaku. Total length of handles on each side of nunchaku 12 inches, length of chain approx: 5.5 inches, diameter length approx: 1.2 inches. Looks Great. For demonstrations or Normal training.</p>
 
-<p>&nbsp;</p>",02563,visible,31,instock,no,yes,17.99,,0.35,"https://www.playwell.co.uk/images/purplelinesglass.jpg
+<p>&nbsp;</p>",02563,visible,29,instock,no,yes,17.99,,0.35,"https://www.playwell.co.uk/images/purplelinesglass.jpg
 ",taxable,"Standard rate",simple,"Wooden & Steel Nunchucks","Wooden & Steel Nunchucks",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 "Tusah WT Taekwondo Face Visor Only",tusah-wt-taekwondo-face-visor-only,publish,"WT Approved Clear Visor/Mask
 
@@ -49142,7 +49142,7 @@ https://www.playwell.co.uk/images/Venum-Contender-Short-Sleeve-Rashguard-Black_0
 
 <p>&nbsp;</p>
 
-<p>&nbsp;</p>",BDSWMNEWKOA,visible,53,instock,no,yes,19.98,,0.75,"https://www.playwell.co.uk/images/Martial-Arts-Belt-Display-Wall-Mounted-Koa-Wood.jpeg
+<p>&nbsp;</p>",BDSWMNEWKOA,visible,52,instock,no,yes,19.98,,0.75,"https://www.playwell.co.uk/images/Martial-Arts-Belt-Display-Wall-Mounted-Koa-Wood.jpeg
 https://www.playwell.co.uk/images/Martial-Arts-Belt-Display-Wall-Mounted-Koa-Wood_01.jpeg
 ",taxable,"Standard rate",simple,"Martial Arts Gifts","Martial Arts Gifts",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 "Bo Staff Carved Dragon Tapered",bo-staff-carved-dragon-tapered,publish,"<p>Bo staff Made of quality hardwood. Tapered at both ends. 72 inches in Length. 0.85 inches on both ends of stick. Centre Diametere of Bo staff is 1.25&quot;</p>
@@ -52041,7 +52041,7 @@ https://www.playwell.co.uk/images/NEWESCRIMAPURPLE1_02.jpg
 
 <p>&nbsp;</p>
 
-<p>&nbsp;</p>",PURPLENUNCHUCKS,visible,148,instock,no,yes,18.98,,0.35,"https://www.playwell.co.uk/images/PURPLENUNCHUCKS.jpg
+<p>&nbsp;</p>",PURPLENUNCHUCKS,visible,146,instock,no,yes,18.98,,0.35,"https://www.playwell.co.uk/images/PURPLENUNCHUCKS.jpg
 ",taxable,"Standard rate",simple,"Wooden & Steel Nunchucks","Wooden & Steel Nunchucks",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 "Student Range - Chrome Plated Butterfly Wing Chun Knives  - 19.5",student-range---chrome-plated-butterfly-wing-chun-knives----19.5,publish,"<p>Made of Tough Aluminium. 19.5 Inches Total Length, Total Combined Weight is 1720g Sold as pairs</p>
 
@@ -52284,7 +52284,7 @@ https://www.playwell.co.uk/images/ppyataghanew1_03.jpg
 "Venum Skull Handwraps - Camel",venum-skull-handwraps---camel,publish,"Venum Skull Handwraps are fun, holiday inspired boxing hand wraps designed for boxing, kickboxing, Muay Thai and MMA training. The cotton-elastane blend and secure hook-and-loop closure provides support and helps stabilize hands and wrists inside boxing gloves, allowing you to train with full intensity while reducing the risk of injury. Strong, durable, and breathable, these handwraps are suitable for both combat sports training and competition.","Venum Skull Handwraps are fun, holiday inspired boxing hand wraps designed for boxing, kickboxing, Muay Thai and MMA training. The cotton-elastane blend and secure hook-and-loop closure provides support and helps stabilize hands and wrists inside boxing gloves, allowing you to train with full intensity while reducing the risk of injury. Strong, durable, and breathable, these handwraps are suitable for both combat sports training and competition.",skullcamelwraps,visible,,,no,,,,0.35,"https://www.playwell.co.uk/images/camelwraps1.jpg
 https://www.playwell.co.uk/images/camelwraps1_01.jpg
 ",taxable,"Standard rate",variable,"Venum MMA Shorts & Clothing","Venum MMA Shorts & Clothing",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,4m|2.5m|3m,0|1|1,,,,,,,
-,,publish,,,"	skullcamelwraps4m",,6,instock,,yes,12.98,,,,,,,,,skullcamelwraps,,,,,,4m,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,publish,,,"	skullcamelwraps4m",,5,instock,,yes,12.98,,,,,,,,,skullcamelwraps,,,,,,4m,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,"	skullcamelwraps2.5m",,2,instock,,yes,9.98,,,,,,,,,skullcamelwraps,,,,,,2.5m,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,"	skullcamelwraps3m",,8,instock,,yes,11.98,,,,,,,,,skullcamelwraps,,,,,,3m,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 "Black Polypropylene Full Contact Training Tomahawk Axe V1",black-polypropylene-full-contact-training-tomahawk-axe-v1,publish,"<p>Tomahawk Training Axe&nbsp;made from Polypropylene Material &nbsp;Much stronger &amp; Durable &nbsp;then Wooden &amp; Metal, Lightweight Yet Sturdy. &nbsp;</p>
@@ -53715,7 +53715,7 @@ https://www.playwell.co.uk/images/Tuff-Samurai-Skull-Muay-Thai-Shorts_04.jpg
 ",taxable,"Standard rate",variable,"Kickboxing & Muay Thai Shorts","Kickboxing & Muay Thai Shorts",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Large|Medium,0|1|1,,,,,,,
 ,,publish,,,TUFFMTSSAMSKULLL,,0,outofstock,,yes,22.98,,,,,,,,,TUFFMTSSAMSKULL,,,,,,Large,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,TUFFMTSSAMSKULLM,,1,instock,,yes,22.98,,,,,,,,,TUFFMTSSAMSKULL,,,,,,Medium,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-"Century Kids Kick Wavemaster Punch Bag",century-kids-kick-wavemaster-punch-bag,publish,"<p>Ideal for young martial artists, the Kid Kick Wavemaster features four height adjustments from 37&quot; to 52&quot; and a rounded base for easy roll relocation. Made of durable nylon with inner high impact foam, it is great for practising punches and strikes. FEATURES Four height adjustments from 37&quot; to 52&quot; Inner high impact foam Bag: 10.5&quot; diameter 26&quot; tall (striking surface) Base: 22&quot; diameter 12&quot; tall Weighs approximately 170 lbs. when base is filled</p>","<p>Ideal for young martial artists, the Kid Kick Wavemaster features four height adjustments from 37&quot; to 52&quot; and a rounded base for easy roll relocation. Made of durable nylon with inner high impact foam, it is great for practising punches and strikes. FEATURES Four height adjustments from 37&quot; to 52&quot; Inner high impact foam Bag: 10.5&quot; diameter 26&quot; tall (striking surface) Base: 22&quot; diameter 12&quot; tall Weighs approximately 170 lbs. when base is filled</p>",kidswavemasterred,visible,5,instock,no,yes,239.99,,25,"https://www.playwell.co.uk/images/kidswavemaster.jpg
+"Century Kids Kick Wavemaster Punch Bag",century-kids-kick-wavemaster-punch-bag,publish,"<p>Ideal for young martial artists, the Kid Kick Wavemaster features four height adjustments from 37&quot; to 52&quot; and a rounded base for easy roll relocation. Made of durable nylon with inner high impact foam, it is great for practising punches and strikes. FEATURES Four height adjustments from 37&quot; to 52&quot; Inner high impact foam Bag: 10.5&quot; diameter 26&quot; tall (striking surface) Base: 22&quot; diameter 12&quot; tall Weighs approximately 170 lbs. when base is filled</p>","<p>Ideal for young martial artists, the Kid Kick Wavemaster features four height adjustments from 37&quot; to 52&quot; and a rounded base for easy roll relocation. Made of durable nylon with inner high impact foam, it is great for practising punches and strikes. FEATURES Four height adjustments from 37&quot; to 52&quot; Inner high impact foam Bag: 10.5&quot; diameter 26&quot; tall (striking surface) Base: 22&quot; diameter 12&quot; tall Weighs approximately 170 lbs. when base is filled</p>",kidswavemasterred,visible,0,outofstock,no,yes,239.99,,25,"https://www.playwell.co.uk/images/kidswavemaster.jpg
 ",taxable,"Standard rate",simple,"Free Standing Punch Bags","Free Standing Punch Bags",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 "PMA Kids Elite Pearl Weave Jiu Jitsu Gi - Military Green",pma-kids-elite-pearl-weave-jiu-jitsu-gi---military-green,publish,"<p>PMA Kids Elite Pearl Weave Jiu Jitsu Gi Grey</p>
 
@@ -57790,7 +57790,7 @@ https://www.playwell.co.uk/images/fgv15black1_02.jpg
 
 <div>
 <p>&nbsp;</p>
-</div>",BORSP50,visible,42,instock,no,yes,26.98,,9,"https://www.playwell.co.uk/images/SPIRALBO.jpg
+</div>",BORSP50,visible,41,instock,no,yes,26.98,,9,"https://www.playwell.co.uk/images/SPIRALBO.jpg
 ",taxable,"Standard rate",simple,"Jo Staffs","Jo Staffs",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 "Bo Staff Standard Red Oak - 72"" ( 6FT) - ( Grade A )  30MM Thick",bo-staff-standard-red-oak---72&quot;-(-6ft)---(-grade-a-)--30mm-thick,publish,"<p>Deluxe Quality Bo staff Made of the finest Red Oak. Hardwood. Total Length 72 inches. Diameter length 30 mm&nbsp; which is 1.18 inches&nbsp;</p>
 
@@ -57820,7 +57820,7 @@ https://www.playwell.co.uk/images/fgv15black1_02.jpg
 
 <p>&nbsp;</p>
 
-<p>&nbsp;</p>",BORDGRADEa30MM,visible,13,instock,no,yes,26.99,,20,"https://www.playwell.co.uk/images/boredstraight1.jpg
+<p>&nbsp;</p>",BORDGRADEa30MM,visible,12,instock,no,yes,26.99,,20,"https://www.playwell.co.uk/images/boredstraight1.jpg
 https://www.playwell.co.uk/images/boredstraight1_01.jpg
 https://www.playwell.co.uk/images/boredstraight1_02.jpg
 ",taxable,"Standard rate",simple,"Wooden Oak Bo Staffs","Wooden Oak Bo Staffs",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
@@ -58231,7 +58231,7 @@ https://www.playwell.co.uk/images/C117_01.jpg
 
 <p>&nbsp;</p>
 
-<p>&nbsp;</p>",SCKIDS,visible,38,instock,no,yes,24.99,,0.35,"https://www.playwell.co.uk/images/vinyl_sai_case_with_zipper.jpg
+<p>&nbsp;</p>",SCKIDS,visible,37,instock,no,yes,24.99,,0.35,"https://www.playwell.co.uk/images/vinyl_sai_case_with_zipper.jpg
 ",taxable,"Standard rate",simple,"Weapons Cases and Accessories","Weapons Cases and Accessories",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 "Nunchuck Basic Vinyl Case - H451",nunchuck-basic-vinyl-case---h451,publish,"<p>Basic Nunchcuks Case , Holds foam or wooden nunchucks , Maximum size this&nbsp; can hold is 12&quot; . WEAPONS SOLD SEPRATLEY&nbsp;</p>
 
@@ -62423,7 +62423,7 @@ https://www.playwell.co.uk/images/ppropedart1_02.jpg
 
 <p>&nbsp;</p>
 
-<p>&nbsp;</p>",NR-00PURPLE,visible,21,instock,no,yes,9.98,,0.35,"https://www.playwell.co.uk/images/PURPLE12CORD.jpg
+<p>&nbsp;</p>",NR-00PURPLE,visible,17,instock,no,yes,9.98,,0.35,"https://www.playwell.co.uk/images/PURPLE12CORD.jpg
 ",taxable,"Standard rate",simple,"Foam Nunchucks","Foam Nunchucks",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 "NR-00P2c: Nunchaku Foam Purple W/ Chain - 12"" - PRE ORDER",nr-00p2c:-nunchaku-foam-purple-w/-chain---12&quot;---pre-order,publish,"<p>First Exclusive in Europe&nbsp;Foam Nunchucks for children Now available in Purple Colour&nbsp;&nbsp;For Girls and Ladies&nbsp; with Dragon print. Diameter of Handles approx 1.2 inches, Length of Handles&nbsp;12 inches, Chain Attachment&nbsp;</p>
 
@@ -65620,7 +65620,7 @@ https://www.playwell.co.uk/images/Adidas-Adistar-Pro-Boxing-Headguard-Black-Gold
 ,,publish,,,ADIHGADISTARBKGDM,,1,instock,,yes,89.99,,,,,,,,,ADIHGADISTARBKGD,,,,,,Medium,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,ADIHGADISTARBKGDL,,1,instock,,yes,89.99,,,,,,,,,ADIHGADISTARBKGD,,,,,,Large,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,ADIHGADISTARBKGDXL,,1,instock,,yes,89.99,,,,,,,,,ADIHGADISTARBKGD,,,,,,"X Large",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-"Deluxe Escrima Stick Black Oak With Gold Dragon",deluxe-escrima-stick-black-oak-with-gold-dragon,publish,"<p>Our Best selling Dragon Range Is Now available for our escrima Stick Range, Made from Black Oak Featuring Laser Stamp Dragon in the centre, Total Length 26 inches Sold as singles</p>","<p>Our Best selling Dragon Range Is Now available for our escrima Stick Range, Made from Black Oak Featuring Laser Stamp Dragon in the centre, Total Length 26 inches Sold as singles</p>",blackcarvedstick,visible,75,instock,no,yes,14.99,,0.35,"https://www.playwell.co.uk/images/newescrimagolddragon1.jpg
+"Deluxe Escrima Stick Black Oak With Gold Dragon",deluxe-escrima-stick-black-oak-with-gold-dragon,publish,"<p>Our Best selling Dragon Range Is Now available for our escrima Stick Range, Made from Black Oak Featuring Laser Stamp Dragon in the centre, Total Length 26 inches Sold as singles</p>","<p>Our Best selling Dragon Range Is Now available for our escrima Stick Range, Made from Black Oak Featuring Laser Stamp Dragon in the centre, Total Length 26 inches Sold as singles</p>",blackcarvedstick,visible,74,instock,no,yes,14.99,,0.35,"https://www.playwell.co.uk/images/newescrimagolddragon1.jpg
 https://www.playwell.co.uk/images/newescrimagolddragon1_01.jpg
 https://www.playwell.co.uk/images/newescrimagolddragon1_02.jpg
 ",taxable,"Standard rate",simple,"Escrima Sticks / Kali Sticks","Escrima Sticks / Kali Sticks",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
@@ -68681,7 +68681,7 @@ https://www.playwell.co.uk/images/rival-rs2v-super-sparring-boxing-gloves-blue-6
 
 <p>&nbsp;</p>
 
-<p>&nbsp;</p>",NRC810,visible,121,instock,no,yes,11.99,,0.35,"https://www.playwell.co.uk/images/NUNCHUCKVINYLCASE1.jpg
+<p>&nbsp;</p>",NRC810,visible,120,instock,no,yes,11.99,,0.35,"https://www.playwell.co.uk/images/NUNCHUCKVINYLCASE1.jpg
 https://www.playwell.co.uk/images/NUNCHUCKVINYLCASE1_01.jpg
 ",taxable,"Standard rate",simple,"Weapons Cases and Accessories","Weapons Cases and Accessories",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 "PMA Twin Tigers Muay Thai Boxing Gloves & Shin Pads Set - Black",pma-twin-tigers-muay-thai-boxing-gloves-&amp;-shin-pads-set---black,publish,"<p>PMA Twin Tigers Muay Thai Boxing Gloves &amp; Shin Pads Set Black</p>
@@ -70026,7 +70026,7 @@ Reward your students with these merit patches for forms. Size: 1 x 4 inches.",pa
 ",taxable,"Standard rate",variable,"Mens Groin Guards","Mens Groin Guards",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"X - Large|Large|Medium",0|1|1,
 ,,publish,,,"	STEELVELCROXL",,8,instock,,yes,22.98,,,,,,,,,STEELVELCRO,,,,,,"X - Large",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,publish,,,"	STEELVELCROL",,16,instock,,yes,22.98,,,,,,,,,STEELVELCRO,,,,,,Large,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,publish,,,"	STEELVELCROM",,8,instock,,yes,22.98,,,,,,,,,STEELVELCRO,,,,,,Medium,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,publish,,,"	STEELVELCROM",,7,instock,,yes,22.98,,,,,,,,,STEELVELCRO,,,,,,Medium,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 "Boxing Elasticated Cotton Grey Camo Hand Wraps  - 4M",boxing-elasticated-cotton-grey-camo-hand-wraps----4m,publish,"<p>Boxing Hand Wraps. Every boxer knows the importance of hand and wrist support! Can be worn alone or under gloves. Velcro closure. Machine washable. Sold in pairs.&nbsp;</p>
 
 <p>4 Meters Long</p>
@@ -70039,7 +70039,7 @@ Reward your students with these merit patches for forms. Size: 1 x 4 inches.",pa
 
 <p>&nbsp;</p>
 
-<p>&nbsp;</p>",BHgrey4M,visible,90,instock,no,yes,6.99,,0.3,"https://www.playwell.co.uk/images/greycamowrapsnew1.jpg
+<p>&nbsp;</p>",BHgrey4M,visible,89,instock,no,yes,6.99,,0.3,"https://www.playwell.co.uk/images/greycamowrapsnew1.jpg
 https://www.playwell.co.uk/images/greycamowrapsnew1_01.jpg
 ",taxable,"Standard rate",simple,"Boxing Wraps & MouthGuards","Boxing Wraps & MouthGuards",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 "Tooth Pick Bo Staff: 72 Inches",tooth-pick-bo-staff:-72-inches,publish,"<p>Toothpick Bo staff Wooden, tapered like toothpicks at both ends. 0.5 Inches.</p>
@@ -70828,7 +70828,7 @@ https://www.playwell.co.uk/images/knucklepads1_05.jpg
 
 <p>Total Length&nbsp; - 12&nbsp;Inches</p>","<p>Wooden Nunchucks made from Oak Wood, Which is very Strong and durable, Dragon Has been stamped onto the Wooden Nunchucks,&nbsp; 7 Link Chain, With Gold Dragon Hot STamp</p>
 
-<p>Total Length&nbsp; - 12&nbsp;Inches</p>",HOTSTAMPGOLDDRAGON,visible,136,instock,no,yes,19.98,,0.35,"https://www.playwell.co.uk/images/newgoldragonnun1.jpg
+<p>Total Length&nbsp; - 12&nbsp;Inches</p>",HOTSTAMPGOLDDRAGON,visible,135,instock,no,yes,19.98,,0.35,"https://www.playwell.co.uk/images/newgoldragonnun1.jpg
 https://www.playwell.co.uk/images/newgoldragonnun1_01.jpg
 https://www.playwell.co.uk/images/newgoldragonnun1_02.jpg
 ",taxable,"Standard rate",simple,"Wooden & Steel Nunchucks","Wooden & Steel Nunchucks",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
